@@ -2,6 +2,17 @@
 
 Historique des mises à jour du site. Tenu à jour manuellement à chaque session de travail.
 
+## 2026-11-17
+- **Marine Le Pen a présenté sa réforme des retraites**, premier volet détaillé de son projet : abrogation de la réforme de 2023 au 1er janvier 2028, retour à **62 ans avec 42 annuités**, 60 ans avec 40 annuités pour ceux qui ont commencé avant 20 ans, et **pilier de capitalisation obligatoire**. Sa position retraites devient sa première position sourcée sur 15, un engagement daté est ajouté
+- **Barème du quiz de Marine Le Pen ajusté en conséquence** : « abaisser l'âge légal à 60 ans » passe de tout à fait d'accord à plutôt d'accord (60 ans ne vaut que pour les carrières précoces), « développer la capitalisation » passe de plutôt pas d'accord à tout à fait d'accord. CNews annonçait le matin une capitalisation facultative ; la candidate l'a dite obligatoire en conférence de presse, d'après France 24 et franceinfo
+- **Programme d'Édouard Philippe en ligne** sur un nouveau site, en quatre parties et une vingtaine de thèmes. Il reste classé « orientations partielles » : ni santé, ni logement, ni agriculture, ni laïcité. Une donnée interne périmée (« maintien à 64 ans ») est corrigée, la fiche affichait déjà la bonne position, 65 ans et 45 annuités
+- **Vers une primaire de la droite et du centre en janvier.** Après l'appel de Gérard Larcher le 14 novembre, Attal, Retailleau et Lisnard s'accordent le 17 sur le principe. Présenté comme un accord de principe et non comme une décision : les dates ne sont pas fixées, Philippe refuse, la place de Zemmour divise. Aucune échéance n'est ajoutée tant que rien n'est arrêté
+- **9e relevé de sondage : Elabe, 12-13 novembre.** Hypothèse de référence (configuration 3), qui fait bien 100 %. Le Pen 33, Mélenchon 17,5, Glucksmann 13, Philippe 12. D'après les rappels internes de l'institut, **aucun mouvement ne dépasse la marge d'erreur, sauf la hausse de David Lisnard (+4 points)**. La tendance « en baisse » de Philippe repasse donc à « stable »
+- **Trois fiches affichaient un ordre de grandeur faux ou absent** : Lisnard « moins de 1 % » alors qu'il est mesuré entre 8 et 10,5 %, Riner et Polony « non testés ». Corrigé à partir des autres hypothèses du même sondage, ce que la note de source dit explicitement
+- **Échéance du 17 novembre basculée** : 146 000 manifestants selon l'Intérieur, plus de 500 000 selon la CGT, trois fois moins que le 5 novembre selon le décompte du ministère
+- **Rattrapage** : le livret « Travailler mieux » de Marine Tondelier, paru le 4 novembre, avait échappé à la mise à jour précédente. Smic à 2 000 € brut, **32 heures dans les métiers pénibles et de nuit**, semaine de 4 jours expérimentée. Ajouté en frise et en engagement
+- **Frise : 108 événements, dont 71 sourcés** (+6 événements). 7 échéances à venir, toutes sourcées et relues
+
 ## 2026-11-09
 - **Un deuxième programme complet est paru.** La France insoumise a publié le 6 novembre la cinquième édition de **L'Avenir en commun**, **1 069 mesures dont 238 nouvelles**, présentée au meeting du Bourget le 7. Voir plus bas la correction : contrairement à ce que j'avais d'abord écrit, ce n'est pas le premier de la campagne
 - **Les 15 positions de Jean-Luc Mélenchon sont désormais sourcées** sur le programme officiel, contre zéro auparavant. La couverture du site passe de **20 à 35 positions sourcées sur 180**, soit de 11 % à 19 %. C'est le premier candidat entièrement documenté à partir d'une source primaire

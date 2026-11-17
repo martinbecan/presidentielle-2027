@@ -9,8 +9,8 @@
  * ouvrant index.html directement depuis l'explorateur de fichiers (partage par email, clé USB, etc.).
  */
 window.SITE_DATA = {
-  derniere_maj: "9 novembre 2026",
-  derniere_maj_sondages: "05/11/2026",
+  derniere_maj: "17 novembre 2026",
+  derniere_maj_sondages: "13/11/2026",
 
   alerte: {
     titre: "⚡ 7 juillet 2026",
@@ -43,7 +43,7 @@ window.SITE_DATA = {
     { nom: "G. Darmanin", sondage: "" }
   ],
 
-  sourcesSondages: "Toluna Harris Interactive pour M6 et RTL, baromètre « Intentions de vote à l'élection présidentielle », vague 9. Terrain en ligne du 3 au 5 novembre 2026 auprès de 2 101 personnes inscrites sur les listes électorales, issues d'un échantillon de 2 436 personnes représentatif des Français de 18 ans et plus. Quotas et redressement sur le sexe, l'âge, la catégorie socioprofessionnelle, la région et le comportement électoral antérieur. Marge d'erreur annoncée par l'institut de plus ou moins 1,4 à 2,9 points selon le score. Hypothèse retenue : Glucksmann, Attal et Philippe tous candidats, la même que pour les relevés précédents, afin que la série reste comparable. L'institut teste quatre autres hypothèses de premier tour, dont les scores diffèrent : elles ne sont pas reprises ici.",
+  sourcesSondages: "Elabe pour BFMTV et La Tribune Dimanche, « Les Français et l'élection présidentielle 2027 », publié le 14 novembre 2026. Terrain par Internet du 12 au 13 novembre 2026 auprès de 1 500 personnes représentatives des résidents de France métropolitaine âgés de 18 ans et plus, dont 1 391 inscrits sur les listes électorales. Méthode des quotas sur le sexe, l'âge, la catégorie socioprofessionnelle, la région et la catégorie d'agglomération. Marge d'erreur annoncée par l'institut de 1,1 à 3,5 points selon le score. Hypothèse retenue : la configuration 3, où Glucksmann, Attal et Philippe sont tous candidats, la même que pour les relevés précédents, afin que la série reste comparable ; ses scores font bien 100 %. L'institut teste cinq autres hypothèses de premier tour, non reprises dans la série. David Lisnard, Teddy Riner et Natacha Polony ne figurent pas dans l'hypothèse de référence : l'ordre de grandeur indiqué sur leur fiche vient des autres hypothèses du même sondage.",
 
   // Frise chronologique de la campagne. `candidatSlug` sert à colorer le point selon le bloc
   // politique (et à créer un lien si le candidat a une fiche) ; laisser null pour un événement
@@ -148,6 +148,7 @@ window.SITE_DATA = {
     { date: "2026-10-24", dateLabel: "24 octobre 2026", titre: "Sondage Ipsos bva avec CESI pour Le Parisien, réalisé les 21 et 22 octobre auprès de 1 500 inscrits : Jean-Luc Mélenchon gagne 2 points par rapport à septembre, atteint 17 % dans les quatre hypothèses testées et se qualifierait pour le second tour dans chacune. Gabriel Attal recule de 4,5 points et tombe à 9,5 % lorsqu'il est le seul candidat du bloc central, et à 4 % lorsqu'Édouard Philippe se présente aussi. Marine Le Pen reste en tête, entre 32 et 33,5 % selon l'hypothèse", candidatSlug: "jean-luc-melenchon", source: { nom: "Ipsos", url: "https://www.ipsos.com/fr-fr/presidentielle-2027-melenchon-progresse-le-pen-reste-en-tete" }, categorie: "campagne", future: false },
     { date: "2026-10-26", dateLabel: "26 octobre 2026", titre: "Sébastien Lecornu reçoit les organisations lycéennes à Matignon, puis le gouvernement annonce des mesures sur le remplacement des enseignants, le bâti scolaire et les effectifs par classe, portées par amendements au budget 2027, ainsi que le remplacement progressif de Parcoursup d'ici 2028. Elles s'appuient sur une consultation en ligne close le 23 octobre, qui a recueilli plus de 100 000 contributions. Les organisations lycéennes et étudiantes les jugent insuffisantes et appellent à poursuivre la mobilisation", candidatSlug: null, source: { nom: "France 24", url: "https://www.france24.com/fr/france/20261026-le-gouvernement-promet-lundi-r%C3%A9ponses-tr%C3%A8s-concr%C3%A8tes-mobilisation-lyc%C3%A9enne" }, categorie: "campagne", future: false },
     { date: "2026-11-04", dateLabel: "4 novembre 2026", titre: "L'Assemblée nationale rejette la partie recettes du projet de loi de finances pour 2027 par 458 voix contre zéro, aucun groupe ne votant pour. Le rejet entraîne celui de l'ensemble du texte, qui part au Sénat dans sa version initiale. Le budget de la Sécurité sociale avait déjà été rejeté le 23 octobre", candidatSlug: null, source: { nom: "Éclairage", url: "https://www.eclairagemedia.com/politique/2026-11-06" }, categorie: "institutionnel", future: false, majeur: true },
+    { date: "2026-11-04", dateLabel: "4 novembre 2026", titre: "Marine Tondelier publie « Travailler mieux », livret thématique de sa campagne : Smic porté à 2 000 € brut dès 2027, durée légale du travail ramenée à 32 heures sans perte de salaire dans les métiers pénibles et de nuit, expérimentation de la semaine de 4 jours en 32 heures pendant trois ans dans 200 entreprises volontaires, congé climatique d'au moins cinq jours par an", candidatSlug: "marine-tondelier", source: { nom: "Les Écologistes, livret Travailler mieux", url: "https://lesecologistes.fr/document/17eu3XNpFUHgWjSZ82G4Dp/livret-travail.pdf" }, categorie: "campagne", future: false },
     { date: "2026-11-05", dateLabel: "5 novembre 2026", titre: "Journée de grève interprofessionnelle contre la vie chère : 575 000 manifestants selon le ministère de l'Intérieur, dont 65 000 à Paris, 1,6 million selon la CGT. Le gouvernement annonce dans la soirée une conférence sociale pour le 9 novembre", candidatSlug: null, source: { nom: "Éclairage", url: "https://www.eclairagemedia.com/politique/2026-11-06" }, categorie: "campagne", future: false },
     { date: "2026-11-05", dateLabel: "5 novembre 2026", titre: "Neuf députés du groupe communiste et ultramarin annoncent soutenir Jean-Luc Mélenchon, dont quatre des huit députés communistes et le président du groupe Stéphane Peu, alors que Fabien Roussel est lui-même candidat pour le PCF", candidatSlug: "jean-luc-melenchon", source: { nom: "Éclairage", url: "https://www.eclairagemedia.com/politique/2026-11-06" }, categorie: "campagne", future: false },
     { date: "2026-11-06", dateLabel: "6 novembre 2026", titre: "La France insoumise publie L'Avenir en commun, programme présidentiel de Jean-Luc Mélenchon : 1 069 mesures dont 238 nouvelles, structurées autour de la planification écologique, vendues en librairie 4,90 €. C'est le deuxième programme complet de la campagne, après celui des Écologistes paru en juillet", candidatSlug: "jean-luc-melenchon", source: { nom: "France 24", url: "https://www.france24.com/fr/france/20261106-france-insoumise-jean-luc-melenchon-presente-programme-presidentielle-2027-fidele-volonte-rupture-lfi" }, categorie: "campagne", future: false, majeur: true },
@@ -156,7 +157,12 @@ window.SITE_DATA = {
     { date: "2026-11-09", dateLabel: "9 novembre 2026", titre: "Conférence sociale à Matignon : le gouvernement anticipe au 1er décembre la hausse du SMIC et la porte à 1,6 %, soit environ 1 502 € nets contre 1 477,93 €. Le coup de pouce de 0,6 point est le premier depuis 2012. Le plafond d'exonération des heures supplémentaires passe de 7 500 à 10 000 €", candidatSlug: null, source: { nom: "franceinfo", url: "https://www.franceinfo.fr/economie/greve/augmentation-du-smic-allegements-de-charges-pour-les-entreprises-ce-qu-il-faut-retenir-des-annonces-du-gouvernement-a-l-issue-de-la-conference-sociale_8274527.html" }, categorie: "institutionnel", future: false },
     { date: "2026-11-09", dateLabel: "9 novembre 2026", titre: "Le judoka Teddy Riner, quintuple champion olympique, annonce sa candidature sur X et dans Le Parisien : « La résignation n'est pas une option ». Il se dit « ni de droite ni de gauche », veut être « le président qui fédère », lance son site de campagne « La France qu'on veut » et dit travailler avec une équipe d'une vingtaine de personnes", candidatSlug: "teddy-riner", source: { nom: "franceinfo", url: "https://www.franceinfo.fr/elections/presidentielle/la-resignation-n-est-pas-une-option-teddy-riner-annonce-sa-candidature-a-l-election-presidentielle-2027_8274359.html" }, categorie: "candidature", future: false, majeur: true },
     { date: "2026-11-09", dateLabel: "9 novembre 2026", titre: "Baromètre Toluna Harris Interactive pour M6 et RTL, vague 9, réalisé du 3 au 5 novembre auprès de 2 101 inscrits : Marine Le Pen est en tête dans les cinq hypothèses testées, entre 34 et 36 %, et Jean-Luc Mélenchon se qualifierait pour le second tour dans toutes, entre 18 et 19 %. Édouard Philippe recule. Aux seconds tours testés, Marine Le Pen l'emporterait 68 contre 32 face à Mélenchon, 60 contre 40 face à Glucksmann et 58 contre 42 face à Philippe", candidatSlug: null, source: { nom: "Toluna Harris Interactive, rapport de vague", url: "https://tolunacorporate.com/wp-content/uploads/2026/11/Rapport-Toluna-Barometre-Presidentielle-2027-Vague-9-M6-RTL-9-novembre-2026.pdf" }, categorie: "campagne", future: false },
-    { date: "2026-11-17", dateLabel: "17 novembre 2026", titre: "Nouvelle journée de grève et de manifestations dans la fonction publique, à l'appel de l'intersyndicale, qui juge insuffisantes les annonces de la conférence sociale. La CGT élargit l'appel à l'ensemble des salariés, des retraités et des jeunes", candidatSlug: null, source: { nom: "Capital", url: "https://www.capital.fr/economie-politique/greve-du-17-novembre-pourquoi-les-syndicats-rejettent-les-annonces-du-gouvernement-sur-le-smic-1531723" }, categorie: "campagne", future: true },
+    { date: "2026-11-12", dateLabel: "12 novembre 2026", titre: "Édouard Philippe met en ligne son programme sur son site de campagne, en quatre parties : l'ordre et la protection des Français, une économie forte et des comptes en ordre, l'avenir des enfants et la qualité de vie, les grands défis de demain. Il y reprend la retraite à 65 ans avec 45 années de cotisation, un état d'urgence contre le narcotrafic, la division par deux de l'immigration légale et une règle d'or budgétaire adoptée par référendum", candidatSlug: "edouard-philippe", source: { nom: "CNews", url: "https://www.cnews.fr/france/2026-11-15/presidentielle-2027-que-contient-le-programme-dedouard-philippe-1954137" }, categorie: "campagne", future: false },
+    { date: "2026-11-14", dateLabel: "14 novembre 2026", titre: "Sondage Elabe pour BFMTV et La Tribune Dimanche, réalisé les 12 et 13 novembre auprès de 1 391 inscrits : Marine Le Pen est en tête dans les six hypothèses testées, entre 31 et 33 %, et Jean-Luc Mélenchon s'installe en deuxième position, entre 17 et 18,5 %. Sur un mois, Édouard Philippe perd 1,5 point et Raphaël Glucksmann 2 à 2,5 points, des écarts inférieurs à la marge d'erreur. Seule évolution nette : David Lisnard gagne 4 points et devance Bruno Retailleau chaque fois qu'ils sont testés ensemble. Teddy Riner obtient 4,5 % dans la seule hypothèse où il figure. Aux seconds tours, Marine Le Pen l'emporterait 55 contre 45 face à Philippe comme face à Glucksmann, et 68,5 contre 31,5 face à Mélenchon", candidatSlug: null, source: { nom: "Elabe, rapport du 14 novembre 2026", url: "https://elabe.fr/presidentielle-2027-novembre/" }, categorie: "campagne", future: false },
+    { date: "2026-11-14", dateLabel: "14 novembre 2026", titre: "Le président du Sénat Gérard Larcher appelle à une primaire de la droite et du centre pour désigner un candidat unique. Gabriel Attal, Bruno Retailleau et David Lisnard s'y disent favorables, Édouard Philippe refuse d'y participer", candidatSlug: null, source: { nom: "franceinfo", url: "https://www.franceinfo.fr/elections/primaire-ou-pas-primaire-gabriel-attal-bruno-retailleau-et-david-lisnard-semblent-favorables_8285471.html" }, categorie: "campagne", future: false },
+    { date: "2026-11-17", dateLabel: "17 novembre 2026", titre: "Journée de grève et de manifestations dans la fonction publique, à l'appel de l'intersyndicale qui juge insuffisantes les annonces de la conférence sociale : 146 000 manifestants selon le ministère de l'Intérieur, dont 28 000 à Paris, plus de 500 000 selon la CGT. Selon le décompte du ministère, la mobilisation est trois fois plus faible que celle du 5 novembre (575 000)", candidatSlug: null, source: { nom: "Ouest-France", url: "https://www.ouest-france.fr/economie/greve/direct-greve-du-17-novembre-146-000-personnes-ont-defile-en-france-selon-le-ministere-plus-de-500-000-selon-la-cgt-306d3f8b-37a1-4f3e-a6fd-c694969ca173" }, categorie: "campagne", future: false },
+    { date: "2026-11-17", dateLabel: "17 novembre 2026", titre: "Marine Le Pen présente sa réforme des retraites avec Jordan Bardella et Jean-Philippe Tanguy : abrogation de la réforme de 2023 au 1er janvier 2028, âge légal ramené à 62 ans avec 42 annuités, et à 60 ans avec 40 annuités pour ceux qui ont commencé à travailler avant 20 ans, création d'un pilier de capitalisation obligatoire, durcissement de la validation des trimestres et de la décote. Elle affirme financer entièrement la réforme ; France 24 relève que le projet ne garantit pas le retour à l'équilibre du système", candidatSlug: "marine-le-pen", source: { nom: "France 24", url: "https://www.france24.com/fr/france/20261117-france-presidentielle-2027-reforme-des-retraites-marine-le-pen-depart-a-60-ou-62-ans-capitalisation-conditions-durcies" }, categorie: "campagne", future: false },
+    { date: "2026-11-17", dateLabel: "17 novembre 2026", titre: "Les équipes de Gabriel Attal, Bruno Retailleau et David Lisnard s'accordent sur le principe d'une primaire de la droite et du centre en janvier 2027, ouverte, à deux tours et par vote électronique. Ce n'est pas encore une décision arrêtée : les dates restent à choisir (17 et 24 janvier, ou 24 et 31 janvier) et un groupe de travail doit se réunir la semaine suivante. Les perdants devraient s'engager à se retirer. Édouard Philippe a décliné l'invitation. La participation d'Éric Zemmour, qui dit l'espérer, divise : Gabriel Attal s'y oppose, David Lisnard plaide pour une compétition « la plus large possible »", candidatSlug: null, source: { nom: "CNews", url: "https://www.cnews.fr/france/2026-11-17/presidentielle-2027-gabriel-attal-david-lisnard-et-bruno-retailleau-saccordent" }, categorie: "campagne", future: false },
     { date: "2026-12-06", dateLabel: "6 décembre 2026", titre: "Meeting de lancement de la campagne de Raphaël Glucksmann au Paris Event Center. Son site de campagne n'a publié aucun programme à ce jour", candidatSlug: "raphael-glucksmann", source: { nom: "glucks2027.fr, site officiel", url: "https://glucks2027.fr/" }, categorie: "campagne", future: true },
     { date: "2026-12-10", dateLabel: "10 au 13 décembre 2026", titre: "Référendum interne des Écologistes : les adhérents tranchent entre le maintien de la candidature autonome de Marine Tondelier et un retrait au profit d'un autre candidat de gauche. Le texte des options doit être publié dans la seconde quinzaine de novembre", candidatSlug: "marine-tondelier", source: { nom: "LCP", url: "https://lcp.fr/actualites/candidature-a-la-presidentielle-pas-de-choix-definitif-des-ecologistes-avant-la-mi" }, categorie: "institutionnel", future: true },
     { date: "2027-01", dateLabel: "Début 2027", titre: "Ouverture de la collecte officielle des parrainages", candidatSlug: null, source: { nom: "Conseil constitutionnel", url: "https://www.conseil-constitutionnel.fr/nouveaux-cahiers-du-conseil-constitutionnel/les-parrainages-a-l-election-presidentielle" }, categorie: "institutionnel", future: true },
@@ -229,8 +235,8 @@ window.SITE_DATA = {
       bloc: "exgauche",
       fiche: true,
       statut: "en_lice",
-      sondage: { label: "~1%", niveau: "faible", tendance: "stable" },
-      sondageHistorique: [{ date: "2026-06-25", label: "25 juin", valeur: 0.5, source: "IFOP-Fiducial" }, { date: "2026-07-11", label: "11 juillet", valeur: 0.5, source: "Elabe" }, { date: "2026-08-18", label: "18 août", valeur: 0.5, source: "Agrégat 90 j" }, { date: "2026-09-29", label: "29 sept.", valeur: 0.5, source: "IFOP" }, { date: "2026-10-08", label: "8 oct.", valeur: 1, source: "Toluna Harris Interactive" }, { date: "2026-10-22", label: "22 oct.", valeur: 0.5, source: "Ipsos bva" }, { date: "2026-11-05", label: "5 nov.", valeur: 1, source: "Toluna Harris Interactive" }],
+      sondage: { label: "< 1%", niveau: "faible", tendance: "stable" },
+      sondageHistorique: [{ date: "2026-06-25", label: "25 juin", valeur: 0.5, source: "IFOP-Fiducial" }, { date: "2026-07-11", label: "11 juillet", valeur: 0.5, source: "Elabe" }, { date: "2026-08-18", label: "18 août", valeur: 0.5, source: "Agrégat 90 j" }, { date: "2026-09-29", label: "29 sept.", valeur: 0.5, source: "IFOP" }, { date: "2026-10-08", label: "8 oct.", valeur: 1, source: "Toluna Harris Interactive" }, { date: "2026-10-22", label: "22 oct.", valeur: 0.5, source: "Ipsos bva" }, { date: "2026-11-05", label: "5 nov.", valeur: 1, source: "Toluna Harris Interactive" }, { date: "2026-11-13", label: "13 nov.", valeur: 0.5, source: "Elabe" }],
       historique: [
         { annee: 2012, resultat: "0.6%" },
         { annee: 2017, resultat: "0.6%" },
@@ -319,8 +325,8 @@ window.SITE_DATA = {
       bloc: "gradicale",
       fiche: true,
       statut: "en_lice",
-      sondage: { label: "~18%", niveau: "fort", tendance: "stable" },
-      sondageHistorique: [{ date: "2026-06-25", label: "25 juin", valeur: 14.5, source: "IFOP-Fiducial" }, { date: "2026-07-11", label: "11 juillet", valeur: 14.5, source: "Elabe" }, { date: "2026-08-18", label: "18 août", valeur: 14.8, source: "Agrégat 90 j" }, { date: "2026-08-31", label: "31 août", valeur: 15, source: "Agrégat 5 sondages" }, { date: "2026-09-29", label: "29 sept.", valeur: 15, source: "IFOP" }, { date: "2026-10-08", label: "8 oct.", valeur: 18, source: "Toluna Harris Interactive" }, { date: "2026-10-22", label: "22 oct.", valeur: 17, source: "Ipsos bva" }, { date: "2026-11-05", label: "5 nov.", valeur: 18, source: "Toluna Harris Interactive" }],
+      sondage: { label: "~17,5%", niveau: "fort", tendance: "stable" },
+      sondageHistorique: [{ date: "2026-06-25", label: "25 juin", valeur: 14.5, source: "IFOP-Fiducial" }, { date: "2026-07-11", label: "11 juillet", valeur: 14.5, source: "Elabe" }, { date: "2026-08-18", label: "18 août", valeur: 14.8, source: "Agrégat 90 j" }, { date: "2026-08-31", label: "31 août", valeur: 15, source: "Agrégat 5 sondages" }, { date: "2026-09-29", label: "29 sept.", valeur: 15, source: "IFOP" }, { date: "2026-10-08", label: "8 oct.", valeur: 18, source: "Toluna Harris Interactive" }, { date: "2026-10-22", label: "22 oct.", valeur: 17, source: "Ipsos bva" }, { date: "2026-11-05", label: "5 nov.", valeur: 18, source: "Toluna Harris Interactive" }, { date: "2026-11-13", label: "13 nov.", valeur: 17.5, source: "Elabe" }],
       parrainagesPromesses: [
         { date: "2026-09-02", label: "2 septembre 2026", valeur: 200, libelle: "un peu plus de 200", origine: "presse", source: "franceinfo, d'après des sources concordantes au sein de LFI", url: "https://www.franceinfo.fr/politique/melenchon/info-franceinfo-jean-luc-melenchon-n-a-recueilli-pour-l-instant-qu-un-peu-plus-de-200-promesses-de-parrainages-en-vue-de-la-presidentielle-loin-des-500-necessaires_8172731.html" }
       ],
@@ -480,8 +486,8 @@ window.SITE_DATA = {
       bloc: "gprimaire",
       fiche: true,
       statut: "en_lice",
-      sondage: { label: "~2%", niveau: "faible", tendance: "stable" },
-      sondageHistorique: [{ date: "2026-06-25", label: "25 juin", valeur: 2.5, source: "IFOP-Fiducial" }, { date: "2026-07-11", label: "11 juillet", valeur: 2.5, source: "Elabe" }, { date: "2026-08-18", label: "18 août", valeur: 4.1, source: "Agrégat 90 j" }, { date: "2026-08-31", label: "31 août", valeur: 3.5, source: "Agrégat 5 sondages" }, { date: "2026-09-29", label: "29 sept.", valeur: 3, source: "IFOP" }, { date: "2026-10-08", label: "8 oct.", valeur: 2, source: "Toluna Harris Interactive" }, { date: "2026-10-22", label: "22 oct.", valeur: 3.5, source: "Ipsos bva" }, { date: "2026-11-05", label: "5 nov.", valeur: 2, source: "Toluna Harris Interactive" }],
+      sondage: { label: "~3,5%", niveau: "faible", tendance: "stable" },
+      sondageHistorique: [{ date: "2026-06-25", label: "25 juin", valeur: 2.5, source: "IFOP-Fiducial" }, { date: "2026-07-11", label: "11 juillet", valeur: 2.5, source: "Elabe" }, { date: "2026-08-18", label: "18 août", valeur: 4.1, source: "Agrégat 90 j" }, { date: "2026-08-31", label: "31 août", valeur: 3.5, source: "Agrégat 5 sondages" }, { date: "2026-09-29", label: "29 sept.", valeur: 3, source: "IFOP" }, { date: "2026-10-08", label: "8 oct.", valeur: 2, source: "Toluna Harris Interactive" }, { date: "2026-10-22", label: "22 oct.", valeur: 3.5, source: "Ipsos bva" }, { date: "2026-11-05", label: "5 nov.", valeur: 2, source: "Toluna Harris Interactive" }, { date: "2026-11-13", label: "13 nov.", valeur: 3.5, source: "Elabe" }],
       historique: [],
       idees: ["Transition écologique", "Justice sociale", "Candidature unitaire gauche"],
       age: "39 ans (née le 23 août 1986)",
@@ -555,6 +561,13 @@ window.SITE_DATA = {
         { nom: "Sandrine Rousseau", fonction: "Députée écologiste de Paris", type: "presume, critique en interne d'une candidature autonome jugée facteur de fragmentation" }
       ],
       engagements: [
+        {
+          date: "2026-11-04", label: "4 novembre 2026", theme: "pouvoir_achat",
+          resume: "Porte le Smic à 2 000 € brut dès 2027. Ramène la durée légale du travail à 32 heures sans perte de salaire dans les métiers pénibles et de nuit, en y conditionnant les aides aux entreprises, et expérimente la semaine de 4 jours en 32 heures pendant trois ans dans 200 entreprises volontaires.",
+          contexte: "Livret thématique « Travailler mieux » de la campagne",
+          source: { nom: "Les Écologistes, livret Travailler mieux", url: "https://lesecologistes.fr/document/17eu3XNpFUHgWjSZ82G4Dp/livret-travail.pdf" },
+          statut: "pris"
+        },
         {
           date: "2026-10-19", label: "19 octobre 2026", theme: "securite",
           resume: "Se dit « sidérée par l'incapacité de ce gouvernement à répondre à la crise sociale » et soutient que l'apaisement de la rue passe par des réponses sociales concrètes, non par la seule fermeté : « Si vous voulez de l'apaisement social, il faut des réponses sociales. » Avait défilé à Paris le 17 octobre.",
@@ -758,7 +771,7 @@ window.SITE_DATA = {
     {
       slug: "fabien-roussel", nom: "Fabien Roussel", parti: "PCF", bloc: "ghors", fiche: false,
       sondage: { label: "~2%", niveau: "faible", tendance: "stable" },
-      sondageHistorique: [{ date: "2026-09-29", label: "29 sept.", valeur: 2.5, source: "IFOP" }, { date: "2026-10-08", label: "8 oct.", valeur: 2, source: "Toluna Harris Interactive" }, { date: "2026-10-22", label: "22 oct.", valeur: 2, source: "Ipsos bva" }, { date: "2026-11-05", label: "5 nov.", valeur: 2, source: "Toluna Harris Interactive" }],
+      sondageHistorique: [{ date: "2026-09-29", label: "29 sept.", valeur: 2.5, source: "IFOP" }, { date: "2026-10-08", label: "8 oct.", valeur: 2, source: "Toluna Harris Interactive" }, { date: "2026-10-22", label: "22 oct.", valeur: 2, source: "Ipsos bva" }, { date: "2026-11-05", label: "5 nov.", valeur: 2, source: "Toluna Harris Interactive" }, { date: "2026-11-13", label: "13 nov.", valeur: 2, source: "Elabe" }],
       historique: [], idees: []
     },
     {
@@ -777,10 +790,10 @@ window.SITE_DATA = {
       bloc: "gps",
       fiche: true,
       statut: "en_lice",
-      sondage: { label: "~11%", niveau: "moyen", tendance: "stable" },
+      sondage: { label: "~13%", niveau: "moyen", tendance: "stable" },
       sondageHistorique: [
         { date: "2026-08-18", label: "18 août", valeur: 10.2, source: "Agrégat 90 j" },
-        { date: "2026-08-31", label: "31 août", valeur: 9.9, source: "Agrégat 5 sondages" }, { date: "2026-09-29", label: "29 sept.", valeur: 11, source: "IFOP" }, { date: "2026-10-08", label: "8 oct.", valeur: 10, source: "Toluna Harris Interactive" }, { date: "2026-10-22", label: "22 oct.", valeur: 13, source: "Ipsos bva" }, { date: "2026-11-05", label: "5 nov.", valeur: 11, source: "Toluna Harris Interactive" }],
+        { date: "2026-08-31", label: "31 août", valeur: 9.9, source: "Agrégat 5 sondages" }, { date: "2026-09-29", label: "29 sept.", valeur: 11, source: "IFOP" }, { date: "2026-10-08", label: "8 oct.", valeur: 10, source: "Toluna Harris Interactive" }, { date: "2026-10-22", label: "22 oct.", valeur: 13, source: "Ipsos bva" }, { date: "2026-11-05", label: "5 nov.", valeur: 11, source: "Toluna Harris Interactive" }, { date: "2026-11-13", label: "13 nov.", valeur: 13, source: "Elabe" }],
       historique: [],
       idees: ["Europe fédérale", "Taxation des méga-héritages", "Souveraineté technologique", "Soutien à l'Ukraine"],
       age: "46 ans (né le 15 octobre 1979 à Boulogne-Billancourt)",
@@ -957,14 +970,14 @@ window.SITE_DATA = {
     // ================= BLOC CENTRAL =================
     {
       slug: "edouard-philippe",
-      programme_publie: { niveau: "partiel", detail: "Quatre pages d'orientations publiées sur le site de campagne, sans volet santé, laïcité, agriculture, logement ni défense.", url: "https://avecedouard.fr/", verifie: "2026-11-09" },
+      programme_publie: { niveau: "partiel", detail: "Programme publié sur le site de campagne en quatre parties et une vingtaine de thèmes, dont sécurité, justice, immigration, défense, travail, retraites, finances publiques, école, famille et énergie. Aucun volet santé, logement, agriculture ni laïcité n'y figure au 17 novembre 2026.", url: "https://www.edouardphilippe.fr/programme", verifie: "2026-11-17" },
       nom: "Édouard Philippe",
       parti: "Horizons",
       bloc: "centre",
       fiche: true,
       statut: "en_lice",
-      sondage: { label: "~11%", niveau: "moyen", tendance: "baisse" },
-      sondageHistorique: [{ date: "2026-06-25", label: "25 juin", valeur: 16.5, source: "IFOP-Fiducial" }, { date: "2026-07-11", label: "11 juillet", valeur: 17.75, source: "Elabe" }, { date: "2026-08-18", label: "18 août", valeur: 16.4, source: "Agrégat 90 j" }, { date: "2026-08-31", label: "31 août", valeur: 16.9, source: "Agrégat 5 sondages" }, { date: "2026-09-29", label: "29 sept.", valeur: 16, source: "IFOP" }, { date: "2026-10-08", label: "8 oct.", valeur: 13, source: "Toluna Harris Interactive" }, { date: "2026-10-22", label: "22 oct.", valeur: 13, source: "Ipsos bva" }, { date: "2026-11-05", label: "5 nov.", valeur: 11, source: "Toluna Harris Interactive" }],
+      sondage: { label: "~12%", niveau: "moyen", tendance: "stable" },
+      sondageHistorique: [{ date: "2026-06-25", label: "25 juin", valeur: 16.5, source: "IFOP-Fiducial" }, { date: "2026-07-11", label: "11 juillet", valeur: 17.75, source: "Elabe" }, { date: "2026-08-18", label: "18 août", valeur: 16.4, source: "Agrégat 90 j" }, { date: "2026-08-31", label: "31 août", valeur: 16.9, source: "Agrégat 5 sondages" }, { date: "2026-09-29", label: "29 sept.", valeur: 16, source: "IFOP" }, { date: "2026-10-08", label: "8 oct.", valeur: 13, source: "Toluna Harris Interactive" }, { date: "2026-10-22", label: "22 oct.", valeur: 13, source: "Ipsos bva" }, { date: "2026-11-05", label: "5 nov.", valeur: 11, source: "Toluna Harris Interactive" }, { date: "2026-11-13", label: "13 nov.", valeur: 12, source: "Elabe" }],
       historique: [],
       idees: ["Règle d'or budgétaire", "Refonte école « post-Ferry »", "3 référendums", "Retraite par capitalisation"],
       age: "55 ans (né en 1970 à Rouen)",
@@ -993,7 +1006,7 @@ window.SITE_DATA = {
         europe: ["Ancrage pro-européen général, sans doctrine détaillée et sourcée identifiée à ce stade"]
       },
       positions: {
-        retraites:   { stance: "contre",  detail: "Maintien de l'âge légal à 64 ans, incitations fortes à travailler plus longtemps, contribution accrue des retraités et introduction d'une dose de capitalisation soumise à référendum." },
+        retraites:   { stance: "contre",  detail: "Porte progressivement l'âge légal à 65 ans et la durée de cotisation à 45 annuités en moins de dix ans, avec des départs anticipés maintenus pour environ un actif sur trois, et généralise une capitalisation collective." },
         immigration: { stance: "nuance",  detail: "Immigration « choisie et contrôlée » : quotas ciblés sur les métiers en tension, mais durcissement du regroupement familial." },
         europe:      { stance: "pour",    detail: "Ancrage pro-européen dans la continuité de son passage à Matignon, sans détail doctrinal précis identifié." },
         nucleaire:   { stance: "pour",    detail: "Défend un mix articulé autour du nucléaire et des renouvelables ; ancien salarié d'AREVA." },
@@ -1107,8 +1120,8 @@ window.SITE_DATA = {
       bloc: "centre",
       fiche: true,
       statut: "en_lice",
-      sondage: { label: "~6%", niveau: "moyen", tendance: "stable" },
-      sondageHistorique: [{ date: "2026-06-25", label: "25 juin", valeur: 8, source: "IFOP-Fiducial" }, { date: "2026-07-11", label: "11 juillet", valeur: 8, source: "Elabe" }, { date: "2026-08-18", label: "18 août", valeur: 11.3, source: "Agrégat 90 j" }, { date: "2026-08-31", label: "31 août", valeur: 7.7, source: "Agrégat 5 sondages" }, { date: "2026-09-29", label: "29 sept.", valeur: 8, source: "IFOP" }, { date: "2026-10-08", label: "8 oct.", valeur: 5, source: "Toluna Harris Interactive" }, { date: "2026-10-22", label: "22 oct.", valeur: 4, source: "Ipsos bva" }, { date: "2026-11-05", label: "5 nov.", valeur: 6, source: "Toluna Harris Interactive" }],
+      sondage: { label: "~5,5%", niveau: "moyen", tendance: "stable" },
+      sondageHistorique: [{ date: "2026-06-25", label: "25 juin", valeur: 8, source: "IFOP-Fiducial" }, { date: "2026-07-11", label: "11 juillet", valeur: 8, source: "Elabe" }, { date: "2026-08-18", label: "18 août", valeur: 11.3, source: "Agrégat 90 j" }, { date: "2026-08-31", label: "31 août", valeur: 7.7, source: "Agrégat 5 sondages" }, { date: "2026-09-29", label: "29 sept.", valeur: 8, source: "IFOP" }, { date: "2026-10-08", label: "8 oct.", valeur: 5, source: "Toluna Harris Interactive" }, { date: "2026-10-22", label: "22 oct.", valeur: 4, source: "Ipsos bva" }, { date: "2026-11-05", label: "5 nov.", valeur: 6, source: "Toluna Harris Interactive" }, { date: "2026-11-13", label: "13 nov.", valeur: 5.5, source: "Elabe" }],
       historique: [],
       idees: ["« Droit au brut » / salaires", "Brevet obligatoire", "Quotas immigration", "Plan IA 20M salariés"],
       age: "37 ans (né le 16 mars 1989 à Clamart)",
@@ -1220,8 +1233,8 @@ window.SITE_DATA = {
       bloc: "droite",
       fiche: true,
       statut: "en_lice",
-      sondage: { label: "~7%", niveau: "moyen", tendance: "stable" },
-      sondageHistorique: [{ date: "2026-06-25", label: "25 juin", valeur: 8, source: "IFOP-Fiducial" }, { date: "2026-07-11", label: "11 juillet", valeur: 8, source: "Elabe" }, { date: "2026-08-18", label: "18 août", valeur: 8.2, source: "Agrégat 90 j" }, { date: "2026-08-31", label: "31 août", valeur: 7.6, source: "Agrégat 5 sondages" }, { date: "2026-09-29", label: "29 sept.", valeur: 7, source: "IFOP" }, { date: "2026-10-08", label: "8 oct.", valeur: 7, source: "Toluna Harris Interactive" }, { date: "2026-10-22", label: "22 oct.", valeur: 7.5, source: "Ipsos bva" }, { date: "2026-11-05", label: "5 nov.", valeur: 7, source: "Toluna Harris Interactive" }],
+      sondage: { label: "~6%", niveau: "moyen", tendance: "stable" },
+      sondageHistorique: [{ date: "2026-06-25", label: "25 juin", valeur: 8, source: "IFOP-Fiducial" }, { date: "2026-07-11", label: "11 juillet", valeur: 8, source: "Elabe" }, { date: "2026-08-18", label: "18 août", valeur: 8.2, source: "Agrégat 90 j" }, { date: "2026-08-31", label: "31 août", valeur: 7.6, source: "Agrégat 5 sondages" }, { date: "2026-09-29", label: "29 sept.", valeur: 7, source: "IFOP" }, { date: "2026-10-08", label: "8 oct.", valeur: 7, source: "Toluna Harris Interactive" }, { date: "2026-10-22", label: "22 oct.", valeur: 7.5, source: "Ipsos bva" }, { date: "2026-11-05", label: "5 nov.", valeur: 7, source: "Toluna Harris Interactive" }, { date: "2026-11-13", label: "13 nov.", valeur: 6, source: "Elabe" }],
       historique: [],
       idees: ["Fermeté sécuritaire", "1M logements en 5 ans", "Suppression ZAN", "Immigration restrictive"],
       age: "65 ans (né le 20 novembre 1960 à Cholet)",
@@ -1333,7 +1346,7 @@ window.SITE_DATA = {
       statut: "en_lice",
       age: "57 ans (né le 2 février 1969 à Limoges)",
       fonction_actuelle: "Maire de Cannes depuis 2014 et président de l'Association des maires de France depuis 2021",
-      sondage: { label: "< 1%", niveau: "faible", tendance: "stable" },
+      sondage: { label: "8 à 10,5%", niveau: "moyen", tendance: "hausse" },
       idees: ["Baisse massive de la dépense publique", "Décentralisation en provinces", "Retraite à 65 ans et capitalisation", "Immigration divisée par huit"],
       parcours: {
         formation: "Études à Limoges puis à Cannes, avant l'Institut d'études politiques de Bordeaux (promotion 1992).",
@@ -1449,7 +1462,7 @@ window.SITE_DATA = {
     // ================= EXTRÊME DROITE =================
     {
       slug: "marine-le-pen",
-      programme_publie: { niveau: "aucun", detail: "Aucune page de programme présidentiel publiée à ce jour sur le site du Rassemblement national.", verifie: "2026-11-09" },
+      programme_publie: { niveau: "aucun", detail: "Aucun programme présidentiel complet publié à ce jour. Le Rassemblement national présente son projet par volets lors de conférences de presse : contre-budget le 6 octobre 2026, réforme des retraites le 17 novembre 2026.", verifie: "2026-11-17" },
       nom: "Marine Le Pen",
       parti: "Rassemblement National",
       bloc: "exdroite",
@@ -1457,8 +1470,8 @@ window.SITE_DATA = {
       statut: "en_lice",
       note: "⚖️",
       noteDetail: "Condamnée en appel le 07/07/2026. Pourvoi en cassation annoncé (suspensif) ; décision attendue au plus tard début avril 2027, après la date limite de dépôt des candidatures. Campagne en « binôme » avec J. Bardella.",
-      sondage: { label: "~36%", niveau: "fort", tendance: "stable" },
-      sondageHistorique: [{ date: "2026-06-25", label: "25 juin", valeur: 34.5, source: "IFOP-Fiducial" }, { date: "2026-07-11", label: "11 juillet", valeur: 34.75, source: "Elabe" }, { date: "2026-08-18", label: "18 août", valeur: 35.8, source: "Agrégat 90 j" }, { date: "2026-08-31", label: "31 août", valeur: 35.6, source: "Agrégat 5 sondages" }, { date: "2026-09-29", label: "29 sept.", valeur: 32, source: "IFOP" }, { date: "2026-10-08", label: "8 oct.", valeur: 35, source: "Toluna Harris Interactive" }, { date: "2026-10-22", label: "22 oct.", valeur: 33.5, source: "Ipsos bva" }, { date: "2026-11-05", label: "5 nov.", valeur: 36, source: "Toluna Harris Interactive" }],
+      sondage: { label: "~33%", niveau: "fort", tendance: "stable" },
+      sondageHistorique: [{ date: "2026-06-25", label: "25 juin", valeur: 34.5, source: "IFOP-Fiducial" }, { date: "2026-07-11", label: "11 juillet", valeur: 34.75, source: "Elabe" }, { date: "2026-08-18", label: "18 août", valeur: 35.8, source: "Agrégat 90 j" }, { date: "2026-08-31", label: "31 août", valeur: 35.6, source: "Agrégat 5 sondages" }, { date: "2026-09-29", label: "29 sept.", valeur: 32, source: "IFOP" }, { date: "2026-10-08", label: "8 oct.", valeur: 35, source: "Toluna Harris Interactive" }, { date: "2026-10-22", label: "22 oct.", valeur: 33.5, source: "Ipsos bva" }, { date: "2026-11-05", label: "5 nov.", valeur: 36, source: "Toluna Harris Interactive" }, { date: "2026-11-13", label: "13 nov.", valeur: 33, source: "Elabe" }],
       parrainagesPromesses: [
         { date: "2026-09-02", label: "2 septembre 2026", valeur: 400, libelle: "plus de 400", origine: "declaration", source: "Louis Aliot (RN), sur BFMTV", url: "https://www.shango.media/bfm-tv-presidentielle-2027-louis-aliot-affirme-que-le-rn-a-deja-plus-de-400-parrainages-delus-mais-deplore-un-systeme-tres-imparfait-11798914" }
       ],
@@ -1517,7 +1530,7 @@ window.SITE_DATA = {
       fact_checks_note: "Recherche approfondie (une quinzaine de requêtes ciblées AFP Factuel, Les Décodeurs, CheckNews) : aucun fact-check de ces trois médias précis n'a pu être identifié pour Marine Le Pen ; les deux items ci-dessus proviennent de vérifications journalistiques équivalentes.",
       positions_10_sujets: {
         pouvoir_achat: { synthese: "« Prime de Pouvoir d'Achat » de 80€/mois pour bas revenus et petites retraites (jusqu'à 1500€/mois), financée par une contribution de 3% sur les importations ; incitation des entreprises à augmenter les salaires de 10% (jusqu'à 3 SMIC).", direction: "primes ciblées et protectionnisme" },
-        retraites: { synthese: "Refuse tout report de l'âge légal, veut le maintenir/ramener à 60-62 ans ; des divergences internes existent avec J. Bardella sur les modalités précises.", direction: "retour à 60-62 ans" },
+        retraites: { synthese: "Abroge la réforme de 2023 au 1er janvier 2028. Âge légal ramené à 62 ans avec 42 annuités, et à 60 ans avec 40 annuités pour ceux qui ont commencé à travailler avant 20 ans. Crée un pilier de capitalisation obligatoire et durcit la validation des trimestres et la décote. Réforme présentée le 17 novembre 2026.", direction: "retour à 62 ans, 60 ans pour les carrières précoces", source: { nom: "France 24, 17 novembre 2026", url: "https://www.france24.com/fr/france/20261117-france-presidentielle-2027-reforme-des-retraites-marine-le-pen-depart-a-60-ou-62-ans-capitalisation-conditions-durcies" } },
         securite: { synthese: "Loi de programmation sécurité-justice (+7,7 Md€ sur 5 ans), +7000 policiers et gendarmes, présomption de légitime défense pour les forces de l'ordre.", direction: "renforcement des moyens et de l'autorité" },
         immigration: { synthese: "Fin de l'immigration de peuplement, suppression du droit du sol, traitement de l'asile à l'étranger, expulsions systématiques des étrangers délinquants.", direction: "fin de l'immigration de peuplement" },
         sante: { synthese: "20 Md€ pour le système de santé, suppression des ARS au profit des préfets, moratoire sur la fermeture de lits, +10% de salaires pour le personnel soignant.", direction: "renationalisation de la gouvernance hospitalière" },
@@ -1539,6 +1552,13 @@ window.SITE_DATA = {
       ],
       soutiens_note: "La divergence Bardella/Le Pen sur les retraites (mai-juillet 2026) est le principal point de tension interne identifié.",
       engagements: [
+        {
+          date: "2026-11-17", label: "17 novembre 2026", theme: "retraites",
+          resume: "Abroge la réforme de 2023 au 1er janvier 2028. Ramène l'âge légal à 62 ans avec 42 annuités, et à 60 ans avec 40 annuités pour ceux qui ont commencé à travailler avant 20 ans, avec des paliers intermédiaires selon l'âge du premier emploi stable. Crée un pilier de capitalisation obligatoire, d'abord financé par le Fonds de réserve pour les retraites, et durcit la validation des trimestres ainsi que la décote pour carrière incomplète.",
+          contexte: "Conférence de presse de présentation de la réforme, avec Jordan Bardella et Jean-Philippe Tanguy",
+          source: { nom: "France 24", url: "https://www.france24.com/fr/france/20261117-france-presidentielle-2027-reforme-des-retraites-marine-le-pen-depart-a-60-ou-62-ans-capitalisation-conditions-durcies" },
+          statut: "pris"
+        },
         {
           date: "2026-10-14", label: "14 octobre 2026", theme: "institutions",
           resume: "Réclame la démission de Richard Ferrand de la présidence du Conseil constitutionnel, après que celui-ci a estimé que la Constitution ne peut être révisée par référendum au titre de l'article 11. Maintient son projet de référendum sur l'immigration par cette voie.",
@@ -1572,7 +1592,7 @@ window.SITE_DATA = {
       quizCompatScores: {
         europe_3: -2,
         retraites_3: 2,
-        retraites_1: 2, retraites_2: -1, immigration_1: 2, immigration_2: -2, securite_1: 2, securite_2: -2,
+        retraites_1: 1, retraites_2: 2, immigration_1: 2, immigration_2: -2, securite_1: 2, securite_2: -2,
         ecologie_1: 2, ecologie_2: -1, ecologie_3: -2, laicite_1: 2, agriculture_1: 2, numerique_1: 2, defense_1: 2, pouvoir_achat_1: 0, pouvoir_achat_2: 1, dette_1: 0,
         europe_1: 2, europe_2: -2, institutions_1: 2, institutions_2: -1, education_1: -1, education_2: 0, sante_1: 1
       }
@@ -1584,8 +1604,8 @@ window.SITE_DATA = {
       bloc: "exdroite",
       fiche: true,
       statut: "en_lice",
-      sondage: { label: "~2%", niveau: "faible", tendance: "stable" },
-      sondageHistorique: [{ date: "2026-06-25", label: "25 juin", valeur: 2, source: "IFOP-Fiducial" }, { date: "2026-07-11", label: "11 juillet", valeur: 2, source: "Elabe" }, { date: "2026-08-18", label: "18 août", valeur: 2, source: "Agrégat 90 j" }, { date: "2026-09-29", label: "29 sept.", valeur: 1, source: "IFOP" }, { date: "2026-10-08", label: "8 oct.", valeur: 2, source: "Toluna Harris Interactive" }, { date: "2026-10-22", label: "22 oct.", valeur: 1.5, source: "Ipsos bva" }, { date: "2026-11-05", label: "5 nov.", valeur: 2, source: "Toluna Harris Interactive" }],
+      sondage: { label: "~3%", niveau: "faible", tendance: "stable" },
+      sondageHistorique: [{ date: "2026-06-25", label: "25 juin", valeur: 2, source: "IFOP-Fiducial" }, { date: "2026-07-11", label: "11 juillet", valeur: 2, source: "Elabe" }, { date: "2026-08-18", label: "18 août", valeur: 2, source: "Agrégat 90 j" }, { date: "2026-09-29", label: "29 sept.", valeur: 1, source: "IFOP" }, { date: "2026-10-08", label: "8 oct.", valeur: 2, source: "Toluna Harris Interactive" }, { date: "2026-10-22", label: "22 oct.", valeur: 1.5, source: "Ipsos bva" }, { date: "2026-11-05", label: "5 nov.", valeur: 2, source: "Toluna Harris Interactive" }, { date: "2026-11-13", label: "13 nov.", valeur: 3, source: "Elabe" }],
       historique: [
         { annee: 2012, resultat: "1.8%" },
         { annee: 2017, resultat: "4.7%" },
@@ -1677,7 +1697,7 @@ window.SITE_DATA = {
       note: "ℹ️",
       noteDetail: "A déclaré le 17 septembre 2026 sur BFMTV « je suis candidat à la présidence de la République ». Son entourage annonce une déclaration formelle de candidature à l'automne.",
       sondage: { label: "~4%", niveau: "moyen", tendance: "stable" },
-      sondageHistorique: [{ date: "2026-09-29", label: "29 sept.", valeur: 4, source: "IFOP" }, { date: "2026-10-08", label: "8 oct.", valeur: 5, source: "Toluna Harris Interactive" }, { date: "2026-10-22", label: "22 oct.", valeur: 4.5, source: "Ipsos bva" }, { date: "2026-11-05", label: "5 nov.", valeur: 4, source: "Toluna Harris Interactive" }],
+      sondageHistorique: [{ date: "2026-09-29", label: "29 sept.", valeur: 4, source: "IFOP" }, { date: "2026-10-08", label: "8 oct.", valeur: 5, source: "Toluna Harris Interactive" }, { date: "2026-10-22", label: "22 oct.", valeur: 4.5, source: "Ipsos bva" }, { date: "2026-11-05", label: "5 nov.", valeur: 4, source: "Toluna Harris Interactive" }, { date: "2026-11-13", label: "13 nov.", valeur: 4, source: "Elabe" }],
       historique: [{ annee: 2022, resultat: "7.07%" }], idees: [],
     },
     {
@@ -1699,14 +1719,14 @@ window.SITE_DATA = {
       programme_publie: { niveau: "aucun", detail: "Candidat déclaré le 9 novembre 2026. Il indique travailler son programme avec une équipe d'une vingtaine de personnes.", verifie: "2026-11-09" }, nom: "Teddy Riner", parti: "Sans étiquette", bloc: "inclassable", fiche: false,
       note: "ℹ️",
       noteDetail: "Judoka, quintuple champion olympique et onze fois champion du monde, né à Pointe-à-Pitre. A annoncé sa candidature le 9 novembre 2026 sur X et dans Le Parisien, en se disant « ni de droite ni de gauche » et en visant le rôle de « président qui fédère ». Son programme est en cours d'élaboration avec une équipe d'une vingtaine de personnes : aucune position détaillée n'est documentée à ce stade. Il dit vouloir poursuivre sa carrière sportive jusqu'aux Jeux de 2028.",
-      sondage: { label: "non testé", niveau: "faible", tendance: "stable" },
+      sondage: { label: "~4,5%", niveau: "moyen", tendance: "stable" },
       historique: [], idees: ["Réforme des retraites jugée indispensable", "Réduction des dépenses publiques", "Rapprochement du salaire net et du salaire brut par allègement de charges", "Lutte contre le racisme"]
     },
     {
       slug: "natacha-polony", nom: "Natacha Polony", parti: "Sans étiquette", bloc: "inclassable", fiche: false,
       note: "ℹ️",
       noteDetail: "Essayiste et journaliste, ancienne directrice de Marianne. A annoncé sa candidature le 14 octobre 2026 sur France Inter, sous le slogan « Nous sommes la France », en se présentant comme une candidature de rassemblement distincte des forces qui divisent et des responsables déjà passés au pouvoir.",
-      sondage: { label: "non testé", niveau: "faible", tendance: "stable" },
+      sondage: { label: "~1,5%", niveau: "faible", tendance: "stable" },
       historique: [], idees: ["Reconstruction de la puissance industrielle", "Souveraineté énergétique", "Restauration de l'autorité de l'école", "Lutte contre la corruption"]
     },
     {
