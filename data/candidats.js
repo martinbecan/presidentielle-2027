@@ -172,6 +172,7 @@ window.SITE_DATA = {
     { date: "2026-11-23", dateLabel: "23 novembre 2026", titre: "Baromètre Toluna Harris Interactive pour M6, RTL et L'Express, vague 10, réalisé les 18 et 19 novembre auprès de 2 088 inscrits. L'institut ajoute pour la première fois David Lisnard, Teddy Riner et Dominique de Villepin à son hypothèse principale : Marine Le Pen 31 %, Jean-Luc Mélenchon 18 %, Raphaël Glucksmann et David Lisnard 11 %, Édouard Philippe 9 %. La liste des candidats testés ayant changé, ce relevé ne se compare pas aux vagues précédentes de l'institut ; il entre dans la nouvelle série de référence du site, ouverte le 14 novembre", candidatSlug: null, source: { nom: "Toluna Harris Interactive, notice à la Commission des sondages", url: "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10393-pres-iv-vague-10-toluna-harris-interactive-23-novembre.pdf" }, categorie: "campagne", future: false },
     { date: "2026-11-25", dateLabel: "25 novembre 2026", titre: "David Lisnard est réélu président de l'Association des maires de France avec 72,06 % des voix face à Philippe Laurent, maire de Sceaux, pour un troisième mandat. Il avait annoncé se mettre en retrait de l'association pendant la campagne officielle", candidatSlug: "david-lisnard", source: { nom: "Association des maires de France", url: "https://www.amf.asso.fr/documents-david-lisnard-reelu-la-presidence-lamf-avec-7206--voix/43426" }, categorie: "campagne", future: false },
     { date: "2026-11-26", dateLabel: "26 novembre 2026", titre: "Sondage OpinionWay pour CNews, réalisé les 25 et 26 novembre auprès de 912 inscrits : Marine Le Pen 33 %, Jean-Luc Mélenchon 16 %, David Lisnard 12 %, Raphaël Glucksmann 10 %, Édouard Philippe 8 %. Au second tour, Marine Le Pen battrait David Lisnard 55 contre 45, l'écart le plus serré des duels testés", candidatSlug: null, source: { nom: "CNews", url: "https://www.cnews.fr/france/2026-11-26/presidentielle-2027-marine-le-pen-toujours-favorite-david-lisnard-simpose-en-3e" }, categorie: "campagne", future: false },
+    { date: "2026-11-26", dateLabel: "26 novembre 2026", titre: "Édouard Philippe présente le volet santé de son programme : une « obligation de solidarité » d'au moins une semaine par an pour chaque médecin dans les zones qui manquent de soignants, 14 000 médecins formés par an et de nouvelles vaccinations obligatoires (grippe pour les soignants et les résidents d'Ehpad, papillomavirus)", candidatSlug: "edouard-philippe", categorie: "campagne", future: false, source: { nom: "France 24 (AFP)", url: "https://www.france24.com/fr/info-en-continu/20261126-pr%C3%A9sidentielle-pour-la-sant%C3%A9-les-ordonnances-d-%C3%A9douard-philippe" } },
     { date: "2026-12-06", dateLabel: "6 décembre 2026", titre: "Meeting de lancement de la campagne de Raphaël Glucksmann au Paris Event Center. Son site de campagne ne présente pas encore de programme ; un premier volet, écologique, a été présenté le 9 novembre", candidatSlug: "raphael-glucksmann", source: { nom: "glucks2027.fr, site officiel", url: "https://glucks2027.fr/" }, categorie: "campagne", future: true },
     { date: "2026-12-10", dateLabel: "10 décembre 2026", titre: "Vote des adhérents des Écologistes, du 10 au 13 décembre, sur la stratégie présidentielle du parti. Trois options étaient annoncées avant leur validation par la direction le 26 novembre : maintien de la candidature de Marine Tondelier, soutien à Jean-Luc Mélenchon ou soutien à Raphaël Glucksmann", candidatSlug: "marine-tondelier", source: { nom: "Reporterre", url: "https://reporterre.net/Marine-Tondelier-prete-a-rallier-Jean-Luc-Melenchon-de-nombreux-soutiens-et-quelques" }, categorie: "campagne", future: true },
     { date: "2026-12-16", dateLabel: "16 décembre 2026", titre: "Audience de la chambre criminelle de la Cour de cassation sur les questions prioritaires de constitutionnalité soulevées par Marine Le Pen et ses coprévenus. Décision en principe rendue le jour même : soit les questions sont transmises au Conseil constitutionnel, qui a trois mois pour répondre, soit une audience est fixée pour examiner les pourvois", candidatSlug: "marine-le-pen", source: { nom: "Sud Ouest (AFP), d'après le communiqué n° 3 de la Cour de cassation", url: "https://www.sudouest.fr/politique/proces-du-rn-les-questions-prioritaires-de-constitutionnalite-de-marine-le-pen-seront-examinees-le-16-decembre-31099093.php" }, categorie: "justice", future: true },
@@ -989,7 +990,7 @@ window.SITE_DATA = {
     // ================= BLOC CENTRAL =================
     {
       slug: "edouard-philippe",
-      programme_publie: { niveau: "partiel", detail: "Programme publié sur le site de campagne en quatre parties et une vingtaine de thèmes, dont sécurité, justice, immigration, défense, travail, retraites, finances publiques, école, famille et énergie. Aucun volet santé, logement, agriculture ni laïcité n'y figure au 17 novembre 2026.", url: "https://www.edouardphilippe.fr/programme", verifie: "2026-11-17" },
+      programme_publie: { niveau: "partiel", detail: "Premier volume du programme présenté le 17 novembre 2026 et mis en ligne le lendemain sur le site de campagne, par thèmes (sécurité, justice, immigration, retraites, finances publiques, école, famille, énergie, etc.). Le volet santé a été ajouté le 26 novembre. D'autres volumes sont annoncés au fil de la campagne ; logement, agriculture et laïcité n'y figurent pas au 29 novembre 2026.", url: "https://www.edouardphilippe.fr/programme", verifie: "2026-11-29" },
       nom: "Édouard Philippe",
       parti: "Horizons",
       bloc: "centre",
@@ -1017,19 +1018,19 @@ window.SITE_DATA = {
         ]
       },
       programme: {
-        economie: ["Réduction du déficit public de 5,1% à 2% du PIB d'ici 2032 via une « règle d'or » budgétaire", "Baisse des impôts de production pour favoriser relocalisations et emploi"],
-        social: ["Maintien de l'âge légal à 64 ans avec incitations à travailler plus longtemps", "Contribution accrue demandée aux retraités"],
+        economie: ["Règle d'or budgétaire inscrite dans la Constitution par référendum dès le début du quinquennat, et déficit ramené sous 2,5 % du PIB à la fin du quinquennat (près de 150 Md€ d'économies)", "Aucun nouvel impôt pendant cinq ans ; 250 000 postes de fonctionnaires en moins sur le quinquennat"],
+        social: ["Âge de départ porté progressivement à 65 ans et durée de cotisation à 45 ans, en moins de dix ans, avec des départs anticipés maintenus (santé, carrières longues)", "Capitalisation collective généralisée à tous les salariés, et indemnisation chômage limitée à 12 mois pour les moins de 50 ans"],
         ecologie: ["Mix énergétique fondé sur le nucléaire et les renouvelables", "Rénovation des logements, écoles, hôpitaux ; lutte contre les îlots de chaleur urbains"],
-        securite: ["Réforme de la justice envisagée par voie d'ordonnances"],
+        securite: ["Rétablissement des peines planchers, peines de prison courtes dès la première infraction, 30 000 places de prison", "« État d'urgence narco » dans les zones les plus touchées par le trafic de drogue"],
         institutions: ["3 référendums : retraites/capitalisation, règle d'or budgétaire, habilitation à légiférer par ordonnances", "Refonte du système scolaire dite « post-Ferry »"],
         europe: ["Ancrage pro-européen général, sans doctrine détaillée et sourcée identifiée à ce stade"]
       },
       positions: {
         retraites:   { stance: "contre",  detail: "Porte progressivement l'âge légal à 65 ans et la durée de cotisation à 45 annuités en moins de dix ans, avec des départs anticipés maintenus pour environ un actif sur trois, et généralise une capitalisation collective." },
-        immigration: { stance: "nuance",  detail: "Immigration « choisie et contrôlée » : quotas ciblés sur les métiers en tension, mais durcissement du regroupement familial." },
+        immigration: { stance: "nuance",  detail: "Veut diviser par deux l'immigration légale, suspendre le regroupement familial pendant le quinquennat, dénoncer l'accord franco-algérien de 1968 et choisir l'immigration de travail par des quotas." },
         europe:      { stance: "pour",    detail: "Ancrage pro-européen dans la continuité de son passage à Matignon, sans détail doctrinal précis identifié." },
         nucleaire:   { stance: "pour",    detail: "Défend un mix articulé autour du nucléaire et des renouvelables ; ancien salarié d'AREVA." },
-        dette:       { stance: "pour",    detail: "Objectif de réduction du déficit de 5,1% à 2% du PIB d'ici 2032 via une règle d'or budgétaire inscrite dans la Constitution." }
+        dette:       { stance: "pour",    detail: "Règle d'or budgétaire inscrite dans la Constitution par référendum, et déficit ramené sous 2,5 % du PIB à la fin du quinquennat, soit près de 150 Md€ d'économies, sans nouvel impôt." },
       },
       sources: [
         "https://en.wikipedia.org/wiki/%C3%89douard_Philippe",
@@ -1051,21 +1052,21 @@ window.SITE_DATA = {
       ],
       fact_checks_note: "Aucun fact-check d'AFP Factuel, Les Décodeurs ou CheckNews trouvé sur Édouard Philippe pour 2025-2026. Élément factuel judiciaire notable à signaler pour la neutralité : le Parquet national financier a ouvert début mai 2026 une enquête visant Édouard Philippe pour détournement de fonds publics, favoritisme et prise illégale d'intérêts, concernant le financement (2,154 M€) d'une association gérant la « Cité numérique » du Havre ; faits contestés par l'intéressé, enquête en cours, sans mise en examen ni jugement à ce stade.",
       positions_10_sujets: {
-        pouvoir_achat: { synthese: "Prime exceptionnelle ciblée sur les classes moyennes et indexation des retraites et minima sociaux sur l'inflation réelle.", direction: "soutien ciblé classes moyennes", source: { nom: "Euronews, 9 octobre 2026", url: "https://fr.euronews.com/2026/10/09/presidentielle-2027-edouard-philippe-mise-sur-le-travail-et-la-reduction-des-depenses-publ" } },
+        pouvoir_achat: { synthese: "Augmente le salaire net en redistribuant une partie des économies faites sur les retraites, le chômage et les arrêts maladie, et exonère d'impôt et de cotisations salariales les heures travaillées au-delà de 35 heures par semaine. Crée une allocation familiale unique de 350 € par mois dès le premier enfant, dégressive avec le revenu, et supprime l'impôt sur le revenu des classes moyennes pendant les trois premières années de l'enfant.", direction: "travail mieux payé, aide dès le premier enfant", source: { nom: "Programme d'Édouard Philippe, page Travail et salaires", url: "https://www.edouardphilippe.fr/programme/travail" } },
         retraites: { synthese: "Porte l'âge légal à 65 ans et la durée de cotisation à 45 annuités en moins de dix ans, avec un départ maintenu entre 60 et 64 ans pour environ un actif sur trois, et un fonds de capitalisation collectif obligatoire. Position annoncée le 29 septembre 2026 ; il défendait jusque-là le maintien à 64 ans et une capitalisation soumise à référendum.", direction: "65 ans, 45 annuités et capitalisation obligatoire", source: { nom: "Public Sénat, 29 septembre 2026", url: "https://www.publicsenat.fr/actualites/politique/retraites-edouard-philippe-sort-du-bois-et-propose-un-age-de-depart-a-65-ans" } },
-        securite: { synthese: "Renforcement de la sécurité au quotidien présenté comme un des piliers de campagne, aux côtés de l'école et des retraites.", direction: "fermeté" },
-        immigration: { synthese: "Immigration « choisie et contrôlée » : quotas ciblés sur les métiers en tension, mais durcissement du regroupement familial.", direction: "immigration choisie et contrôlée", source: { nom: "Euronews, 9 octobre 2026", url: "https://fr.euronews.com/2026/10/09/presidentielle-2027-edouard-philippe-mise-sur-le-travail-et-la-reduction-des-depenses-publ" } },
-        sante: { synthese: "Recrutement massif de personnels soignants et création d'un grand service public de santé décentralisé.", direction: "renforcement du service public" },
+        securite: { synthese: "Rétablit les peines planchers, prononce des peines de prison courtes dès la première infraction, supprime le juge d'application des peines et construit 30 000 places de prison. Crée un « état d'urgence narco » dans les zones les plus touchées, avec un usage ciblé de la reconnaissance faciale, et applique aux casseurs les mesures de prévention utilisées contre le terrorisme.", direction: "fermeté pénale", source: { nom: "Programme d'Édouard Philippe, page Sécurité", url: "https://www.edouardphilippe.fr/programme/securite" } },
+        immigration: { synthese: "Divise par deux l'immigration légale, suspend le regroupement familial pendant le quinquennat, choisit l'immigration de travail par des quotas, dénonce l'accord franco-algérien de 1968, recourt à des « centres de retour » à l'étranger et rétablit la double peine.", direction: "réduction de moitié de l'immigration légale", source: { nom: "Programme d'Édouard Philippe, page Immigration", url: "https://www.edouardphilippe.fr/programme/immigration" } },
+        sante: { synthese: "Impose à chaque médecin une « obligation de solidarité » d'au moins une semaine par an dans les zones qui manquent de soignants, et une régulation de l'installation si la négociation avec les médecins échoue. Forme 14 000 médecins par an, plafonne les dépassements d'honoraires et rend obligatoires la vaccination contre la grippe des soignants et des résidents d'Ehpad et celle contre les papillomavirus.", direction: "accès aux soins, régulation en dernier recours", source: { nom: "Programme d'Édouard Philippe, page Santé", url: "https://www.edouardphilippe.fr/programme/sante" } },
         ecologie: { synthese: "Mix nucléaire-renouvelables avec 6 à 8 nouveaux EPR et un plan de 80 Md€ sur 5 ans pour la rénovation thermique ; adaptation aux canicules au cœur du débat.", direction: "nucléaire et renouvelables", source: { nom: "Euronews, 9 octobre 2026", url: "https://fr.euronews.com/2026/10/09/presidentielle-2027-edouard-philippe-mise-sur-le-travail-et-la-reduction-des-depenses-publ" } },
-        education: { synthese: "« Refonte » de l'école présentée comme la plus importante depuis Jules Ferry : fondamentaux dès le CP, 50 lycées d'excellence en région.", direction: "retour aux fondamentaux, exigence" },
+        education: { synthese: "Augmente de 20 % en moyenne le salaire des enseignants sur le quinquennat, crée un statut d'école publique autonome pour les établissements volontaires, un soutien scolaire universel et recrée des écoles normales. Réduit la taille des classes en maternelle et en primaire, recentrée sur lire, écrire, compter, et interdit strictement le téléphone portable jusqu'au lycée.", direction: "autonomie des établissements, fondamentaux", source: { nom: "Programme d'Édouard Philippe, page École", url: "https://www.edouardphilippe.fr/programme/ecole" } },
         europe: { synthese: "Souveraineté européenne sur la technologie, la défense, l'énergie et la finance ; maintien plein dans l'OTAN plutôt qu'une armée européenne intégrée.", direction: "souveraineté européenne atlantiste" },
-        dette: { synthese: "Objectif de réduction du déficit de 5,1% à 2% du PIB d'ici 2032 via une règle d'or budgétaire inscrite dans la Constitution.", direction: "règle d'or budgétaire constitutionnelle", source: { nom: "Euronews, 9 octobre 2026", url: "https://fr.euronews.com/2026/10/09/presidentielle-2027-edouard-philippe-mise-sur-le-travail-et-la-reduction-des-depenses-publ" } },
+        dette: { synthese: "Fait adopter par référendum une règle d'or budgétaire inscrite dans la Constitution et ramène le déficit sous 2,5 % du PIB à la fin du quinquennat, soit près de 150 Md€ d'économies : moitié sur les dépenses sociales, un quart sur l'État et les collectivités, un quart attendu de la croissance. Aucun nouvel impôt pendant cinq ans, 250 000 postes de fonctionnaires en moins, trois jours de carence pour tous.", direction: "règle d'or et baisse de la dépense", source: { nom: "Programme d'Édouard Philippe, page Finances publiques", url: "https://www.edouardphilippe.fr/programme/comptes-publics" } },
         institutions: { synthese: "Dissolution de l'Assemblée dès son élection et trois référendums (retraites, règle d'or, habilitation à légiférer par ordonnances sur santé/éducation/justice).", direction: "référendums et dissolution" },
         laicite: { synthese: "Évoque une évolution du cadre de 1905 vers un « concordat » donnant à l'État un droit de regard sur l'organisation du culte musulman, une proposition contestée par des spécialistes de la laïcité comme s'écartant du principe de séparation.", direction: "révision du cadre de séparation, proposition controversée" },
         agriculture: { synthese: "Dénonce une tendance française à la « surtransposition » des réglementations européennes et défend un meilleur partage de la valeur pour que les agriculteurs vivent de leur travail, tout en maintenant des normes exigeantes dans les négociations commerciales.", direction: "allègement des surtranspositions, partage de la valeur" },
-        numerique: { synthese: "Inscrit l'intelligence artificielle au cœur de son projet, dans la continuité de l'axe porté par Gabriel Attal sur la souveraineté technologique.", direction: "souveraineté numérique, investissement en IA" },
+        numerique: { synthese: "Propose un « pacte européen de puissance numérique », veut faire de la France une championne de la puissance de calcul et former 100 000 ingénieurs par an ; l'intelligence artificielle doit aussi permettre de ne pas remplacer un fonctionnaire de bureau sur trois partant à la retraite.", direction: "puissance de calcul et formation d'ingénieurs", source: { nom: "Programme d'Édouard Philippe", url: "https://www.edouardphilippe.fr/programme" } },
         logement: { synthese: "Aligné avec Gabriel Attal sur le logement (100% de convergence relevée), privilégiant un choc de l'offre par la construction plutôt que la régulation des loyers.", direction: "choc de l'offre, priorité à la construction" },
-        defense: { synthese: "Vise un budget de défense à 3 % du PIB, avec 250 000 réservistes (contre 45 000), un service militaire volontaire porté à 50 000 places par an, un plan munitions et une production massive de drones tactiques. Défend une armée européenne commune en complément de l'OTAN, sans s'y substituer.", direction: "réarmement à 3 % du PIB, pilier européen complémentaire de l'OTAN" }
+        defense: { synthese: "Propose une loi de programmation militaire de « massification » (plus de soldats, de munitions et de drones), le rétablissement d'un service national obligatoire et universel, avec le choix entre une option militaire et des options civiles, et 250 000 réservistes contre 45 000. Veut qu'au moins 1 % de la richesse nationale des pays de l'Union soit consacré à des armements fabriqués en Europe, soutient pleinement l'Ukraine, qui a selon lui vocation à intégrer l'OTAN, et modernise la dissuasion nucléaire.", direction: "massification des armées, service national obligatoire", source: { nom: "Programme d'Édouard Philippe, page Défense", url: "https://www.edouardphilippe.fr/programme/defense" } },
       },
       soutiens: [
         { nom: "Nathalie Kosciusko-Morizet", fonction: "Ancienne ministre (ex-UMP)", type: "officiel" },
@@ -1078,6 +1079,63 @@ window.SITE_DATA = {
         { nom: "Gérald Darmanin", fonction: "Ministre de la Justice", type: "officiel" }
       ],
       engagements: [
+        {
+          date: "2026-11-26", label: "26 novembre 2026", theme: "sante",
+          resume: "Impose à chaque médecin, généraliste ou spécialiste, au moins une semaine par an de consultations ou de gardes dans les zones qui manquent de soignants, une obligation assortie d'une sanction si elle n'est pas respectée. Si la négociation avec les médecins sur leur répartition échoue, l'installation dans les zones bien dotées sera conditionnée au départ d'un confrère. Forme 14 000 médecins par an et plafonne les dépassements d'honoraires.",
+          contexte: "Présentation du volet santé de son programme, après une visite de l'Institut Curie",
+          source: { nom: "Programme d'Édouard Philippe, page Santé", url: "https://www.edouardphilippe.fr/programme/sante" },
+          statut: "pris"
+        },
+        {
+          date: "2026-11-18", label: "18 novembre 2026", theme: "defense",
+          resume: "Rétablit un service national obligatoire et universel, avec une option militaire et des options civiles, porte le nombre de réservistes de 45 000 à 250 000 et fait voter une loi de programmation militaire de « massification » des armées.",
+          contexte: "Premier volume du programme, présenté le 17 novembre et mis en ligne le 18",
+          source: { nom: "Programme d'Édouard Philippe, page Défense", url: "https://www.edouardphilippe.fr/programme/defense" },
+          statut: "pris"
+        },
+        {
+          date: "2026-11-18", label: "18 novembre 2026", theme: "pouvoir_achat",
+          resume: "Exonère d'impôt et de cotisations salariales toutes les heures travaillées au-delà de 35 heures par semaine, et supprime l'impôt sur le revenu des classes moyennes pendant les trois premières années de chaque enfant.",
+          contexte: "Premier volume du programme, présenté le 17 novembre et mis en ligne le 18",
+          source: { nom: "Programme d'Édouard Philippe, page Travail et salaires", url: "https://www.edouardphilippe.fr/programme/travail" },
+          divergence: { parRapportA: "2026-10-09", nature: "nuance", constat: "Le 9 octobre, selon Euronews, l'exonération de cotisations portait sur deux heures supplémentaires par semaine. Le programme mis en ligne l'étend à toutes les heures au-delà de 35 heures et y ajoute l'exonération d'impôt." },
+          statut: "pris"
+        },
+        {
+          date: "2026-11-18", label: "18 novembre 2026", theme: "securite",
+          resume: "Rétablit les peines planchers, prononce des peines de prison courtes dès la première infraction, supprime le juge d'application des peines pour qu'une peine prononcée soit exécutée, construit 30 000 places de prison pour les peines courtes et interdit aux magistrats de se syndiquer.",
+          contexte: "Premier volume du programme, présenté le 17 novembre et mis en ligne le 18",
+          source: { nom: "Programme d'Édouard Philippe, page Justice", url: "https://www.edouardphilippe.fr/programme/justice" },
+          statut: "pris"
+        },
+        {
+          date: "2026-11-18", label: "18 novembre 2026", theme: "immigration",
+          resume: "Suspend le regroupement familial pendant toute la durée du quinquennat, dénonce l'accord franco-algérien de 1968, rétablit la double peine pour les étrangers délinquants et recourt à des « centres de retour » à l'étranger pour exécuter les éloignements.",
+          contexte: "Premier volume du programme, présenté le 17 novembre et mis en ligne le 18",
+          source: { nom: "Programme d'Édouard Philippe, page Immigration", url: "https://www.edouardphilippe.fr/programme/immigration" },
+          statut: "pris"
+        },
+        {
+          date: "2026-11-18", label: "18 novembre 2026", theme: "education",
+          resume: "Augmente de 20 % en moyenne le salaire des enseignants pendant le quinquennat, crée un statut d'école publique autonome pour les établissements volontaires et un soutien scolaire universel, et interdit strictement le téléphone portable à l'école, au collège et au lycée.",
+          contexte: "Premier volume du programme, présenté le 17 novembre et mis en ligne le 18",
+          source: { nom: "Programme d'Édouard Philippe, page École", url: "https://www.edouardphilippe.fr/programme/ecole" },
+          statut: "pris"
+        },
+        {
+          date: "2026-11-18", label: "18 novembre 2026", theme: "dette",
+          resume: "Fait adopter par référendum une règle d'or budgétaire inscrite dans la Constitution, ramène le déficit sous 2,5 % du PIB à la fin du quinquennat, soit près de 150 Md€ d'économies, et s'engage à ne créer aucun nouvel impôt pendant cinq ans. Instaure trois jours de carence pour tous, dans le privé comme dans le public.",
+          contexte: "Premier volume du programme, présenté le 17 novembre et mis en ligne le 18",
+          source: { nom: "Programme d'Édouard Philippe, page Finances publiques", url: "https://www.edouardphilippe.fr/programme/comptes-publics" },
+          statut: "pris"
+        },
+        {
+          date: "2026-11-18", label: "18 novembre 2026", theme: "retraites",
+          resume: "Ouvre un plan d'épargne retraite à chaque Français, avec un premier versement de 500 € par l'État dès le premier emploi, et confie la gestion du système de retraite aux partenaires sociaux une fois l'équilibre retrouvé.",
+          contexte: "Premier volume du programme, présenté le 17 novembre et mis en ligne le 18",
+          source: { nom: "Programme d'Édouard Philippe, page Retraites", url: "https://www.edouardphilippe.fr/programme/retraites" },
+          statut: "pris"
+        },
         {
           date: "2026-10-19", label: "19 octobre 2026", theme: "securite",
           resume: "Réclame une réponse ferme de l'État face aux casseurs, critique la gestion de la crise par l'exécutif et estime que la responsabilité politique de La France insoumise dans les violences doit être examinée.",
