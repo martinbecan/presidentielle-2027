@@ -1191,7 +1191,7 @@ window.SITE_DATA = {
     },
     {
       slug: "gabriel-attal",
-      programme_publie: { niveau: "partiel", detail: "Engagements publiés sous le titre « Mes chantiers capitaux ». Le site indique que le programme est encore en construction et alimenté par une consultation en ligne.", url: "https://attalpresident.fr/", verifie: "2026-11-09" },
+      programme_publie: { niveau: "partiel", detail: "173 mesures annoncées et publiées sur le site de campagne, regroupées en quatre « chantiers capitaux » (école, travail et salaires, frontières, intelligence artificielle) et deux « dettes à résorber » (dette de l'État, dette écologique), chacune datée et rattachée à l'intervention où elle a été annoncée. Le site présente le programme comme encore en construction.", url: "https://attalpresident.fr/programme", verifie: "2026-11-29" },
       nom: "Gabriel Attal",
       parti: "Renaissance (EPR)",
       bloc: "centre",
@@ -1220,19 +1220,19 @@ window.SITE_DATA = {
         ]
       },
       programme: {
-        economie: ["Priorité aux salaires (« droit au brut »)", "Plan de rigueur budgétaire (2/07/2026) : 0% de déficit visé en 2037, 120-150 Md€ d'économies sans hausse d'impôts", "Suppression de 100 000 postes de fonctionnaires"],
-        social: ["Mutuelle publique à 1€/jour", "Suppression de l'âge légal de départ au profit d'un système fondé sur la durée de cotisation, avec une part de capitalisation", "Plan IA pour 20 millions de salariés"],
-        ecologie: ["Objectif de 75% d'énergie produite en France (nucléaire + renouvelables)", "Lancement de 14 nouveaux réacteurs nucléaires"],
-        securite: ["Quotas d'immigration votés par le Parlement selon les besoins économiques (« préférence au travail »)"],
-        institutions: ["Projet de « Nouvelle République » : réduction du nombre de parlementaires et d'élus locaux, suppression d'un échelon territorial"],
-        europe: ["Positionnement pro-européen affirmé comme axe central de campagne"]
+        economie: ["« Droit au brut » : environ 250 € nets de plus par mois au niveau du salaire médian", "150 Md€ d'économies, déficit sous 3 % avant 2032 et zéro déficit public en 2037, sans hausse d'impôts pendant cinq ans", "100 000 postes en moins dans l'État et les collectivités, sans licenciement"],
+        social: ["Suppression de l'âge légal de départ au profit de la seule durée de cotisation, dans un système universel avec décote et surcote", "Un assistant médical d'intelligence artificielle pour chaque Français", "Comptes de la Sécurité sociale à l'équilibre en 2032"],
+        ecologie: ["Plan « Messmer II » : part des énergies fossiles ramenée de près de 60 % à 30 % de la consommation en 2035", "Programme de 14 EPR sécurisé, avec l'objectif d'un réacteur construit par an"],
+        securite: ["Excuse de minorité atténuée pour les actes les plus graves et les récidives", "Nouvelles places de prison construites par une loi d'exception, sur le modèle de Notre-Dame"],
+        institutions: ["Réforme institutionnelle soumise à référendum : 350 députés et 200 sénateurs, suppression d'un échelon de collectivité", "Une journée référendaire par an sur les grands choix du pays"],
+        europe: ["« États-Unis d'Europe » : fusion économique, technologique et écologique avec un noyau dur de pays volontaires", "Parapluie nucléaire français étendu pour protéger l'Europe, la dissuasion restant exclusivement française"]
       },
       positions: {
         retraites:   { stance: "nuance", detail: "Propose de supprimer la notion d'âge légal (64 ans) au profit d'un système basé sur la durée de cotisation, avec une part de capitalisation ajoutée." },
-        immigration: { stance: "nuance", detail: "Quotas d'immigration économique votés par le Parlement selon les besoins définis par les partenaires sociaux." },
-        europe:      { stance: "pour",   detail: "Se positionne comme pro-européen, dans la continuité de la ligne Renaissance." },
-        nucleaire:   { stance: "pour",   detail: "« Le nucléaire est une fierté française » : lancement de 14 nouveaux réacteurs, combiné aux renouvelables." },
-        dette:       { stance: "pour",   detail: "Plan de retour à l'équilibre (déficit 0% en 2037) via 120-150 Md€ d'économies, sans hausse d'impôts, et une règle d'or constitutionnelle." }
+        immigration: { stance: "nuance", detail: "Quotas limitatifs par métier, origine géographique et nationalité, définis avec les partenaires sociaux puis votés par le Parlement tous les deux ans, et système à points inspiré du Canada. Veut durcir le regroupement familial." },
+        europe:      { stance: "pour",   detail: "Veut bâtir des « États-Unis d'Europe » avec un noyau dur de pays volontaires, et étendre le parapluie nucléaire français pour protéger l'Europe." },
+        nucleaire:   { stance: "pour",   detail: "Veut sécuriser le programme de 14 EPR avec l'objectif d'un réacteur construit par an, dans un plan « Messmer II » qui ramène les énergies fossiles à 30 % de la consommation en 2035." },
+        dette:       { stance: "pour",   detail: "Effort de 150 Md€ d'économies, déficit sous 3 % avant 2032, zéro déficit en 2037, sans hausse d'impôts, et une règle d'or inscrite dans la Constitution." },
       },
       sources: [
         "https://en.wikipedia.org/wiki/Gabriel_Attal",
@@ -1253,21 +1253,21 @@ window.SITE_DATA = {
       ],
       fact_checks_note: "Aucun fact-check d'AFP Factuel, Les Décodeurs ou CheckNews trouvé sur Gabriel Attal pour 2025-2026. Une controverse adjacente distincte existe aussi sur des affirmations contestées concernant les finances locales (audition, février 2025).",
       positions_10_sujets: {
-        pouvoir_achat: { synthese: "Pas de hausse d'impôts annoncée ; plan de rigueur budgétaire global (120-150 Md€ d'économies) plutôt qu'un plan pouvoir d'achat dédié.", direction: "rigueur sans hausse d'impôts" },
-        retraites: { synthese: "Propose de supprimer la notion d'âge légal (64 ans) au profit d'un système basé sur la durée de cotisation, avec une part de capitalisation ajoutée.", direction: "suppression de l'âge légal, capitalisation" },
-        securite: { synthese: "Développement d'une défense « forte, prête à intervenir » ; peu de détails trouvés sur la sécurité intérieure.", direction: "renforcement de la défense" },
-        immigration: { synthese: "Quotas d'immigration économique votés par le Parlement selon les besoins définis par les partenaires sociaux.", direction: "quotas économiques votés par le Parlement" },
-        sante: { synthese: "Mutuelle publique à 1€/jour ciblant retraités et ménages modestes.", direction: "mutuelle publique ciblée" },
-        ecologie: { synthese: "Articulation entre dette économique et dette écologique évoquée, sans détail chiffré trouvé.", direction: "articulation dette économique/écologique" },
-        education: { synthese: "Pilier de son projet (ex-ministre de l'Éducation) : pédagogie différenciée et moyens humains renforcés dans les établissements en difficulté.", direction: "priorité éducation" },
-        europe: { synthese: "Se positionne comme pro-européen, dans la continuité de la ligne Renaissance.", direction: "pro-européen, ligne Renaissance" },
-        dette: { synthese: "Objectif « zéro déficit en 2037 », retour sous 3% avant 2032, ~120-150 Md€ d'économies via gel des prestations et suppression de 100 000 postes.", direction: "rigueur progressive" },
-        institutions: { synthese: "Réduction du nombre de parlementaires, vote obligatoire dès 16 ans, réforme territoriale des collectivités locales.", direction: "réduction du nombre d'élus, vote des jeunes" },
+        pouvoir_achat: { synthese: "Propose un « droit au brut », présenté comme un treizième mois pour les classes moyennes qui travaillent : environ 250 € nets de plus par mois au niveau du salaire médian, financé selon lui à l'euro près. S'engage à n'augmenter aucun impôt pendant cinq ans.", direction: "hausse du salaire net", source: { nom: "Programme de Gabriel Attal, mesure « Droit au brut : un treizième mois pour les classes moyennes qui travaillent »", url: "https://attalpresident.fr/programme/mesures/droit-au-brut" } },
+        retraites: { synthese: "Supprime l'âge légal de départ et ne garde que la durée de cotisation, dans un système universel avec décote et surcote : chacun choisit de partir plus tôt avec une pension moins élevée ou de travailler plus longtemps. Ajoute une part de capitalisation, fléchée vers l'innovation.", direction: "durée de cotisation, sans âge légal", source: { nom: "Programme de Gabriel Attal, mesure « Retraites : supprimer l'âge légal au profit de la durée de cotisation »", url: "https://attalpresident.fr/programme/mesures/retraite-duree-cotisation" } },
+        securite: { synthese: "Atténue l'excuse de minorité pour les actes les plus graves et les récidives, prévoit la comparution immédiate des mineurs et fait construire de nouvelles places de prison par une loi d'exception, sur le modèle de celle qui a permis de reconstruire Notre-Dame.", direction: "fermeté pénale, y compris pour les mineurs", source: { nom: "Programme de Gabriel Attal, mesure « Fin de l'excuse de minorité pour les actes les plus graves »", url: "https://attalpresident.fr/programme/mesures/excuse-de-minorite-attenuee" } },
+        immigration: { synthese: "Veut des quotas limitatifs par métier, origine géographique et nationalité, définis avec les partenaires sociaux puis votés par le Parlement tous les deux ans, un système à points inspiré du Canada et un regroupement familial durci. Propose d'inscrire une « préférence travail » dans la Constitution.", direction: "immigration choisie, quotas et système à points", source: { nom: "Programme de Gabriel Attal, mesure « Définir des quotas migratoires révisés tous les deux ans »", url: "https://attalpresident.fr/programme/mesures/quotas-migratoires-revises" } },
+        sante: { synthese: "Propose un assistant médical d'intelligence artificielle pour chaque Français, en appui des médecins et non à leur place, et veut ramener les comptes de la Sécurité sociale à l'équilibre en 2032, notamment par un plan contre la dérive des arrêts maladie.", direction: "IA en appui des soins, équilibre des comptes", source: { nom: "Programme de Gabriel Attal, mesure « Un assistant médical IA pour chaque Français »", url: "https://attalpresident.fr/programme/mesures/assistant-medical-ia" } },
+        ecologie: { synthese: "Plan « Messmer II » : la part des énergies fossiles, près de 60 % de la consommation, descendrait à 40 % en 2030 et à 30 % en 2035, avant la neutralité carbone en 2050. Sécurise le programme de 14 EPR et vise une électricité autour de 75 € le mégawattheure pour le nouveau nucléaire.", direction: "électrification et nucléaire", source: { nom: "Programme de Gabriel Attal, mesure « Réduire notre dépendance énergétique »", url: "https://attalpresident.fr/programme/mesures/plan-messmer-2" } },
+        education: { synthese: "Veut rétablir les mesures du « Choc des savoirs », augmenter les enseignants de 200 € nets par mois dès 2027 et jusqu'à 500 € en milieu de carrière, et ramener les classes du primaire à moins de vingt élèves en moyenne d'ici cinq ans grâce à la baisse démographique.", direction: "exigence et revalorisation des enseignants", source: { nom: "Programme de Gabriel Attal, chantier capital « École »", url: "https://attalpresident.fr/programme/education" } },
+        europe: { synthese: "Veut bâtir des « États-Unis d'Europe » : une fusion économique, technologique et écologique avec un noyau dur de pays volontaires, dès le premier jour.", direction: "intégration européenne renforcée", source: { nom: "Programme de Gabriel Attal, mesure « Bâtir les États-Unis d'Europe »", url: "https://attalpresident.fr/programme/mesures/etats-unis-d-europe" } },
+        dette: { synthese: "Demande un effort de 150 Md€ d'économies : déficit sous 3 % avant 2032, comptes de la Sécurité sociale à l'équilibre en 2032 et zéro déficit public en 2037. Supprime 100 000 postes dans l'État et les collectivités sans licenciement, n'augmente aucun impôt pendant cinq ans et inscrit une règle d'or dans la Constitution.", direction: "zéro déficit en 2037", source: { nom: "Programme de Gabriel Attal, « dette à résorber » sur la dette de l'État", url: "https://attalpresident.fr/programme/dette-de-letat" } },
+        institutions: { synthese: "Veut soumettre par référendum une réforme institutionnelle qu'il présente comme la plus importante depuis 1958 : 350 députés au lieu de 577, 200 sénateurs au lieu de 348, un échelon de collectivité supprimé, des recours administratifs limités à dix-huit mois. Instaure une journée référendaire par an.", direction: "réforme institutionnelle par référendum", source: { nom: "Programme de Gabriel Attal, mesure « Soumettre une réforme institutionnelle par référendum »", url: "https://attalpresident.fr/programme/mesures/reforme-institutionnelle-referendum" } },
         laicite: { synthese: "A interdit le port de l'abaya à l'école durant son passage au ministère de l'Éducation nationale au nom de la neutralité religieuse ; son parti a par ailleurs porté des propositions d'extension de l'interdiction du voile dans l'espace public pour les mineures.", direction: "laïcité stricte, favorable à des interdictions élargies" },
-        agriculture: { synthese: "A érigé la souveraineté agricole et alimentaire au rang des intérêts fondamentaux de la nation ; a maintenu l'objectif de réduction de 50% des pesticides d'ici 2030 tout en simplifiant les normes appliquées aux agriculteurs.", direction: "souveraineté agricole, simplification des normes" },
-        numerique: { synthese: "Fait de l'intelligence artificielle l'une des quatre grandes initiatives de son projet, avec l'ambition de faire de la France la première puissance européenne en IA d'ici dix ans et un plan de 200 milliards d'euros annoncé pour l'IA, la tech et l'innovation.", direction: "investissement massif en IA, souveraineté technologique" },
-        logement: { synthese: "A porté un plan de « choc d'offre » avec simplification des procédures dans 22 territoires pilotes, visant plus de 30 000 logements construits d'ici 2027.", direction: "choc de l'offre, simplification des procédures" },
-        defense: { synthese: "A exempté les armées de son plan de suppression de 100 000 postes dans la fonction publique, signe d'une priorité budgétaire maintenue pour la défense dans un contexte de rigueur générale.", direction: "priorité budgétaire maintenue pour la défense" }
+        agriculture: { synthese: "Veut des prix planchers indexés sur les coûts de production pour le lait, la viande et les céréales, avec une contractualisation pluriannuelle de trois à cinq ans, et refuse le traité avec le Mercosur.", direction: "prix planchers et protection des filières", source: { nom: "Programme de Gabriel Attal, mesure « Des prix planchers indexés sur les coûts de production »", url: "https://attalpresident.fr/programme/mesures/prix-planchers-agricoles" } },
+        numerique: { synthese: "Veut faire de la France la première puissance européenne de l'intelligence artificielle, former tous les Français à l'IA, de l'école primaire à la reconversion, comme « une nouvelle forme d'alphabétisation », et garantir la stabilité des prix de l'électricité pendant cinq ans pour attirer les centres de calcul.", direction: "formation universelle à l'IA", source: { nom: "Programme de Gabriel Attal, mesure « Former tous les Français à l'intelligence artificielle »", url: "https://attalpresident.fr/programme/mesures/former-tous-francais-ia" } },
+        logement: { synthese: "Propose une loi de programmation pour le logement sur cinq ans, d'abord pour la rénovation énergétique, avec trois objectifs : relancer la construction, rénover durablement et former les artisans du bâtiment.", direction: "loi de programmation sur cinq ans", source: { nom: "Programme de Gabriel Attal, mesure « Une loi de programmation pour le logement sur cinq ans »", url: "https://attalpresident.fr/programme/mesures/loi-programmation-logement" } },
+        defense: { synthese: "Veut étendre le parapluie nucléaire français pour protéger l'Europe, la dissuasion restant exclusivement française, créer un « dôme de fer » européen contre les missiles et les drones, et sanctuariser les budgets et les effectifs du régalien.", direction: "dissuasion étendue à l'Europe", source: { nom: "Programme de Gabriel Attal, mesure « Étendre le parapluie nucléaire français pour protéger l'Europe »", url: "https://attalpresident.fr/programme/mesures/bouclier-antimissile-parapluie-nucleaire" } },
       },
       soutiens: [
         { nom: "Conseil national de Renaissance", fonction: "Instance du parti (motion votée à 91% appelant Attal à se déclarer candidat)", type: "officiel" },
@@ -1277,6 +1277,62 @@ window.SITE_DATA = {
       ],
       soutiens_note: "Gérald Darmanin, un temps cité comme indécis entre Gabriel Attal et Édouard Philippe, a officialisé son soutien à ce dernier le 17 août 2026, il ne figure donc pas parmi les soutiens d'Attal.",
       engagements: [
+        {
+          date: "2026-09-24", label: "24 septembre 2026", theme: "sante",
+          resume: "Propose un assistant médical d'intelligence artificielle pour chaque Français, en appui des médecins et sans les remplacer, pour obtenir un premier conseil et être mieux orienté dans le parcours de soins.",
+          contexte: "Entretien à Politico",
+          source: { nom: "Programme de Gabriel Attal, mesure « Un assistant médical IA pour chaque Français »", url: "https://attalpresident.fr/programme/mesures/assistant-medical-ia" },
+          statut: "pris"
+        },
+        {
+          date: "2026-09-23", label: "23 septembre 2026", theme: "ecologie",
+          resume: "Présente un plan « Messmer II » : part des énergies fossiles ramenée de près de 60 % à 40 % de la consommation en 2030 et à 30 % en 2035, programme de 14 EPR sécurisé avec l'objectif d'un réacteur construit par an.",
+          contexte: "Conférence avec des économistes",
+          source: { nom: "Programme de Gabriel Attal, mesure « Réduire notre dépendance énergétique »", url: "https://attalpresident.fr/programme/mesures/plan-messmer-2" },
+          statut: "pris"
+        },
+        {
+          date: "2026-09-17", label: "17 septembre 2026", theme: "europe",
+          resume: "Veut bâtir des « États-Unis d'Europe » par une fusion économique, technologique et écologique avec un noyau dur de pays européens volontaires.",
+          contexte: "Discours de Reims",
+          source: { nom: "Programme de Gabriel Attal, mesure « Bâtir les États-Unis d'Europe »", url: "https://attalpresident.fr/programme/mesures/etats-unis-d-europe" },
+          statut: "pris"
+        },
+        {
+          date: "2026-09-06", label: "6 septembre 2026", theme: "immigration",
+          resume: "Propose des quotas migratoires limitatifs, par métier, origine géographique et nationalité, définis avec les partenaires sociaux puis votés par le Parlement et révisés tous les deux ans.",
+          contexte: "Sur BFMTV",
+          source: { nom: "Programme de Gabriel Attal, mesure « Définir des quotas migratoires révisés tous les deux ans »", url: "https://attalpresident.fr/programme/mesures/quotas-migratoires-revises" },
+          statut: "pris"
+        },
+        {
+          date: "2026-09-01", label: "1er septembre 2026", theme: "education",
+          resume: "Augmente les enseignants de 200 € nets par mois dès la rentrée 2027, jusqu'à 500 € nets en milieu de carrière.",
+          contexte: "Sur France 2",
+          source: { nom: "Programme de Gabriel Attal, mesure « 200 à 500 euros nets de plus par mois pour les enseignants »", url: "https://attalpresident.fr/programme/mesures/revalorisation-salaires-professeurs" },
+          statut: "pris"
+        },
+        {
+          date: "2026-08-02", label: "2 août 2026", theme: "institutions",
+          resume: "Soumettra par référendum une réforme institutionnelle qu'il présente comme la plus importante depuis 1958, avec 350 députés au lieu de 577 et 200 sénateurs au lieu de 348, et instaurera une journée référendaire par an.",
+          contexte: "Entretien au JDD",
+          source: { nom: "Programme de Gabriel Attal, mesure « Soumettre une réforme institutionnelle par référendum »", url: "https://attalpresident.fr/programme/mesures/reforme-institutionnelle-referendum" },
+          statut: "pris"
+        },
+        {
+          date: "2026-07-22", label: "22 juillet 2026", theme: "pouvoir_achat",
+          resume: "Propose un « droit au brut » : environ 250 € nets de plus par mois au niveau du salaire médian, l'équivalent d'un treizième mois pour les classes moyennes qui travaillent.",
+          contexte: "Entretien au Télégramme",
+          source: { nom: "Programme de Gabriel Attal, mesure « Droit au brut : un treizième mois pour les classes moyennes qui travaillent »", url: "https://attalpresident.fr/programme/mesures/droit-au-brut" },
+          statut: "pris"
+        },
+        {
+          date: "2026-07-03", label: "3 juillet 2026", theme: "dette",
+          resume: "Demande un effort de 150 Md€ d'économies et supprime 100 000 postes dans l'État et les collectivités, par départs volontaires et non-remplacement, sans licenciement. Vise l'équilibre de la Sécurité sociale en 2032 et zéro déficit public en 2037.",
+          contexte: "Entretien au Parisien",
+          source: { nom: "Programme de Gabriel Attal, mesure « Cent mille postes en moins dans l'État et les collectivités »", url: "https://attalpresident.fr/programme/mesures/cent-mille-postes-en-moins" },
+          statut: "pris"
+        },
         {
           date: "2026-08-27", label: "27 août 2026", theme: "retraites",
           resume: "Propose un « nouveau système universel » fondé sur la durée de cotisation plutôt que sur un âge légal.",
