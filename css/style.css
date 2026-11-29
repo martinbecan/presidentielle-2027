@@ -1727,6 +1727,34 @@ a.quiz-next-btn { display: inline-block; text-decoration: none; text-align: cent
 }
 .engagement-filtre-nb { opacity: 0.65; }
 .engagements-section { margin-bottom: 2rem; }
+.engagements-recents { margin-bottom: 2rem; }
+.engagements-recents h2 {
+  font-size: 1.05rem;
+  margin: 0 0 0.2rem;
+  padding-bottom: 0.4rem;
+  border-bottom: 1px solid var(--accent);
+}
+.engagements-recents ul { list-style: none; margin: 0; padding: 0; }
+.engagements-recents li {
+  border-left: 3px solid var(--border);
+  background: var(--card-bg);
+  border-radius: 0 5px 5px 0;
+  padding: 0.55rem 0.9rem;
+  margin-bottom: 0.5rem;
+}
+.recent-entete { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.3rem 0.7rem; }
+.recent-theme {
+  font-size: 0.72rem;
+  color: var(--text-dimmer);
+  border: 1px solid var(--border-soft);
+  border-radius: 4px;
+  padding: 0 0.35rem;
+}
+.recent-texte { font-size: 0.84rem; line-height: 1.5; color: var(--text-dim); margin: 0.3rem 0 0; text-align: justify; }
+.recent-lien { color: var(--accent); white-space: nowrap; font-size: 0.8rem; }
+.engagement-agrege { scroll-margin-top: 1rem; }
+.engagement-agrege:target { outline: 1px solid var(--accent); }
+@media (max-width: 600px) { .recent-texte { text-align: left; } }
 .engagements-section h2 {
   font-size: 1.05rem;
   margin: 0 0 0.2rem;

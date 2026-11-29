@@ -33,7 +33,7 @@
   var tous = [];
   DATA.candidats.forEach(function (c) {
     if (!c.engagements) return;
-    c.engagements.forEach(function (e) { tous.push({ c: c, e: e }); });
+    c.engagements.forEach(function (e) { tous.push({ c: c, e: e, id: 'eng-' + tous.length }); });
   });
 
   if (!tous.length) {
@@ -91,7 +91,7 @@
     var st = STATUTS[e.statut] || STATUTS.pris;
     var couleur = blocInfo(c.bloc).couleur;
 
-    var html = '<div class="engagement engagement-agrege" style="border-left-color:' + couleur + ';">';
+    var html = '<div class="engagement engagement-agrege" id="' + x.id + '" style="border-left-color:' + couleur + ';">';
     html += '<div class="engagement-entete">';
     html += '<a class="engagement-candidat" href="candidats/' + c.slug + '.html" style="color:' + (blocInfo(c.bloc).couleurTexte || couleur) + ';">' + c.nom + '</a>';
     html += '<span class="engagement-date">' + e.label + '</span>';
@@ -121,8 +121,31 @@
     return html;
   }
 
+  // Début du résumé, pour l'encart des plus récents : l'engagement complet reste plus bas.
+  function accroche(texte) {
+    if (texte.length <= 190) return texte;
+    return texte.slice(0, 170).replace(/\s+\S*$/, '').replace(/[,;:.]$/, '') + '…';
+  }
+
+  // Le classement par thème masque l'actualité : sans filtre, on montre d'abord
+  // les cinq déclarations les plus récentes, tous thèmes confondus.
+  function renderRecents() {
+    var recents = tous.slice().sort(function (a, b) { return a.e.date < b.e.date ? 1 : a.e.date > b.e.date ? -1 : 0; }).slice(0, 5);
+    var html = '<section class="engagements-recents"><h2>Les plus récents</h2>';
+    html += '<p class="engagements-compte">Les cinq dernières déclarations relevées, tous thèmes confondus, classées par date de déclaration.</p><ul>';
+    recents.forEach(function (x) {
+      var b = blocInfo(x.c.bloc);
+      html += '<li style="border-left-color:' + b.couleur + ';"><div class="recent-entete">' +
+        '<span class="engagement-date">' + x.e.label + '</span>' +
+        '<a class="engagement-candidat" href="candidats/' + x.c.slug + '.html" style="color:' + (b.couleurTexte || b.couleur) + ';">' + x.c.nom + '</a>' +
+        '<span class="recent-theme">' + (LIBELLE[x.e.theme] || 'Autre') + '</span></div>' +
+        '<p class="recent-texte">' + accroche(x.e.resume) + ' <a class="recent-lien" href="#' + x.id + '">Lire l\'engagement</a></p></li>';
+    });
+    return html + '</ul></section>';
+  }
+
   function render() {
-    var html = '';
+    var html = (!filtreTheme && !filtreCandidat) ? renderRecents() : '';
     var themes = filtreTheme ? themesPresents.filter(function (s) { return s[0] === filtreTheme; }) : themesPresents;
     // Le décompte doit refléter ce qui est réellement affiché : les deux filtres se combinent.
     var retenus = tous.filter(function (x) {
@@ -146,7 +169,7 @@
       html += '</section>';
     });
 
-    if (!html) {
+    if (!retenus.length) {
       html = '<p class="no-data">Aucun engagement ne correspond à ce croisement de filtres.</p>';
       root.innerHTML = html;
       return;
