@@ -42,7 +42,7 @@ window.SITE_DATA = {
     { nom: "G. Darmanin", sondage: "" }
   ],
 
-  sourcesSondages: "Elabe pour BFMTV et La Tribune Dimanche, « Les Français et l'élection présidentielle 2027 », publié le 14 novembre 2026. Terrain par Internet du 12 au 13 novembre 2026 auprès de 1 500 personnes représentatives des résidents de France métropolitaine âgés de 18 ans et plus, dont 1 391 inscrits sur les listes électorales. Méthode des quotas sur le sexe, l'âge, la catégorie socioprofessionnelle, la région et la catégorie d'agglomération. Marge d'erreur annoncée par l'institut de 1,1 à 3,5 points selon le score. Hypothèse retenue : la configuration 3, où Glucksmann, Attal et Philippe sont tous candidats, la même que pour les relevés précédents, afin que la série reste comparable ; ses scores font bien 100 %. L'institut teste cinq autres hypothèses de premier tour, non reprises dans la série. David Lisnard, Teddy Riner, Natacha Polony et Dominique de Villepin ne figurent pas dans l'hypothèse de référence : l'ordre de grandeur indiqué sur leur fiche vient des autres hypothèses du même sondage.",
+  sourcesSondages: "Elabe pour BFMTV et La Tribune Dimanche, « Les Français et l'élection présidentielle 2027 », publié le 14 novembre 2026. Terrain par Internet du 12 au 13 novembre 2026 auprès de 1 500 personnes représentatives des résidents de France métropolitaine âgés de 18 ans et plus, dont 1 391 inscrits sur les listes électorales. Méthode des quotas sur le sexe, l'âge, la catégorie socioprofessionnelle, la région et la catégorie d'agglomération. Marge d'erreur annoncée par l'institut de 1,1 à 3,5 points selon le score. Hypothèse retenue : la configuration 3, où Glucksmann, Attal et Philippe sont tous candidats, la même que pour les relevés précédents, afin que la série reste comparable ; ses scores font bien 100 %. L'institut teste cinq autres hypothèses de premier tour, non reprises dans la série. David Lisnard, Teddy Riner, Natacha Polony et Dominique de Villepin ne figurent pas dans l'hypothèse de référence : l'ordre de grandeur indiqué sur leur fiche vient des autres hypothèses du même sondage. Deux candidats absents de toutes les hypothèses d'Elabe sont repris d'un autre institut, toujours d'une seule enquête : François Asselineau de l'hypothèse à 18 noms de Cluster17 pour Politico (terrain des 9 et 10 novembre 2026, 1 %), Karim Bouamrane d'OpinionWay pour CNews (terrain des 25 et 26 novembre 2026, moins de 1 %). Les candidats qu'aucun institut n'a testés depuis septembre portent la mention « non testé ».",
 
   // Frise chronologique de la campagne. `candidatSlug` sert à colorer le point selon le bloc
   // politique (et à créer un lien si le candidat a une fiche) ; laisser null pour un événement
@@ -322,7 +322,7 @@ window.SITE_DATA = {
     },
     {
       slug: "juan-branco", nom: "Juan Branco", parti: "Sans étiquette", bloc: "exgauche", fiche: false,
-      sondage: { label: "< 0.5%", niveau: "faible", tendance: "stable" }, historique: [], idees: []
+      sondage: { label: "non testé", niveau: "faible", tendance: "stable" }, historique: [], idees: []
     },
 
     // ================= GAUCHE RADICALE =================
@@ -702,7 +702,7 @@ window.SITE_DATA = {
       bloc: "ghors",
       fiche: true,
       statut: "en_lice",
-      sondage: { label: "< 1%", niveau: "faible", tendance: "stable" },
+      sondage: { label: "non testé", niveau: "faible", tendance: "stable" },
       sondageHistorique: [{ date: "2026-06-25", label: "25 juin", valeur: 0.8, source: "IFOP-Fiducial" }, { date: "2026-07-11", label: "11 juillet", valeur: 0.8, source: "Elabe" }, { date: "2026-08-18", label: "18 août", valeur: 0.8, source: "Agrégat 90 j" }],
       historique: [],
       idees: ["Écologie de gouvernement", "Autonomie régionale"],
@@ -1720,7 +1720,7 @@ window.SITE_DATA = {
     },
     {
       slug: "florian-philippot", nom: "Florian Philippot", parti: "Les Patriotes", bloc: "exdroite", fiche: false,
-      sondage: { label: "< 0.5%", niveau: "faible", tendance: "stable" }, historique: [], idees: []
+      sondage: { label: "non testé", niveau: "faible", tendance: "stable" }, historique: [], idees: []
     },
 
     {
@@ -1757,16 +1757,16 @@ window.SITE_DATA = {
     },
     {
       slug: "francois-asselineau", nom: "François Asselineau", parti: "UPR", bloc: "inclassable", fiche: false,
-      sondage: { label: "< 0.5%", niveau: "faible", tendance: "stable" },
+      sondage: { label: "~1%", niveau: "faible", tendance: "stable" },
       historique: [{ annee: 2017, resultat: "0.9%" }], idees: []
     },
     {
       slug: "clara-egger", nom: "Clara Egger", parti: "Solution Démocratique", bloc: "inclassable", fiche: false,
-      sondage: { label: "< 0.5%", niveau: "faible", tendance: "stable" }, historique: [], idees: []
+      sondage: { label: "non testé", niveau: "faible", tendance: "stable" }, historique: [], idees: []
     },
     {
       slug: "antoine-mikolajczak", nom: "Antoine Mikolajczak", parti: "Équinoxe", bloc: "inclassable", fiche: false,
-      sondage: { label: "< 0.5%", niveau: "faible", tendance: "stable" }, historique: [], idees: []
+      sondage: { label: "non testé", niveau: "faible", tendance: "stable" }, historique: [], idees: []
     },
     {
       slug: "mira-markovic", nom: "Mira Markovic", parti: "Parti animaliste", bloc: "inclassable", fiche: false,
@@ -1777,7 +1777,7 @@ window.SITE_DATA = {
       slug: "francis-lalanne", nom: "Francis Lalanne", parti: "France Libre", bloc: "inclassable", fiche: false,
       note: "⚖️",
       noteDetail: "Déclaré inéligible par le Conseil d'État jusqu'en octobre 2026 pour défaut de dépôt de son compte de campagne des européennes 2024, inéligibilité expirant avant la présidentielle 2027. Campagne soutenue par Dieudonné, déjà candidat à ses côtés aux européennes 2024 (liste à 0,04%).",
-      sondage: { label: "< 0.5%", niveau: "faible", tendance: "stable" }, historique: [], idees: []
+      sondage: { label: "non testé", niveau: "faible", tendance: "stable" }, historique: [], idees: []
     }
   ]
 };
