@@ -121,3 +121,7 @@ Moyenne mobile sur les 3 à 5 dernières étapes **avec estimation active**, en 
 ### Post-V5 — Mise à jour actualités du 17/11/2026
 - Non horodaté (pas de bracketing `date` en début de session) : aucune durée consignée, pour ne pas fausser la moyenne mobile.
 - Profil conforme à l'enseignement du 02/11 : l'essentiel du temps est parti dans l'obtention des sources primaires (rapport Elabe, site de campagne de Philippe, livret des Écologistes, conférence de presse du RN reconstituée par deux médias qui se contredisaient le matin), l'édition elle-même restant mécanique (un script borné par candidat).
+
+### Post-V5 — Mise à jour actualités du 29/11/2026
+- Non horodaté (pas de bracketing `date` en début de session, et la session a été interrompue par un résumé de contexte) : aucune durée consignée, pour ne pas fausser la moyenne mobile.
+- Profil toujours conforme : la recherche et la vérification à la source (douze jours d'actualité, deux sondages hors série, communiqué de la Cour de cassation) dominent ; l'édition reste un script borné par candidat. Un correctif de code minimal en plus (le quiz n'excluait pas les candidatures retirées).

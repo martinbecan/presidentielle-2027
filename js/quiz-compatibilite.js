@@ -47,7 +47,7 @@
   var questions = etapes[0];
   var nbEl = document.getElementById('quiz-nb-questions');
   if (nbEl) nbEl.textContent = etapes[0].length;
-  var candidats = DATA.candidats.filter(function (c) { return c.fiche && c.quizCompatScores; });
+  var candidats = DATA.candidats.filter(function (c) { return c.fiche && c.quizCompatScores && c.statut !== 'retire' && c.statut !== 'non_retenu'; });
 
   var current = 0;
   var answers = {};

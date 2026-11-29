@@ -202,6 +202,7 @@
   if (c.fonction_actuelle) html += c.fonction_actuelle;
   html += '</div>';
   html += '<span class="bloc-pill" style="background:' + bloc.couleur + '33; color:' + (bloc.couleurTexte || bloc.couleur) + '; border:1px solid ' + bloc.couleur + '55;">' + bloc.label + '</span>';
+  if (c.statut === 'retire') html += '<br><span class="statut-pill statut-retire">🚫 Candidature retirée' + (c.statutDetail ? ', ' + c.statutDetail : '') + '</span>';
   html += '</div>';
   html += '<div class="sondage-box"><div><div class="chiffre">' + c.sondage.label + '</div><div class="libelle">Intentions de vote¹</div></div></div>';
   html += '</div>';
