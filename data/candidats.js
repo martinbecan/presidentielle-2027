@@ -1304,7 +1304,7 @@ window.SITE_DATA = {
     // ================= DROITE =================
     {
       slug: "bruno-retailleau",
-      programme_publie: { niveau: "partiel", detail: "Projet en 16 mesures réparties sur trois axes, complété par des livrets thématiques.", url: "https://www.avecretailleau.fr/", verifie: "2026-11-09" },
+      programme_publie: { niveau: "partiel", detail: "Projet de 133 mesures publié sur le site de campagne, classé par thèmes (institutions, éducation, travail, retraites, immigration, électricité, agriculture, logement, intelligence artificielle, comptes publics, etc.), avec un chiffrage détaillé et des livrets thématiques.", url: "https://www.avecretailleau.fr/projet", verifie: "2026-11-29" },
       nom: "Bruno Retailleau",
       parti: "Les Républicains",
       bloc: "droite",
@@ -1332,19 +1332,19 @@ window.SITE_DATA = {
         ]
       },
       programme: {
-        economie: ["Réorientation/réduction d'environ 100 Md€ de dépenses publiques"],
-        social: ["Relever l'âge légal de départ à la retraite à 65 ans"],
+        economie: ["197 Md€ d'économies en 2032, dont 146 Md€ pour réduire le déficit (2,2 % du PIB en 2032) et 51 Md€ rendus aux ménages et aux entreprises", "Baisse des cotisations de 30 Md€ par an, dont environ 500 € nets par an pour un salarié au salaire médian"],
+        social: ["Départ possible dès 63 ans avec une décote, taux plein à 65 ans pour tous, et suppression du « couperet » des 67 ans", "Capitalisation pour tous les salariés, financée par une cotisation dédiée de 1 %"],
         ecologie: ["Suppression du dispositif ZAN (zéro artificialisation nette)", "Soutien à la relance du nucléaire civil"],
         securite: ["Ligne de fermeté sécuritaire portée depuis son passage à l'Intérieur", "Révision constitutionnelle envisagée pour faciliter les expulsions"],
-        institutions: ["Opposition ferme à la proportionnelle aux législatives", "Référendum proposé sur la préférence nationale pour certaines prestations sociales"],
+        institutions: ["Référendum ouvert à toute la matière législative, et « dernier mot » au peuple quand une loi est censurée", "Prestations sociales non contributives conditionnées à cinq ans de séjour régulier et de travail, inscrites dans la Constitution"],
         europe: ["Défense de l'autonomie de décision française en matière de dissuasion nucléaire, non partagée avec l'UE"]
       },
       positions: {
-        retraites:   { stance: "contre",  detail: "Favorable à un relèvement de l'âge légal à 65 ans ; critique la suspension de la réforme des retraites votée fin 2025." },
-        immigration: { stance: "contre",  detail: "Ligne restrictive : objectif de réduire l'immigration à moins de 50 000 personnes par an, révision constitutionnelle pour faciliter les expulsions." },
+        retraites:   { stance: "contre",  detail: "Deux âges : départ possible dès 63 ans avec une décote de 7 % par année manquante, taux plein à 65 ans pour tous, indexé sur l'espérance de vie, et suppression du « couperet » des 67 ans. Ajoute une capitalisation pour tous les salariés." },
+        immigration: { stance: "contre",  detail: "Veut supprimer le droit du sol et l'AME, rendre l'immigration familiale exceptionnelle, faire fixer des quotas migratoires par la loi, examiner l'asile hors des frontières et conditionner les prestations sociales à cinq ans de séjour régulier et de travail." },
         europe:      { stance: "nuance",  detail: "Ne remet pas en cause l'appartenance à l'UE mais insiste sur la souveraineté nationale, notamment en matière de défense." },
         nucleaire:   { stance: "pour",    detail: "Défend une dissuasion nucléaire strictement française et soutient la relance du nucléaire civil." },
-        dette:       { stance: "pour",    detail: "Prône une rigueur budgétaire avec une réduction annoncée d'environ 100 Md€ de dépenses publiques." }
+        dette:       { stance: "pour",    detail: "197 Md€ d'économies en 2032, dont 146 Md€ affectés au déficit, ramené sous 3 % du PIB en 2031 et à 2,2 % en 2032 selon son chiffrage." },
       },
       sources: [
         "https://en.wikipedia.org/wiki/Bruno_Retailleau",
@@ -1367,20 +1367,20 @@ window.SITE_DATA = {
       ],
       fact_checks_note: "Aucun fact-check d'AFP Factuel, Les Décodeurs ou CheckNews trouvé sur Bruno Retailleau ; l'item ci-dessus provient d'un décryptage journalistique équivalent (Atlantico).",
       positions_10_sujets: {
-        pouvoir_achat: { synthese: "Priorité à la baisse des charges et impôts de production plutôt qu'à la redistribution directe.", direction: "baisse des impôts de production" },
-        retraites: { synthese: "Favorable à un relèvement de l'âge légal à 65 ans ; critique la suspension de la réforme des retraites votée fin 2025.", direction: "relèvement à 65 ans" },
+        pouvoir_achat: { synthese: "Baisse les cotisations de 30 Md€ par an : la moitié pour les salariés, soit environ 500 € nets par an au salaire médian, l'autre moitié pour les entreprises. Le financement viendrait de la réforme de l'assurance chômage, d'un compte social unique plafonnant les aides et d'un revenu d'incitation à l'activité.", direction: "baisse des cotisations sur le travail", source: { nom: "Projet de Bruno Retailleau, mesure « Rendre 500 euros par an à tous les salariés »", url: "https://www.avecretailleau.fr/projet/mesure/rendre-30-milliards-d-euros-aux-salaries-et-aux-entreprises" } },
+        retraites: { synthese: "Instaure deux âges : départ possible dès 63 ans avec une décote de 7 % par année manquante, taux plein à 65 ans pour tous, indexé sur l'espérance de vie. Supprime le « couperet » des 67 ans, traite la pénibilité métier par métier et donne à chaque salarié un capital retraite, financé par une cotisation dédiée de 1 %.", direction: "63 ans avec décote, taux plein à 65 ans", source: { nom: "Projet de Bruno Retailleau, thème Retraites", url: "https://www.avecretailleau.fr/projet/theme/retraites" } },
         securite: { synthese: "Renforcement des moyens policiers, justice plus sévère, loi anti-narcotrafic.", direction: "fermeté" },
-        immigration: { synthese: "Ligne restrictive : objectif de réduire l'immigration à moins de 50 000 personnes par an, révision constitutionnelle pour faciliter les expulsions.", direction: "objectif < 50 000 personnes/an" },
-        sante: { synthese: "Réorganisation de l'offre de soins et lutte contre les déserts médicaux, peu de mesures budgétaires chiffrées nouvelles identifiées.", direction: "réforme organisationnelle" },
-        ecologie: { synthese: "Favorable au nucléaire, critique de ce qu'il qualifie d'écologie punitive ou normative.", direction: "pro-nucléaire" },
-        education: { synthese: "Insiste sur l'autorité, le redressement du niveau scolaire et la discipline.", direction: "autorité" },
-        europe: { synthese: "Ligne souverainiste modérée : critique du fédéralisme européen tout en restant dans le cadre de l'UE.", direction: "souverainiste modéré" },
-        dette: { synthese: "Prône une rigueur budgétaire avec une réduction annoncée d'environ 100 Md€ de dépenses publiques.", direction: "rigueur, -100 Md€ de dépenses" },
-        institutions: { synthese: "Position institutionnelle conservatrice, attaché à la Ve République, pas de grande réforme constitutionnelle nouvelle identifiée.", direction: "conservateur institutionnel" },
-        laicite: { synthese: "S'est déclaré favorable à l'interdiction du port du voile à l'université et pour les accompagnatrices de sorties scolaires, une position que le gouvernement a qualifiée de « personnelle » et non reprise officiellement.", direction: "favorable à une extension de l'interdiction du voile" },
-        agriculture: { synthese: "A porté la loi Duplomb, qui assouplit fortement les normes environnementales et sanitaires applicables à l'agriculture, au nom de la compétitivité des exploitants.", direction: "assouplissement des normes environnementales" },
-        numerique: { synthese: "Coporteur d'une proposition de loi visant à protéger les mineurs des risques des réseaux sociaux ; pas de position générale sur l'IA ou la souveraineté numérique identifiée.", direction: "protection des mineurs sur les réseaux sociaux" },
-        logement: { synthese: "Propose la fin de l'encadrement des loyers, la suppression du zéro artificialisation nette (ZAN) et une loi d'urgence pour diviser par deux les délais de construction.", direction: "libéralisation, fin de l'encadrement des loyers" },
+        immigration: { synthese: "Supprime le droit du sol et l'AME, rend l'immigration familiale exceptionnelle, fait fixer des quotas migratoires par la loi, examine l'asile hors des frontières, ouvre des centres de retour dans des pays tiers et conditionne les prestations non contributives à cinq ans de séjour régulier et de travail.", direction: "restriction forte, par révision constitutionnelle", source: { nom: "Projet de Bruno Retailleau, thème Immigration", url: "https://www.avecretailleau.fr/projet/theme/immigration" } },
+        sante: { synthese: "Mise sur la régulation de l'installation des médecins là où l'offre manque, la revalorisation des carrières hospitalières et le soutien aux maisons de santé pluriprofessionnelles.", direction: "régulation de l'installation là où l'offre manque", source: { nom: "Projet de Bruno Retailleau, questions fréquentes", url: "https://www.avecretailleau.fr/projet/faq" } },
+        ecologie: { synthese: "Prolonge les centrales nucléaires jusqu'à 80 ans, construit les EPR2, prépare la quatrième génération et développe l'hydroélectricité. Cesse de subventionner les éoliennes, qu'il accuse de faire monter la facture, et veut revoir le DPE.", direction: "nucléaire, fin des subventions à l'éolien", source: { nom: "Projet de Bruno Retailleau, thème Électricité", url: "https://www.avecretailleau.fr/projet/theme/electricite" } },
+        education: { synthese: "Rend aux familles la liberté de choisir l'école, crée mille écoles autonomes dans l'enseignement public, tourne la page du collège unique, rétablit les notes chiffrées, crée des internats disciplinaires et veut mieux payer les professeurs, sans montant précisé.", direction: "autorité, exigence, liberté de choix", source: { nom: "Projet de Bruno Retailleau, thème Éducation", url: "https://www.avecretailleau.fr/projet/theme/education" } },
+        europe: { synthese: "Veut écarter le droit européen lorsqu'il excède ses compétences et protéger les lois françaises des interprétations des cours que la France n'a « jamais acceptées », par une révision constitutionnelle soumise à référendum.", direction: "primauté de la souveraineté nationale", source: { nom: "Projet de Bruno Retailleau, thème Institutions", url: "https://www.avecretailleau.fr/projet/theme/institutions" } },
+        dette: { synthese: "Chiffre 197 Md€ d'économies en 2032, dont 146 Md€ pour réduire le déficit et 51 Md€ rendus aux ménages et aux entreprises. Le déficit passerait sous 3 % du PIB en 2031 et à 2,2 % en 2032. Prévoit 400 000 départs en retraite non remplacés dans la fonction publique sur le quinquennat, sans licenciement, et la suppression ou le rapatriement des agences de l'État.", direction: "197 Md€ d'économies en 2032", source: { nom: "Projet de Bruno Retailleau, fiches presse sur les comptes publics (11 octobre 2026)", url: "https://www.avecretailleau.fr/api/media/file/20261011_Fiches_presse_comptes_publics_mise_en_page%20(1).pdf" } },
+        institutions: { synthese: "Ouvre le référendum à toute la matière législative, donne le « dernier mot » au peuple quand une loi est censurée, abaisse le seuil du référendum d'initiative partagée et inscrit dans la Constitution le droit à la sécurité, la laïcité et « nos racines judéo-chrétiennes ».", direction: "référendum et révision constitutionnelle", source: { nom: "Projet de Bruno Retailleau, thème Institutions", url: "https://www.avecretailleau.fr/projet/theme/institutions" } },
+        laicite: { synthese: "Veut inscrire la laïcité et « nos racines judéo-chrétiennes » dans la Constitution.", direction: "laïcité constitutionnalisée", source: { nom: "Projet de Bruno Retailleau, thème Institutions", url: "https://www.avecretailleau.fr/projet/theme/institutions" } },
+        agriculture: { synthese: "Veut protéger l'agriculture dans la Constitution, supprimer le principe de précaution par référendum et l'Office français de la biodiversité, aligner les règles agricoles sur les règles européennes, permettre aux agriculteurs de stocker l'eau et interdire les subventions aux associations qu'il accuse d'agribashing.", direction: "fin des surtranspositions, moins de normes", source: { nom: "Projet de Bruno Retailleau, thème Agriculture", url: "https://www.avecretailleau.fr/projet/theme/agriculture" } },
+        numerique: { synthese: "Veut former des millions d'actifs à l'intelligence artificielle en deux ans, construire des centres de données souverains, garder les données sensibles sous juridiction européenne, créer « Marianne », un assistant administratif pour chaque Français, et multiplier par cinq les moyens de l'IA de défense.", direction: "IA souveraine et formation massive", source: { nom: "Projet de Bruno Retailleau, thème IA", url: "https://www.avecretailleau.fr/projet/theme/l-ia" } },
+        logement: { synthese: "Supprime l'encadrement des loyers, les quotas de la loi SRU et le ZAN, gèle les normes de construction pendant dix ans, lève les interdictions de louer liées au DPE et permet aux locataires HLM qui le souhaitent d'acheter leur logement.", direction: "libéralisation de l'offre", source: { nom: "Projet de Bruno Retailleau, thème Logement", url: "https://www.avecretailleau.fr/projet/theme/logement" } },
         defense: { synthese: "Défend une dissuasion nucléaire strictement souveraine, sans partage de la définition des intérêts vitaux ni de la chaîne de commandement, avec un arsenal renforcé. Accepte un épaulement conventionnel européen à condition qu'il n'altère pas la doctrine française, et privilégie l'achat de matériel français et européen.", direction: "dissuasion souveraine non partagée, arsenal renforcé" }
       },
       soutiens: [
@@ -1390,6 +1390,27 @@ window.SITE_DATA = {
       ],
       soutiens_note: "Contrairement à une idée reçue, Laurent Wauquiez n'est PAS un soutien : il s'est opposé à la tenue du vote interne LR, a publiquement invité Retailleau à « savoir se retirer » si sa candidature ne décolle pas, et penche plutôt vers Édouard Philippe. Xavier Bertrand et Michel Barnier ne sont pas non plus des soutiens confirmés.",
       engagements: [
+        {
+          date: "2026-11-12", label: "12 novembre 2026", theme: "immigration",
+          resume: "Supprime l'aide médicale d'État, en gardant les urgences vitales, la prévention des épidémies et les soins aux enfants. Impose un délai de cinq ans de séjour régulier et de travail pour les allocations familiales, les aides au logement et le RSA, avec des critères identiques quelle que soit la nationalité, et ferme les droits sociaux en cas de départ durable de France.",
+          contexte: "Mesure publiée sur son site de campagne, avec le livret « Reprendre le contrôle de l'immigration »",
+          source: { nom: "Projet de Bruno Retailleau, mesure « Réduire les aides sociales accessibles aux étrangers »", url: "https://www.avecretailleau.fr/projet/mesure/reduire-les-aides-sociales-accessibles-aux-etrangers" },
+          statut: "pris"
+        },
+        {
+          date: "2026-10-11", label: "11 octobre 2026", theme: "dette",
+          resume: "Chiffre son projet à 197 Md€ d'économies en 2032, dont 146 Md€ pour réduire le déficit, ramené à 2,2 % du PIB en 2032, et 51 Md€ rendus aux ménages et aux entreprises. Ne remplace pas 400 000 départs en retraite dans la fonction publique sur le quinquennat, sans licenciement.",
+          contexte: "Fiches presse sur le redressement des comptes publics",
+          source: { nom: "Projet de Bruno Retailleau, fiches presse sur les comptes publics", url: "https://www.avecretailleau.fr/api/media/file/20261011_Fiches_presse_comptes_publics_mise_en_page%20(1).pdf" },
+          statut: "pris"
+        },
+        {
+          date: "2026-09-11", label: "11 septembre 2026", theme: "pouvoir_achat",
+          resume: "Baisse les cotisations de 30 Md€ par an, dont la moitié pour les salariés, soit environ 500 € nets par an au salaire médian, et l'autre moitié pour les entreprises.",
+          contexte: "Mesure publiée sur son site de campagne",
+          source: { nom: "Projet de Bruno Retailleau, mesure « Rendre 500 euros par an à tous les salariés »", url: "https://www.avecretailleau.fr/projet/mesure/rendre-30-milliards-d-euros-aux-salaries-et-aux-entreprises" },
+          statut: "pris"
+        },
         {
           date: "2026-10-01", label: "1er octobre 2026", theme: "institutions",
           resume: "Demande que soit étudiée l'interdiction de La France insoumise, qu'il accuse de chercher à organiser l'insurrection, tout en reconnaissant que la mesure serait très difficile en droit. Ne se prononce pas sur les revendications des lycéens. Éric Coquerel (LFI) lui répond qu'une telle interdiction relèverait de la dictature.",
@@ -1511,7 +1532,43 @@ window.SITE_DATA = {
       ],
       fact_checks_note: "Aucun fact-check publié à ce jour sur ses déclarations de campagne. La rubrique s'ouvrira dès qu'une vérification sourcée sera disponible.",
       soutiens_note: "Aucun soutien politique d'envergure nationale n'a été rendu public à ce jour. Il a quitté Les Républicains en annonçant sa candidature et se dit favorable à une primaire ouverte à droite.",
-      engagements_note: "Son programme est publié par thème sur le site de Nouvelle Énergie, sans date d'annonce par mesure. Les engagements datés seront ajoutés au fil de ses déclarations publiques.",
+      engagements: [
+        {
+          date: "2026-11-26", label: "26 novembre 2026", theme: "immigration",
+          resume: "Veut ramener les titres de séjour délivrés sous 100 000 par an, contre 380 000 l'an dernier selon lui, en créant une « green card » à la française dont il ne précise pas les modalités. Veut un référendum sur l'immigration en élargissant le champ de l'article 11 de la Constitution, et tester l'examen des demandes d'asile et des centres de rétention à l'étranger.",
+          contexte: "Entretien au Figaro Magazine, au lendemain de sa réélection à la présidence de l'Association des maires de France",
+          source: { nom: "Le Figaro Magazine, entretien", url: "https://www.lefigaro.fr/elections/presidentielles/programmes/securite-immigration-david-lisnard-revele-son-programme-presidentiel-au-figaro-magazine-20261126" },
+          statut: "pris"
+        },
+        {
+          date: "2026-11-26", label: "26 novembre 2026", theme: "securite",
+          resume: "Ramène l'atténuation de peine liée à l'excuse de minorité à 20 % au maximum et l'âge de responsabilité pénale à 16 ans, crée un réseau d'établissements disciplinaires pour jeunes délinquants et un délit de pillage. En attendant de construire des places de prison, propose de faire incarcérer des détenus dangereux dans des pays partenaires, comme les Pays-Bas, pour moins de 130 € par jour et par place.",
+          contexte: "Entretien au Figaro Magazine, au lendemain de sa réélection à la présidence de l'Association des maires de France",
+          source: { nom: "Le Figaro Magazine, entretien", url: "https://www.lefigaro.fr/elections/presidentielles/programmes/securite-immigration-david-lisnard-revele-son-programme-presidentiel-au-figaro-magazine-20261126" },
+          statut: "pris"
+        },
+        {
+          date: "2026-11-26", label: "26 novembre 2026", theme: "institutions",
+          resume: "Demande le retour de l'anonymat des parrainages d'élus nécessaires pour se présenter à la présidentielle, afin d'« enlever la pression sur les maires ».",
+          contexte: "Entretien sur ICI, au lendemain de sa réélection à la présidence de l'Association des maires de France",
+          source: { nom: "franceinfo", url: "https://www.franceinfo.fr/elections/presidentielle-2027-david-lisnard-reclame-l-anonymat-des-parrainages-pour-enlever-la-pression-sur-les-maires_8301468.html" },
+          statut: "pris"
+        },
+        {
+          date: "2026-11-18", label: "18 novembre 2026", theme: "dette",
+          resume: "Annonce une baisse de 400 000 du nombre de fonctionnaires, au moins 12 % des effectifs selon lui, en précisant que toutes ces réductions ne seraient pas des suppressions de postes : une partie des agents serait redéployée des bureaux vers le terrain (justice, police, soins).",
+          contexte: "Invité de TF1",
+          source: { nom: "Le Figaro", url: "https://www.lefigaro.fr/elections/presidentielles/programmes/presidentielle-2027-pour-reduire-la-dette-david-lisnard-veut-supprimer-400-000-postes-de-fonctionnaires-20261118" },
+          statut: "pris"
+        },
+        {
+          date: "2026-11-03", label: "3 novembre 2026", theme: "institutions",
+          resume: "Nommera dès son élection un « gouvernement commando », resserré, chargé de lancer les grandes réformes économiques dans les 200 premiers jours, avec une session extraordinaire du Parlement à l'été 2027. Les ministres qui n'auront pas engagé leurs réformes au bout de 200 jours seront remplacés.",
+          contexte: "Invité de BFMTV",
+          source: { nom: "France 24 (AFP)", url: "https://www.france24.com/fr/info-en-continu/20261103-pr%C3%A9sidentielle-s-il-est-%C3%A9lu-david-lisnard-promet-un-gouvernement-commando" },
+          statut: "pris"
+        }
+      ],
       quizCompatScores: {
         europe_3: -2,
         retraites_3: 2,
