@@ -107,6 +107,7 @@ window.SITE_DATA = {
     { date: "2026-09-01", dateLabel: "1er-15 septembre 2026", titre: "Dépôt des candidatures à la primaire PS / Place publique", candidatSlug: null, source: { nom: "franceinfo", url: "https://www.franceinfo.fr/politique/ps/candidats-dates-cout-cinq-questions-sur-la-primaire-du-parti-socialiste-en-vue-de-la-presidentielle-de-2027_8133077.html" }, categorie: "institutionnel", future: false },
     { date: "2026-08-27", dateLabel: "27 août 2026", titre: "Xavier Bertrand annonce aux universités d'été du Medef qu'il sera candidat, en dehors des Républicains et sans passer par une primaire", candidatSlug: "xavier-bertrand", source: { nom: "CNews", url: "https://www.cnews.fr/france/2026-08-27/presidentielle-2027-xavier-bertrand-annonce-quil-sera-candidat-1910093" }, categorie: "candidature", future: false },
     { date: "2026-09-06", dateLabel: "6 septembre 2026", titre: "Fabien Roussel est désigné candidat du PCF par 72 % des adhérents consultés, et officialise sa candidature au 20h de TF1", candidatSlug: "fabien-roussel", source: { nom: "France 24", url: "https://www.france24.com/fr/france/20260906-pr%C3%A9sidentielle-2027-fabien-roussel-officialise-sa-candidature-avec-le-pcf" }, categorie: "candidature", future: false },
+    { date: "2026-09-09", dateLabel: "9 septembre 2026", titre: "Lydie Massard, porte-parole de l'Union démocratique bretonne, retire sa candidature : la primaire unitaire de la gauche à laquelle elle se présentait a été abandonnée au profit d'une primaire du PS et de Place publique", candidatSlug: "lydie-massard", source: { nom: "Le Télégramme", url: "https://www.letelegramme.fr/morbihan/pontivy-56300/le-ps-et-place-publique-lont-enterree-la-cantiniere-pontivyenne-lydie-massard-se-retire-de-la-primaire-de-la-gauche-pour-la-presidentielle-2027-7114497.php" }, categorie: "candidature", future: false },
     { date: "2026-09-15", dateLabel: "15 septembre 2026", titre: "Clôture des parrainages de la primaire PS : cinq candidats sur sept réunissent les soutiens d'élus requis, Fabien Verdier échoue à les obtenir", candidatSlug: null, source: { nom: "Wikipédia, primaire socialiste 2026", url: "https://fr.wikipedia.org/wiki/Primaire_pr%C3%A9sidentielle_socialiste_fran%C3%A7aise_de_2026" }, categorie: "institutionnel", future: false },
     { date: "2026-09-16", dateLabel: "16 septembre 2026", titre: "Philippe Brun est suspendu du PS à titre conservatoire après des accusations de violences et écarté de la primaire, alors qu'il avait réuni ses parrainages", candidatSlug: "philippe-brun", source: { nom: "France 24", url: "https://www.france24.com/fr/france/20260916-philippe-brun-suspendu-du-ps-et-%C3%A9cart%C3%A9-de-la-primaire-pour-des-accusations-de-violence" }, categorie: "candidature", future: false },
     { date: "2026-09-17", dateLabel: "17 septembre 2026", titre: "Éric Zemmour déclare sur BFMTV être candidat à la présidence de la République, une déclaration formelle restant annoncée pour l'automne", candidatSlug: "eric-zemmour", source: { nom: "L'Avenir", url: "https://www.lavenir.net/actu/monde/2026/09/18/zemmour-confirme-quil-sera-candidat-a-lelection-presidentielle-en-france-et-durcit-encore-son-discours-sur-limmigration-5OFMOVM6CVCDFHY4B3GI5QID3Q/" }, categorie: "candidature", future: false },
@@ -689,6 +690,7 @@ window.SITE_DATA = {
     },
     {
       slug: "lydie-massard", nom: "Lydie Massard", parti: "Union Démocr. Bretonne", bloc: "gprimaire", fiche: false,
+      statut: "retire", statutDetail: "09/09/2026, après l'abandon de la primaire unitaire de la gauche",
       sondage: { label: "< 0.5%", niveau: "faible", tendance: "stable" }, historique: [], idees: []
     },
 
@@ -1348,7 +1350,7 @@ window.SITE_DATA = {
     {
       slug: "xavier-bertrand", nom: "Xavier Bertrand", parti: "Nous France", bloc: "droite", fiche: false,
       note: "ℹ️",
-      noteDetail: "Président de la région Hauts-de-France. Se présente en dehors des Républicains, dont Bruno Retailleau est le candidat désigné, et refuse de participer à une primaire de la droite et du centre.",
+      noteDetail: "Président de la région Hauts-de-France. Pas encore officiellement candidat : le 27 août 2026, il a répondu « je le serai », puis précisé « le moment n'est pas venu ». Il annonce une déclaration officielle « à la fin de l'année », en candidat indépendant des Républicains, dont Bruno Retailleau est le candidat désigné, et refuse une primaire de la droite et du centre.",
       sondage: { label: "non testé", niveau: "faible", tendance: "stable" },
       historique: [], idees: []
     },
