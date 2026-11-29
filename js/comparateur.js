@@ -80,6 +80,15 @@
   // fabriquant une équivalence visuelle qui n'existe pas dans les chiffres.
   function renderCourbesComparees(list) {
     var S = window.SONDAGES;
+    // Seule la série en cours est comparée : avant le changement de référence, les
+    // instituts testaient une autre liste de candidats (voir js/sondages.js).
+    var rupt = S.rupture();
+    list = list.map(function (c) {
+      var copie = {};
+      for (var k in c) copie[k] = c[k];
+      copie.sondageHistorique = S.serieCourante(c);
+      return copie;
+    });
     var avecHisto = list.filter(function (c) { return c.sondageHistorique && c.sondageHistorique.length >= 2; });
     if (avecHisto.length < 2) return '';
     if (window.isSilenceElectoral && window.isSilenceElectoral()) return '';
@@ -147,7 +156,7 @@
 
     var legende = '<div class="courbe-legende">' + avecHisto.map(function (c) {
       var v = c.sondageHistorique.map(function (p) { return p.valeur; });
-      var evo = S.evolutionSignificative(v);
+      var evo = S.comparable(c.sondageHistorique) && S.evolutionSignificative(v);
       return '<span class="courbe-legende-item"><span class="courbe-legende-puce" style="background:' + blocInfo(c.bloc).couleur +
         ';"></span>' + c.nom + ' <span class="courbe-legende-val">' + S.nb(v[v.length - 1]) + ' %' +
         (evo ? ' · évolution réelle' : '') + '</span></span>';
@@ -159,11 +168,12 @@
     var ecrases = avecHisto.filter(function (c) {
       var v = c.sondageHistorique.map(function (p) { return p.valeur; });
       var amplitude = Math.max.apply(null, v) - Math.min.apply(null, v);
-      return S.evolutionSignificative(v) && amplitude / (hi - lo) < 0.12;
+      return S.comparable(c.sondageHistorique) && S.evolutionSignificative(v) && amplitude / (hi - lo) < 0.12;
     }).map(function (c) { return c.nom; });
 
     var note = '<p class="sondage-courbe-note"><strong>Axe commun</strong> : les niveaux sont comparables tels quels, ' +
-      'les zones colorées sont les marges d\'erreur.';
+      'les zones colorées sont les marges d\'erreur.' +
+      (rupt ? ' Relevés depuis le ' + rupt.label + ' seulement : avant, les instituts testaient une autre liste de candidats.' : '');
     if (ecrases.length) {
       note += ' <strong class="courbe-verdict-non">Attention</strong> : l\'écart de niveau entre les candidats écrase visuellement ' +
         'l\'évolution de ' + ecrases.join(' et ') + ', pourtant statistiquement établie, sa fiche la montre à son échelle.';

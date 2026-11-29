@@ -89,8 +89,16 @@
   // du site (un point par mise à jour des sondages). La bande grise matérialise la marge
   // d'erreur : tant que la courbe reste dedans, la variation n'est pas interprétable.
   function renderCourbeSondages(c) {
-    var h = c.sondageHistorique;
-    if (!h || h.length < 2) return '';
+    // Seule la série en cours est tracée : un relevé antérieur au changement de
+    // référence portait sur une autre liste de candidats.
+    var h = window.SONDAGES.serieCourante(c);
+    var rupt = window.SONDAGES.rupture();
+    var noteRupture = (rupt && c.sondageHistorique && c.sondageHistorique.length > h.length)
+      ? ' Seuls les relevés depuis le ' + rupt.label + ' sont tracés : avant, les instituts testaient une autre liste de candidats. L\'historique complet est sur la <a href="../sondages.html">page Sondages</a>.'
+      : '';
+    if (!h || h.length < 2) return noteRupture && h.length === 1
+      ? '<p class="sondage-courbe-note">Un seul relevé depuis le changement de référence du ' + rupt.label + ' : la courbe apparaîtra au suivant. L\'historique complet est sur la <a href="../sondages.html">page Sondages</a>.</p>'
+      : '';
 
     // Les libellés sont volontairement en HTML, hors du SVG : un <text> SVG se met à
     // l'échelle avec le dessin et tombait à 5 px sur mobile, illisible. En HTML ils
@@ -143,7 +151,9 @@
     var seuil = window.SONDAGES.seuilDistinguable(vals[0], vals[vals.length - 1]);
     var ecart = (d > 0 ? '+' : '') + d.toFixed(1).replace('.', ',');
     var s = seuil.toFixed(1).replace('.', ',');
-    var lecture = Math.abs(d) >= seuil
+    var lecture = !window.SONDAGES.comparable(h)
+      ? '<strong class="courbe-verdict-non">' + ecart + ' pts</strong> entre le premier et le dernier relevé, qui viennent de deux instituts différents : l\'écart peut tenir à leurs méthodes plutôt qu\'à l\'opinion, rien ne permet de conclure.'
+      : Math.abs(d) >= seuil
       ? '<strong class="courbe-verdict-oui">' + ecart + ' pts</strong> sur la période, au-delà du seuil de ' + s + ' : évolution réelle.'
       : '<strong class="courbe-verdict-non">' + ecart + ' pts</strong> sur la période, sous le seuil de ' + s + ' : rien ne permet de conclure.';
 
@@ -151,7 +161,7 @@
       '<div class="courbe-grid">' + yAxis + '<div class="courbe-plot">' + svg + points + '</div><div></div>' + xAxis + '</div>' +
       '<p class="sondage-courbe-note"><strong>Zone grisée</strong> : marge d\'erreur (± ' +
       marges[marges.length - 1].toFixed(1).replace('.', ',') + ' pts), deux relevés qui s\'y chevauchent ' +
-      'ne sont pas distinguables. ' + lecture + '</p></div>';
+      'ne sont pas distinguables. ' + lecture + noteRupture + '</p></div>';
   }
 
   function bilanIcon(r) {

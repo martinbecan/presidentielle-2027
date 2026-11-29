@@ -47,7 +47,29 @@
     };
   }
 
+  // Relevés de la série en cours. Quand la liste de candidats testée par les instituts
+  // change, la série du site change de référence (data : ruptureSerie) : comparer un
+  // relevé d'avant à un relevé d'après ferait passer un changement de liste pour un
+  // mouvement d'opinion. Les évolutions ne se calculent donc que depuis la rupture.
+  function rupture() { return (window.SITE_DATA && window.SITE_DATA.ruptureSerie) || null; }
+  function serieCourante(c) {
+    var h = (c && c.sondageHistorique) || [];
+    var r = rupture();
+    if (!r) return h;
+    return h.filter(function (p) { return p.date >= r.date; });
+  }
+
+  // Le premier et le dernier relevé viennent-ils du même institut ? Sinon l'écart
+  // peut tenir aux méthodes des instituts (effet de maison) et non à l'opinion :
+  // on ne déclare alors aucune évolution, quel que soit son ampleur.
+  function comparable(h) {
+    return !!(h && h.length >= 2 && h[0].source === h[h.length - 1].source);
+  }
+
   window.SONDAGES = {
+    rupture: rupture,
+    comparable: comparable,
+    serieCourante: serieCourante,
     margeErreur: margeErreur,
     seuilDistinguable: seuilDistinguable,
     evolutionSignificative: evolutionSignificative,

@@ -1727,6 +1727,18 @@ a.quiz-next-btn { display: inline-block; text-decoration: none; text-align: cent
 }
 .engagement-filtre-nb { opacity: 0.65; }
 .engagements-section { margin-bottom: 2rem; }
+.courbe-rupture { stroke: var(--accent); stroke-width: 1.5; stroke-dasharray: 4 3; }
+.sondages-rupture-note {
+  font-size: 0.8rem;
+  line-height: 1.55;
+  color: var(--text-dim);
+  border-left: 3px solid var(--accent);
+  padding: 0.4rem 0.7rem;
+  margin: 0.8rem 0 0;
+  text-align: justify;
+}
+.sondages-col-rupture { border-left: 2px dashed var(--accent); }
+@media (max-width: 600px) { .sondages-rupture-note { text-align: left; } }
 .engagements-recents { margin-bottom: 2rem; }
 .engagements-recents h2 {
   font-size: 1.05rem;

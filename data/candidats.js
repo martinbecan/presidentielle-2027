@@ -10,7 +10,8 @@
  */
 window.SITE_DATA = {
   derniere_maj: "29 novembre 2026",
-  derniere_maj_sondages: "13/11/2026",
+  derniere_maj_sondages: "26/11/2026",
+  ruptureSerie: { date: "2026-11-14", label: "14 nov.", texte: "Changement de référence le 14 novembre 2026. Depuis la mi-novembre, les instituts ne testent plus la liste de candidats sans David Lisnard que suivait le site : la référence devient l'hypothèse où Raphaël Glucksmann, Gabriel Attal, Édouard Philippe et David Lisnard sont tous candidats. Les relevés situés avant le trait vertical portent sur une autre liste de candidats et ne se comparent pas directement à ceux d'après : les évolutions sont donc calculées uniquement depuis ce changement." },
 
   alerte: {
     titre: "⚡ 7 juillet 2026",
@@ -42,7 +43,7 @@ window.SITE_DATA = {
     { nom: "G. Darmanin", sondage: "" }
   ],
 
-  sourcesSondages: "Elabe pour BFMTV et La Tribune Dimanche, « Les Français et l'élection présidentielle 2027 », publié le 14 novembre 2026. Terrain par Internet du 12 au 13 novembre 2026 auprès de 1 500 personnes représentatives des résidents de France métropolitaine âgés de 18 ans et plus, dont 1 391 inscrits sur les listes électorales. Méthode des quotas sur le sexe, l'âge, la catégorie socioprofessionnelle, la région et la catégorie d'agglomération. Marge d'erreur annoncée par l'institut de 1,1 à 3,5 points selon le score. Hypothèse retenue : la configuration 3, où Glucksmann, Attal et Philippe sont tous candidats, la même que pour les relevés précédents, afin que la série reste comparable ; ses scores font bien 100 %. L'institut teste cinq autres hypothèses de premier tour, non reprises dans la série. David Lisnard, Teddy Riner, Natacha Polony et Dominique de Villepin ne figurent pas dans l'hypothèse de référence : l'ordre de grandeur indiqué sur leur fiche vient des autres hypothèses du même sondage. Deux candidats absents de toutes les hypothèses d'Elabe sont repris d'un autre institut, toujours d'une seule enquête : François Asselineau de l'hypothèse à 18 noms de Cluster17 pour Politico (terrain des 9 et 10 novembre 2026, 1 %), Karim Bouamrane d'OpinionWay pour CNews (terrain des 25 et 26 novembre 2026, moins de 1 %). Les candidats qu'aucun institut n'a testés depuis septembre portent la mention « non testé ».",
+  sourcesSondages: "OpinionWay pour CNews, « Les intentions de vote à l'élection présidentielle de 2027 », vague 5, publiée le 26 novembre 2026. Terrain en ligne du 25 au 26 novembre 2026 auprès de 912 personnes inscrites sur les listes électorales, issues d'un échantillon de 1 020 personnes représentatif de la population française âgée de 18 ans et plus, selon la méthode des quotas. Marge d'incertitude annoncée par l'institut de 1,7 à 3,8 points. Hypothèse de référence du site depuis le 14 novembre 2026 : Raphaël Glucksmann, Gabriel Attal, Édouard Philippe et David Lisnard tous candidats, la liste des autres candidats testés pouvant varier d'un institut à l'autre. Ses scores font 100 %, Karim Bouamrane étant crédité de moins de 1 %. Les deux relevés précédents de cette série viennent chacun d'un seul institut : YouGov pour Le HuffPost (12 au 17 novembre, hypothèse 1) et Toluna Harris Interactive pour M6, RTL et L'Express (18 et 19 novembre, hypothèse Gabriel Attal et Édouard Philippe). Natacha Polony, absente de ces enquêtes, garde l'ordre de grandeur mesuré par Elabe les 12 et 13 novembre ; François Asselineau est repris de l'hypothèse à 18 noms de Cluster17 pour Politico (9 et 10 novembre, 1 %). Les candidats qu'aucun institut n'a testés depuis septembre portent la mention « non testé ».",
 
   // Frise chronologique de la campagne. `candidatSlug` sert à colorer le point selon le bloc
   // politique (et à créer un lien si le candidat a une fiche) ; laisser null pour un événement
@@ -168,7 +169,7 @@ window.SITE_DATA = {
     { date: "2026-11-19", dateLabel: "19 novembre 2026", titre: "Le sénateur Yannick Jadot, soutien de Raphaël Glucksmann, quitte Les Écologistes après la main tendue de Marine Tondelier à Jean-Luc Mélenchon, qu'il qualifie de « trahison ». Le député Jérémie Iordanoff quitte lui aussi le parti", candidatSlug: null, source: { nom: "Public Sénat", url: "https://www.publicsenat.fr/actualites/politique/apres-la-main-tendue-de-tondelier-a-melenchon-yannick-jadot-annonce-quitter-les-ecologistes" }, categorie: "campagne", future: false },
     { date: "2026-11-20", dateLabel: "20 novembre 2026", titre: "Dominique de Villepin, ancien Premier ministre de Jacques Chirac et président du mouvement La France humaniste, officialise sa candidature lors d'une conférence de presse à Paris. Il se présente comme une alternative au macronisme, à La France insoumise et au Rassemblement national", candidatSlug: "dominique-de-villepin", source: { nom: "LCP", url: "https://lcp.fr/actualites/presidentielle-2027-dominique-de-villepin-officiellement-candidat-a-l-elysee-445372" }, categorie: "candidature", future: false },
     { date: "2026-11-21", dateLabel: "21 novembre 2026", titre: "François Ruffin retire sa candidature, prenant acte de « l'impasse » de sa campagne faute d'avoir obtenu une primaire de toute la gauche. Il ne soutient aucun candidat et souhaite « bonne campagne » aux candidats de gauche encore en lice", candidatSlug: "francois-ruffin", source: { nom: "LCP", url: "https://lcp.fr/actualites/francois-ruffin-se-retire-de-la-presidentielle-2027-sans-soutenir-aucun-des-candidats-de" }, categorie: "candidature", future: false },
-    { date: "2026-11-23", dateLabel: "23 novembre 2026", titre: "Baromètre Toluna Harris Interactive pour M6, RTL et L'Express, vague 10, réalisé les 18 et 19 novembre auprès de 2 088 inscrits. L'institut ajoute pour la première fois David Lisnard, Teddy Riner et Dominique de Villepin à son hypothèse principale : Marine Le Pen 31 %, Jean-Luc Mélenchon 18 %, Raphaël Glucksmann et David Lisnard 11 %, Édouard Philippe 9 %. La liste des candidats testés ayant changé, ce relevé ne peut pas être comparé aux vagues précédentes et n'entre pas dans la série du site", candidatSlug: null, source: { nom: "Toluna Harris Interactive, notice à la Commission des sondages", url: "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10393-pres-iv-vague-10-toluna-harris-interactive-23-novembre.pdf" }, categorie: "campagne", future: false },
+    { date: "2026-11-23", dateLabel: "23 novembre 2026", titre: "Baromètre Toluna Harris Interactive pour M6, RTL et L'Express, vague 10, réalisé les 18 et 19 novembre auprès de 2 088 inscrits. L'institut ajoute pour la première fois David Lisnard, Teddy Riner et Dominique de Villepin à son hypothèse principale : Marine Le Pen 31 %, Jean-Luc Mélenchon 18 %, Raphaël Glucksmann et David Lisnard 11 %, Édouard Philippe 9 %. La liste des candidats testés ayant changé, ce relevé ne se compare pas aux vagues précédentes de l'institut ; il entre dans la nouvelle série de référence du site, ouverte le 14 novembre", candidatSlug: null, source: { nom: "Toluna Harris Interactive, notice à la Commission des sondages", url: "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10393-pres-iv-vague-10-toluna-harris-interactive-23-novembre.pdf" }, categorie: "campagne", future: false },
     { date: "2026-11-25", dateLabel: "25 novembre 2026", titre: "David Lisnard est réélu président de l'Association des maires de France avec 72,06 % des voix face à Philippe Laurent, maire de Sceaux, pour un troisième mandat. Il avait annoncé se mettre en retrait de l'association pendant la campagne officielle", candidatSlug: "david-lisnard", source: { nom: "Association des maires de France", url: "https://www.amf.asso.fr/documents-david-lisnard-reelu-la-presidence-lamf-avec-7206--voix/43426" }, categorie: "campagne", future: false },
     { date: "2026-11-26", dateLabel: "26 novembre 2026", titre: "Sondage OpinionWay pour CNews, réalisé les 25 et 26 novembre auprès de 912 inscrits : Marine Le Pen 33 %, Jean-Luc Mélenchon 16 %, David Lisnard 12 %, Raphaël Glucksmann 10 %, Édouard Philippe 8 %. Au second tour, Marine Le Pen battrait David Lisnard 55 contre 45, l'écart le plus serré des duels testés", candidatSlug: null, source: { nom: "CNews", url: "https://www.cnews.fr/france/2026-11-26/presidentielle-2027-marine-le-pen-toujours-favorite-david-lisnard-simpose-en-3e" }, categorie: "campagne", future: false },
     { date: "2026-12-06", dateLabel: "6 décembre 2026", titre: "Meeting de lancement de la campagne de Raphaël Glucksmann au Paris Event Center. Son site de campagne ne présente pas encore de programme ; un premier volet, écologique, a été présenté le 9 novembre", candidatSlug: "raphael-glucksmann", source: { nom: "glucks2027.fr, site officiel", url: "https://glucks2027.fr/" }, categorie: "campagne", future: true },
@@ -244,8 +245,8 @@ window.SITE_DATA = {
       bloc: "exgauche",
       fiche: true,
       statut: "en_lice",
-      sondage: { label: "< 1%", niveau: "faible", tendance: "stable" },
-      sondageHistorique: [{ date: "2026-06-25", label: "25 juin", valeur: 0.5, source: "IFOP-Fiducial" }, { date: "2026-07-11", label: "11 juillet", valeur: 0.5, source: "Elabe" }, { date: "2026-08-18", label: "18 août", valeur: 0.5, source: "Agrégat 90 j" }, { date: "2026-09-29", label: "29 sept.", valeur: 0.5, source: "IFOP" }, { date: "2026-10-08", label: "8 oct.", valeur: 1, source: "Toluna Harris Interactive" }, { date: "2026-10-22", label: "22 oct.", valeur: 0.5, source: "Ipsos bva" }, { date: "2026-11-05", label: "5 nov.", valeur: 1, source: "Toluna Harris Interactive" }, { date: "2026-11-13", label: "13 nov.", valeur: 0.5, source: "Elabe" }],
+      sondage: { label: "~1%", niveau: "faible", tendance: "stable" },
+      sondageHistorique: [{ date: "2026-06-25", label: "25 juin", valeur: 0.5, source: "IFOP-Fiducial" }, { date: "2026-07-11", label: "11 juillet", valeur: 0.5, source: "Elabe" }, { date: "2026-08-18", label: "18 août", valeur: 0.5, source: "Agrégat 90 j" }, { date: "2026-09-29", label: "29 sept.", valeur: 0.5, source: "IFOP" }, { date: "2026-10-08", label: "8 oct.", valeur: 1, source: "Toluna Harris Interactive" }, { date: "2026-10-22", label: "22 oct.", valeur: 0.5, source: "Ipsos bva" }, { date: "2026-11-05", label: "5 nov.", valeur: 1, source: "Toluna Harris Interactive" }, { date: "2026-11-13", label: "13 nov.", valeur: 0.5, source: "Elabe" }, { date: "2026-11-17", label: "17 nov.", valeur: 1, source: "YouGov" }, { date: "2026-11-19", label: "19 nov.", valeur: 1, source: "Toluna Harris Interactive" }, { date: "2026-11-26", label: "26 nov.", valeur: 1, source: "OpinionWay" }],
       historique: [
         { annee: 2012, resultat: "0.6%" },
         { annee: 2017, resultat: "0.6%" },
@@ -334,8 +335,8 @@ window.SITE_DATA = {
       bloc: "gradicale",
       fiche: true,
       statut: "en_lice",
-      sondage: { label: "~17,5%", niveau: "fort", tendance: "stable" },
-      sondageHistorique: [{ date: "2026-06-25", label: "25 juin", valeur: 14.5, source: "IFOP-Fiducial" }, { date: "2026-07-11", label: "11 juillet", valeur: 14.5, source: "Elabe" }, { date: "2026-08-18", label: "18 août", valeur: 14.8, source: "Agrégat 90 j" }, { date: "2026-08-31", label: "31 août", valeur: 15, source: "Agrégat 5 sondages" }, { date: "2026-09-29", label: "29 sept.", valeur: 15, source: "IFOP" }, { date: "2026-10-08", label: "8 oct.", valeur: 18, source: "Toluna Harris Interactive" }, { date: "2026-10-22", label: "22 oct.", valeur: 17, source: "Ipsos bva" }, { date: "2026-11-05", label: "5 nov.", valeur: 18, source: "Toluna Harris Interactive" }, { date: "2026-11-13", label: "13 nov.", valeur: 17.5, source: "Elabe" }],
+      sondage: { label: "~16%", niveau: "fort", tendance: "stable" },
+      sondageHistorique: [{ date: "2026-06-25", label: "25 juin", valeur: 14.5, source: "IFOP-Fiducial" }, { date: "2026-07-11", label: "11 juillet", valeur: 14.5, source: "Elabe" }, { date: "2026-08-18", label: "18 août", valeur: 14.8, source: "Agrégat 90 j" }, { date: "2026-08-31", label: "31 août", valeur: 15, source: "Agrégat 5 sondages" }, { date: "2026-09-29", label: "29 sept.", valeur: 15, source: "IFOP" }, { date: "2026-10-08", label: "8 oct.", valeur: 18, source: "Toluna Harris Interactive" }, { date: "2026-10-22", label: "22 oct.", valeur: 17, source: "Ipsos bva" }, { date: "2026-11-05", label: "5 nov.", valeur: 18, source: "Toluna Harris Interactive" }, { date: "2026-11-13", label: "13 nov.", valeur: 17.5, source: "Elabe" }, { date: "2026-11-17", label: "17 nov.", valeur: 19, source: "YouGov" }, { date: "2026-11-19", label: "19 nov.", valeur: 18, source: "Toluna Harris Interactive" }, { date: "2026-11-26", label: "26 nov.", valeur: 16, source: "OpinionWay" }],
       parrainagesPromesses: [
         { date: "2026-09-02", label: "2 septembre 2026", valeur: 200, libelle: "un peu plus de 200", origine: "presse", source: "franceinfo, d'après des sources concordantes au sein de LFI", url: "https://www.franceinfo.fr/politique/melenchon/info-franceinfo-jean-luc-melenchon-n-a-recueilli-pour-l-instant-qu-un-peu-plus-de-200-promesses-de-parrainages-en-vue-de-la-presidentielle-loin-des-500-necessaires_8172731.html" }
       ],
@@ -495,8 +496,8 @@ window.SITE_DATA = {
       bloc: "gprimaire",
       fiche: true,
       statut: "en_lice",
-      sondage: { label: "~3,5%", niveau: "faible", tendance: "stable" },
-      sondageHistorique: [{ date: "2026-06-25", label: "25 juin", valeur: 2.5, source: "IFOP-Fiducial" }, { date: "2026-07-11", label: "11 juillet", valeur: 2.5, source: "Elabe" }, { date: "2026-08-18", label: "18 août", valeur: 4.1, source: "Agrégat 90 j" }, { date: "2026-08-31", label: "31 août", valeur: 3.5, source: "Agrégat 5 sondages" }, { date: "2026-09-29", label: "29 sept.", valeur: 3, source: "IFOP" }, { date: "2026-10-08", label: "8 oct.", valeur: 2, source: "Toluna Harris Interactive" }, { date: "2026-10-22", label: "22 oct.", valeur: 3.5, source: "Ipsos bva" }, { date: "2026-11-05", label: "5 nov.", valeur: 2, source: "Toluna Harris Interactive" }, { date: "2026-11-13", label: "13 nov.", valeur: 3.5, source: "Elabe" }],
+      sondage: { label: "~1%", niveau: "faible", tendance: "stable" },
+      sondageHistorique: [{ date: "2026-06-25", label: "25 juin", valeur: 2.5, source: "IFOP-Fiducial" }, { date: "2026-07-11", label: "11 juillet", valeur: 2.5, source: "Elabe" }, { date: "2026-08-18", label: "18 août", valeur: 4.1, source: "Agrégat 90 j" }, { date: "2026-08-31", label: "31 août", valeur: 3.5, source: "Agrégat 5 sondages" }, { date: "2026-09-29", label: "29 sept.", valeur: 3, source: "IFOP" }, { date: "2026-10-08", label: "8 oct.", valeur: 2, source: "Toluna Harris Interactive" }, { date: "2026-10-22", label: "22 oct.", valeur: 3.5, source: "Ipsos bva" }, { date: "2026-11-05", label: "5 nov.", valeur: 2, source: "Toluna Harris Interactive" }, { date: "2026-11-13", label: "13 nov.", valeur: 3.5, source: "Elabe" }, { date: "2026-11-17", label: "17 nov.", valeur: 4, source: "YouGov" }, { date: "2026-11-19", label: "19 nov.", valeur: 1, source: "Toluna Harris Interactive" }, { date: "2026-11-26", label: "26 nov.", valeur: 1, source: "OpinionWay" }],
       historique: [],
       idees: ["Transition écologique", "Justice sociale", "Candidature unitaire gauche"],
       age: "39 ans (née le 23 août 1986)",
@@ -781,7 +782,7 @@ window.SITE_DATA = {
     {
       slug: "fabien-roussel", nom: "Fabien Roussel", parti: "PCF", bloc: "ghors", fiche: false,
       sondage: { label: "~2%", niveau: "faible", tendance: "stable" },
-      sondageHistorique: [{ date: "2026-09-29", label: "29 sept.", valeur: 2.5, source: "IFOP" }, { date: "2026-10-08", label: "8 oct.", valeur: 2, source: "Toluna Harris Interactive" }, { date: "2026-10-22", label: "22 oct.", valeur: 2, source: "Ipsos bva" }, { date: "2026-11-05", label: "5 nov.", valeur: 2, source: "Toluna Harris Interactive" }, { date: "2026-11-13", label: "13 nov.", valeur: 2, source: "Elabe" }],
+      sondageHistorique: [{ date: "2026-09-29", label: "29 sept.", valeur: 2.5, source: "IFOP" }, { date: "2026-10-08", label: "8 oct.", valeur: 2, source: "Toluna Harris Interactive" }, { date: "2026-10-22", label: "22 oct.", valeur: 2, source: "Ipsos bva" }, { date: "2026-11-05", label: "5 nov.", valeur: 2, source: "Toluna Harris Interactive" }, { date: "2026-11-13", label: "13 nov.", valeur: 2, source: "Elabe" }, { date: "2026-11-17", label: "17 nov.", valeur: 2, source: "YouGov" }, { date: "2026-11-19", label: "19 nov.", valeur: 1, source: "Toluna Harris Interactive" }, { date: "2026-11-26", label: "26 nov.", valeur: 2, source: "OpinionWay" }],
       historique: [], idees: []
     },
     {
@@ -800,10 +801,10 @@ window.SITE_DATA = {
       bloc: "gps",
       fiche: true,
       statut: "en_lice",
-      sondage: { label: "~13%", niveau: "moyen", tendance: "stable" },
+      sondage: { label: "~10%", niveau: "moyen", tendance: "stable" },
       sondageHistorique: [
         { date: "2026-08-18", label: "18 août", valeur: 10.2, source: "Agrégat 90 j" },
-        { date: "2026-08-31", label: "31 août", valeur: 9.9, source: "Agrégat 5 sondages" }, { date: "2026-09-29", label: "29 sept.", valeur: 11, source: "IFOP" }, { date: "2026-10-08", label: "8 oct.", valeur: 10, source: "Toluna Harris Interactive" }, { date: "2026-10-22", label: "22 oct.", valeur: 13, source: "Ipsos bva" }, { date: "2026-11-05", label: "5 nov.", valeur: 11, source: "Toluna Harris Interactive" }, { date: "2026-11-13", label: "13 nov.", valeur: 13, source: "Elabe" }],
+        { date: "2026-08-31", label: "31 août", valeur: 9.9, source: "Agrégat 5 sondages" }, { date: "2026-09-29", label: "29 sept.", valeur: 11, source: "IFOP" }, { date: "2026-10-08", label: "8 oct.", valeur: 10, source: "Toluna Harris Interactive" }, { date: "2026-10-22", label: "22 oct.", valeur: 13, source: "Ipsos bva" }, { date: "2026-11-05", label: "5 nov.", valeur: 11, source: "Toluna Harris Interactive" }, { date: "2026-11-13", label: "13 nov.", valeur: 13, source: "Elabe" }, { date: "2026-11-17", label: "17 nov.", valeur: 9, source: "YouGov" }, { date: "2026-11-19", label: "19 nov.", valeur: 11, source: "Toluna Harris Interactive" }, { date: "2026-11-26", label: "26 nov.", valeur: 10, source: "OpinionWay" }],
       historique: [],
       idees: ["Europe fédérale", "Taxation des méga-héritages", "Souveraineté technologique", "Soutien à l'Ukraine"],
       age: "46 ans (né le 15 octobre 1979 à Boulogne-Billancourt)",
@@ -994,8 +995,8 @@ window.SITE_DATA = {
       bloc: "centre",
       fiche: true,
       statut: "en_lice",
-      sondage: { label: "~12%", niveau: "moyen", tendance: "stable" },
-      sondageHistorique: [{ date: "2026-06-25", label: "25 juin", valeur: 16.5, source: "IFOP-Fiducial" }, { date: "2026-07-11", label: "11 juillet", valeur: 17.75, source: "Elabe" }, { date: "2026-08-18", label: "18 août", valeur: 16.4, source: "Agrégat 90 j" }, { date: "2026-08-31", label: "31 août", valeur: 16.9, source: "Agrégat 5 sondages" }, { date: "2026-09-29", label: "29 sept.", valeur: 16, source: "IFOP" }, { date: "2026-10-08", label: "8 oct.", valeur: 13, source: "Toluna Harris Interactive" }, { date: "2026-10-22", label: "22 oct.", valeur: 13, source: "Ipsos bva" }, { date: "2026-11-05", label: "5 nov.", valeur: 11, source: "Toluna Harris Interactive" }, { date: "2026-11-13", label: "13 nov.", valeur: 12, source: "Elabe" }],
+      sondage: { label: "~8%", niveau: "moyen", tendance: "stable" },
+      sondageHistorique: [{ date: "2026-06-25", label: "25 juin", valeur: 16.5, source: "IFOP-Fiducial" }, { date: "2026-07-11", label: "11 juillet", valeur: 17.75, source: "Elabe" }, { date: "2026-08-18", label: "18 août", valeur: 16.4, source: "Agrégat 90 j" }, { date: "2026-08-31", label: "31 août", valeur: 16.9, source: "Agrégat 5 sondages" }, { date: "2026-09-29", label: "29 sept.", valeur: 16, source: "IFOP" }, { date: "2026-10-08", label: "8 oct.", valeur: 13, source: "Toluna Harris Interactive" }, { date: "2026-10-22", label: "22 oct.", valeur: 13, source: "Ipsos bva" }, { date: "2026-11-05", label: "5 nov.", valeur: 11, source: "Toluna Harris Interactive" }, { date: "2026-11-13", label: "13 nov.", valeur: 12, source: "Elabe" }, { date: "2026-11-17", label: "17 nov.", valeur: 8, source: "YouGov" }, { date: "2026-11-19", label: "19 nov.", valeur: 9, source: "Toluna Harris Interactive" }, { date: "2026-11-26", label: "26 nov.", valeur: 8, source: "OpinionWay" }],
       historique: [],
       idees: ["Règle d'or budgétaire", "Refonte école « post-Ferry »", "3 référendums", "Retraite par capitalisation"],
       age: "55 ans (né en 1970 à Rouen)",
@@ -1138,8 +1139,8 @@ window.SITE_DATA = {
       bloc: "centre",
       fiche: true,
       statut: "en_lice",
-      sondage: { label: "~5,5%", niveau: "moyen", tendance: "stable" },
-      sondageHistorique: [{ date: "2026-06-25", label: "25 juin", valeur: 8, source: "IFOP-Fiducial" }, { date: "2026-07-11", label: "11 juillet", valeur: 8, source: "Elabe" }, { date: "2026-08-18", label: "18 août", valeur: 11.3, source: "Agrégat 90 j" }, { date: "2026-08-31", label: "31 août", valeur: 7.7, source: "Agrégat 5 sondages" }, { date: "2026-09-29", label: "29 sept.", valeur: 8, source: "IFOP" }, { date: "2026-10-08", label: "8 oct.", valeur: 5, source: "Toluna Harris Interactive" }, { date: "2026-10-22", label: "22 oct.", valeur: 4, source: "Ipsos bva" }, { date: "2026-11-05", label: "5 nov.", valeur: 6, source: "Toluna Harris Interactive" }, { date: "2026-11-13", label: "13 nov.", valeur: 5.5, source: "Elabe" }],
+      sondage: { label: "~4%", niveau: "moyen", tendance: "stable" },
+      sondageHistorique: [{ date: "2026-06-25", label: "25 juin", valeur: 8, source: "IFOP-Fiducial" }, { date: "2026-07-11", label: "11 juillet", valeur: 8, source: "Elabe" }, { date: "2026-08-18", label: "18 août", valeur: 11.3, source: "Agrégat 90 j" }, { date: "2026-08-31", label: "31 août", valeur: 7.7, source: "Agrégat 5 sondages" }, { date: "2026-09-29", label: "29 sept.", valeur: 8, source: "IFOP" }, { date: "2026-10-08", label: "8 oct.", valeur: 5, source: "Toluna Harris Interactive" }, { date: "2026-10-22", label: "22 oct.", valeur: 4, source: "Ipsos bva" }, { date: "2026-11-05", label: "5 nov.", valeur: 6, source: "Toluna Harris Interactive" }, { date: "2026-11-13", label: "13 nov.", valeur: 5.5, source: "Elabe" }, { date: "2026-11-17", label: "17 nov.", valeur: 5, source: "YouGov" }, { date: "2026-11-19", label: "19 nov.", valeur: 4, source: "Toluna Harris Interactive" }, { date: "2026-11-26", label: "26 nov.", valeur: 4, source: "OpinionWay" }],
       historique: [],
       idees: ["« Droit au brut » / salaires", "Brevet obligatoire", "Quotas immigration", "Plan IA 20M salariés"],
       age: "37 ans (né le 16 mars 1989 à Clamart)",
@@ -1251,8 +1252,8 @@ window.SITE_DATA = {
       bloc: "droite",
       fiche: true,
       statut: "en_lice",
-      sondage: { label: "~6%", niveau: "moyen", tendance: "stable" },
-      sondageHistorique: [{ date: "2026-06-25", label: "25 juin", valeur: 8, source: "IFOP-Fiducial" }, { date: "2026-07-11", label: "11 juillet", valeur: 8, source: "Elabe" }, { date: "2026-08-18", label: "18 août", valeur: 8.2, source: "Agrégat 90 j" }, { date: "2026-08-31", label: "31 août", valeur: 7.6, source: "Agrégat 5 sondages" }, { date: "2026-09-29", label: "29 sept.", valeur: 7, source: "IFOP" }, { date: "2026-10-08", label: "8 oct.", valeur: 7, source: "Toluna Harris Interactive" }, { date: "2026-10-22", label: "22 oct.", valeur: 7.5, source: "Ipsos bva" }, { date: "2026-11-05", label: "5 nov.", valeur: 7, source: "Toluna Harris Interactive" }, { date: "2026-11-13", label: "13 nov.", valeur: 6, source: "Elabe" }],
+      sondage: { label: "~4%", niveau: "moyen", tendance: "stable" },
+      sondageHistorique: [{ date: "2026-06-25", label: "25 juin", valeur: 8, source: "IFOP-Fiducial" }, { date: "2026-07-11", label: "11 juillet", valeur: 8, source: "Elabe" }, { date: "2026-08-18", label: "18 août", valeur: 8.2, source: "Agrégat 90 j" }, { date: "2026-08-31", label: "31 août", valeur: 7.6, source: "Agrégat 5 sondages" }, { date: "2026-09-29", label: "29 sept.", valeur: 7, source: "IFOP" }, { date: "2026-10-08", label: "8 oct.", valeur: 7, source: "Toluna Harris Interactive" }, { date: "2026-10-22", label: "22 oct.", valeur: 7.5, source: "Ipsos bva" }, { date: "2026-11-05", label: "5 nov.", valeur: 7, source: "Toluna Harris Interactive" }, { date: "2026-11-13", label: "13 nov.", valeur: 6, source: "Elabe" }, { date: "2026-11-17", label: "17 nov.", valeur: 6, source: "YouGov" }, { date: "2026-11-19", label: "19 nov.", valeur: 4, source: "Toluna Harris Interactive" }, { date: "2026-11-26", label: "26 nov.", valeur: 4, source: "OpinionWay" }],
       historique: [],
       idees: ["Fermeté sécuritaire", "1M logements en 5 ans", "Suppression ZAN", "Immigration restrictive"],
       age: "65 ans (né le 20 novembre 1960 à Cholet)",
@@ -1364,7 +1365,8 @@ window.SITE_DATA = {
       statut: "en_lice",
       age: "57 ans (né le 2 février 1969 à Limoges)",
       fonction_actuelle: "Maire de Cannes depuis 2014 et président de l'Association des maires de France depuis 2021",
-      sondage: { label: "8 à 10,5%", niveau: "moyen", tendance: "hausse" },
+      sondage: { label: "~12%", niveau: "moyen", tendance: "hausse" },
+      sondageHistorique: [{ date: "2026-11-17", label: "17 nov.", valeur: 9, source: "YouGov" }, { date: "2026-11-19", label: "19 nov.", valeur: 11, source: "Toluna Harris Interactive" }, { date: "2026-11-26", label: "26 nov.", valeur: 12, source: "OpinionWay" }],
       idees: ["Baisse massive de la dépense publique", "Décentralisation en provinces", "Retraite à 65 ans et capitalisation", "Immigration divisée par huit"],
       parcours: {
         formation: "Études à Limoges puis à Cannes, avant l'Institut d'études politiques de Bordeaux (promotion 1992).",
@@ -1489,7 +1491,7 @@ window.SITE_DATA = {
       note: "⚖️",
       noteDetail: "Condamnée en appel le 07/07/2026. Pourvoi en cassation annoncé (suspensif) ; décision attendue au plus tard début avril 2027, après la date limite de dépôt des candidatures. Campagne en « binôme » avec J. Bardella.",
       sondage: { label: "~33%", niveau: "fort", tendance: "stable" },
-      sondageHistorique: [{ date: "2026-06-25", label: "25 juin", valeur: 34.5, source: "IFOP-Fiducial" }, { date: "2026-07-11", label: "11 juillet", valeur: 34.75, source: "Elabe" }, { date: "2026-08-18", label: "18 août", valeur: 35.8, source: "Agrégat 90 j" }, { date: "2026-08-31", label: "31 août", valeur: 35.6, source: "Agrégat 5 sondages" }, { date: "2026-09-29", label: "29 sept.", valeur: 32, source: "IFOP" }, { date: "2026-10-08", label: "8 oct.", valeur: 35, source: "Toluna Harris Interactive" }, { date: "2026-10-22", label: "22 oct.", valeur: 33.5, source: "Ipsos bva" }, { date: "2026-11-05", label: "5 nov.", valeur: 36, source: "Toluna Harris Interactive" }, { date: "2026-11-13", label: "13 nov.", valeur: 33, source: "Elabe" }],
+      sondageHistorique: [{ date: "2026-06-25", label: "25 juin", valeur: 34.5, source: "IFOP-Fiducial" }, { date: "2026-07-11", label: "11 juillet", valeur: 34.75, source: "Elabe" }, { date: "2026-08-18", label: "18 août", valeur: 35.8, source: "Agrégat 90 j" }, { date: "2026-08-31", label: "31 août", valeur: 35.6, source: "Agrégat 5 sondages" }, { date: "2026-09-29", label: "29 sept.", valeur: 32, source: "IFOP" }, { date: "2026-10-08", label: "8 oct.", valeur: 35, source: "Toluna Harris Interactive" }, { date: "2026-10-22", label: "22 oct.", valeur: 33.5, source: "Ipsos bva" }, { date: "2026-11-05", label: "5 nov.", valeur: 36, source: "Toluna Harris Interactive" }, { date: "2026-11-13", label: "13 nov.", valeur: 33, source: "Elabe" }, { date: "2026-11-17", label: "17 nov.", valeur: 32, source: "YouGov" }, { date: "2026-11-19", label: "19 nov.", valeur: 31, source: "Toluna Harris Interactive" }, { date: "2026-11-26", label: "26 nov.", valeur: 33, source: "OpinionWay" }],
       parrainagesPromesses: [
         { date: "2026-09-02", label: "2 septembre 2026", valeur: 400, libelle: "plus de 400", origine: "declaration", source: "Louis Aliot (RN), sur BFMTV", url: "https://www.shango.media/bfm-tv-presidentielle-2027-louis-aliot-affirme-que-le-rn-a-deja-plus-de-400-parrainages-delus-mais-deplore-un-systeme-tres-imparfait-11798914" }
       ],
@@ -1622,8 +1624,8 @@ window.SITE_DATA = {
       bloc: "exdroite",
       fiche: true,
       statut: "en_lice",
-      sondage: { label: "~3%", niveau: "faible", tendance: "stable" },
-      sondageHistorique: [{ date: "2026-06-25", label: "25 juin", valeur: 2, source: "IFOP-Fiducial" }, { date: "2026-07-11", label: "11 juillet", valeur: 2, source: "Elabe" }, { date: "2026-08-18", label: "18 août", valeur: 2, source: "Agrégat 90 j" }, { date: "2026-09-29", label: "29 sept.", valeur: 1, source: "IFOP" }, { date: "2026-10-08", label: "8 oct.", valeur: 2, source: "Toluna Harris Interactive" }, { date: "2026-10-22", label: "22 oct.", valeur: 1.5, source: "Ipsos bva" }, { date: "2026-11-05", label: "5 nov.", valeur: 2, source: "Toluna Harris Interactive" }, { date: "2026-11-13", label: "13 nov.", valeur: 3, source: "Elabe" }],
+      sondage: { label: "~2%", niveau: "faible", tendance: "stable" },
+      sondageHistorique: [{ date: "2026-06-25", label: "25 juin", valeur: 2, source: "IFOP-Fiducial" }, { date: "2026-07-11", label: "11 juillet", valeur: 2, source: "Elabe" }, { date: "2026-08-18", label: "18 août", valeur: 2, source: "Agrégat 90 j" }, { date: "2026-09-29", label: "29 sept.", valeur: 1, source: "IFOP" }, { date: "2026-10-08", label: "8 oct.", valeur: 2, source: "Toluna Harris Interactive" }, { date: "2026-10-22", label: "22 oct.", valeur: 1.5, source: "Ipsos bva" }, { date: "2026-11-05", label: "5 nov.", valeur: 2, source: "Toluna Harris Interactive" }, { date: "2026-11-13", label: "13 nov.", valeur: 3, source: "Elabe" }, { date: "2026-11-17", label: "17 nov.", valeur: 2, source: "YouGov" }, { date: "2026-11-19", label: "19 nov.", valeur: 1, source: "Toluna Harris Interactive" }, { date: "2026-11-26", label: "26 nov.", valeur: 2, source: "OpinionWay" }],
       historique: [
         { annee: 2012, resultat: "1.8%" },
         { annee: 2017, resultat: "4.7%" },
@@ -1714,8 +1716,8 @@ window.SITE_DATA = {
       slug: "eric-zemmour", nom: "Éric Zemmour", parti: "Reconquête", bloc: "exdroite", fiche: false,
       note: "ℹ️",
       noteDetail: "A déclaré le 17 septembre 2026 sur BFMTV « je suis candidat à la présidence de la République ». Son entourage annonce une déclaration formelle de candidature à l'automne.",
-      sondage: { label: "~4%", niveau: "moyen", tendance: "stable" },
-      sondageHistorique: [{ date: "2026-09-29", label: "29 sept.", valeur: 4, source: "IFOP" }, { date: "2026-10-08", label: "8 oct.", valeur: 5, source: "Toluna Harris Interactive" }, { date: "2026-10-22", label: "22 oct.", valeur: 4.5, source: "Ipsos bva" }, { date: "2026-11-05", label: "5 nov.", valeur: 4, source: "Toluna Harris Interactive" }, { date: "2026-11-13", label: "13 nov.", valeur: 4, source: "Elabe" }],
+      sondage: { label: "~3%", niveau: "faible", tendance: "stable" },
+      sondageHistorique: [{ date: "2026-09-29", label: "29 sept.", valeur: 4, source: "IFOP" }, { date: "2026-10-08", label: "8 oct.", valeur: 5, source: "Toluna Harris Interactive" }, { date: "2026-10-22", label: "22 oct.", valeur: 4.5, source: "Ipsos bva" }, { date: "2026-11-05", label: "5 nov.", valeur: 4, source: "Toluna Harris Interactive" }, { date: "2026-11-13", label: "13 nov.", valeur: 4, source: "Elabe" }, { date: "2026-11-17", label: "17 nov.", valeur: 3, source: "YouGov" }, { date: "2026-11-19", label: "19 nov.", valeur: 3, source: "Toluna Harris Interactive" }, { date: "2026-11-26", label: "26 nov.", valeur: 3, source: "OpinionWay" }],
       historique: [{ annee: 2022, resultat: "7.07%" }], idees: [],
     },
     {
@@ -1737,7 +1739,8 @@ window.SITE_DATA = {
       programme_publie: { niveau: "aucun", detail: "Candidat déclaré le 9 novembre 2026. Il indique travailler son programme avec une équipe d'une vingtaine de personnes.", verifie: "2026-11-09" }, nom: "Teddy Riner", parti: "Sans étiquette", bloc: "inclassable", fiche: false,
       note: "ℹ️",
       noteDetail: "Judoka, quintuple champion olympique et onze fois champion du monde, né à Pointe-à-Pitre. A annoncé sa candidature le 9 novembre 2026 sur X et dans Le Parisien, en se disant « ni de droite ni de gauche » et en visant le rôle de « président qui fédère ». Son programme est en cours d'élaboration avec une équipe d'une vingtaine de personnes : aucune position détaillée n'est documentée à ce stade. Il dit vouloir poursuivre sa carrière sportive jusqu'aux Jeux de 2028.",
-      sondage: { label: "~4,5%", niveau: "moyen", tendance: "stable" },
+      sondage: { label: "~2%", niveau: "faible", tendance: "stable" },
+      sondageHistorique: [{ date: "2026-11-19", label: "19 nov.", valeur: 4, source: "Toluna Harris Interactive" }, { date: "2026-11-26", label: "26 nov.", valeur: 2, source: "OpinionWay" }],
       historique: [], idees: ["Réforme des retraites jugée indispensable", "Réduction des dépenses publiques", "Rapprochement du salaire net et du salaire brut par allègement de charges", "Lutte contre le racisme"]
     },
     {
@@ -1745,7 +1748,8 @@ window.SITE_DATA = {
       statut: "en_lice",
       note: "ℹ️",
       noteDetail: "Ancien Premier ministre de Jacques Chirac, président du mouvement La France humaniste. A officialisé sa candidature le 20 novembre 2026 en conférence de presse à Paris, en se présentant comme une alternative au macronisme, à La France insoumise et au Rassemblement national. Aucune position détaillée n'est documentée à ce stade.",
-      sondage: { label: "2,5 à 3%", niveau: "faible", tendance: "stable" },
+      sondage: { label: "~2%", niveau: "faible", tendance: "stable" },
+      sondageHistorique: [{ date: "2026-11-19", label: "19 nov.", valeur: 1, source: "Toluna Harris Interactive" }, { date: "2026-11-26", label: "26 nov.", valeur: 2, source: "OpinionWay" }],
       historique: [], idees: []
     },
     {
