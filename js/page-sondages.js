@@ -78,17 +78,34 @@
     var vuesG = {};
     avecSerie.forEach(function (c) { c.sondageHistorique.forEach(function (p) { vuesG[p.date] = p.label; }); });
     var dates = Object.keys(vuesG).sort().map(function (d) { return { date: d, label: vuesG[d] }; });
-    var xAxis = '<div class="courbe-xaxis courbe-xaxis-date">' + dates.map(function (p) {
+    // Libellés espacés d'au moins ECART_MIN % de la largeur : au-delà, des relevés
+    // rapprochés (13, 17, 19 et 26 nov.) s'écrivaient les uns sur les autres. La
+    // dernière date est toujours gardée ; chaque relevé reste lisible dans le tableau.
+    var ECART_MIN = 8;
+    var lisibles = [];
+    dates.forEach(function (d) {
+      var x = posX(d.date);
+      if (!lisibles.length || x - posX(lisibles[lisibles.length - 1].date) >= ECART_MIN) lisibles.push(d);
+    });
+    var derniere = dates[dates.length - 1];
+    if (lisibles[lisibles.length - 1] !== derniere) {
+      while (lisibles.length && posX(derniere.date) - posX(lisibles[lisibles.length - 1].date) < ECART_MIN) lisibles.pop();
+      lisibles.push(derniere);
+    }
+    var xAxis = '<div class="courbe-xaxis courbe-xaxis-date">' + lisibles.map(function (p) {
       return '<span style="left:' + posX(p.date).toFixed(2) + '%;">' + p.label + '</span>';
     }).join('') + '</div>';
     var noteRupture = RUPT ? '<p class="sondages-rupture-note"><strong>Trait vertical</strong> : ' + RUPT.texte + '</p>' : '';
 
     var legende = '<div class="courbe-legende">' + avecSerie.map(function (c) {
       var b = blocInfo(c.bloc);
-      var d = c.sondageHistorique[c.sondageHistorique.length - 1].valeur;
+      var hc = courante(c);
+      var valeur = c.statut === 'retire' ? '<span class="sondages-vide">candidature retirée</span>'
+        : hc.length ? '<strong>' + nb(hc[hc.length - 1].valeur) + ' %</strong>'
+        : '<span class="sondages-vide">non testé' + (RUPT ? ' depuis le ' + RUPT.label : '') + '</span>';
       return '<a class="courbe-legende-item" href="candidats/' + c.slug + '.html">' +
         '<span class="courbe-legende-puce" style="background:' + b.couleur + ';"></span>' +
-        c.nom + ' <strong>' + nb(d) + ' %</strong></a>';
+        c.nom + ' ' + valeur + '</a>';
     }).join('') + '</div>';
 
     // L'axe vertical doit être un enfant direct de la grille : enveloppé dans un
