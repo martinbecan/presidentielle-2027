@@ -66,7 +66,28 @@
     return !!(h && h.length >= 2 && h[0].source === h[h.length - 1].source);
   }
 
+  // Une couleur par candidat, et non par camp : avec des couleurs de camp, Philippe et
+  // Attal étaient tous deux bleus, Lisnard et Retailleau tous deux violets. Huit teintes
+  // seulement, attribuées une fois pour toutes (jamais selon le rang, qui change à chaque
+  // sondage) et choisies pour séparer au mieux les candidats dont les scores se
+  // chevauchent, y compris pour les daltoniens. Les autres candidats sont en gris
+  // pointillé : au-delà de huit, des couleurs supplémentaires ne se distinguent plus.
+  var COULEURS = {
+    'marine-le-pen': '#d95926',
+    'jean-luc-melenchon': '#199e70',
+    'david-lisnard': '#3987e5',
+    'raphael-glucksmann': '#d55181',
+    'edouard-philippe': '#c98500',
+    'gabriel-attal': '#9085e9',
+    'bruno-retailleau': '#0ca30c',
+    'eric-zemmour': '#e66767'
+  };
+  var GRIS = '#8d8d96';
+  function couleurCandidat(slug) { return COULEURS[slug] || null; }
+
   window.SONDAGES = {
+    couleurCandidat: couleurCandidat,
+    gris: GRIS,
     rupture: rupture,
     comparable: comparable,
     serieCourante: serieCourante,

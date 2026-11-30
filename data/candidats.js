@@ -247,7 +247,7 @@ window.SITE_DATA = {
       fiche: true,
       statut: "en_lice",
       sondage: { label: "~1%", niveau: "faible", tendance: "stable" },
-      sondageHistorique: [{ date: "2026-06-25", label: "25 juin", valeur: 0.5, source: "IFOP-Fiducial" }, { date: "2026-07-11", label: "11 juillet", valeur: 0.5, source: "Elabe" }, { date: "2026-08-18", label: "18 août", valeur: 0.5, source: "Agrégat 90 j" }, { date: "2026-09-29", label: "29 sept.", valeur: 0.5, source: "IFOP" }, { date: "2026-10-08", label: "8 oct.", valeur: 1, source: "Toluna Harris Interactive" }, { date: "2026-10-22", label: "22 oct.", valeur: 0.5, source: "Ipsos bva" }, { date: "2026-11-05", label: "5 nov.", valeur: 1, source: "Toluna Harris Interactive" }, { date: "2026-11-13", label: "13 nov.", valeur: 0.5, source: "Elabe" }, { date: "2026-11-17", label: "17 nov.", valeur: 1, source: "YouGov" }, { date: "2026-11-19", label: "19 nov.", valeur: 1, source: "Toluna Harris Interactive" }, { date: "2026-11-26", label: "26 nov.", valeur: 1, source: "OpinionWay" }],
+      sondageHistorique: [{ date: "2026-07-11", label: "11 juillet", valeur: 1, source: "Elabe" }, { date: "2026-09-29", label: "29 sept.", valeur: 0.5, source: "IFOP" }, { date: "2026-10-08", label: "8 oct.", valeur: 1, source: "Toluna Harris Interactive" }, { date: "2026-10-22", label: "22 oct.", valeur: 0.5, source: "Ipsos bva" }, { date: "2026-11-05", label: "5 nov.", valeur: 1, source: "Toluna Harris Interactive" }, { date: "2026-11-13", label: "13 nov.", valeur: 0.5, source: "Elabe" }, { date: "2026-11-17", label: "17 nov.", valeur: 1, source: "YouGov" }, { date: "2026-11-19", label: "19 nov.", valeur: 1, source: "Toluna Harris Interactive" }, { date: "2026-11-26", label: "26 nov.", valeur: 1, source: "OpinionWay" }],
       historique: [
         { annee: 2012, resultat: "0.6%" },
         { annee: 2017, resultat: "0.6%" },
@@ -337,7 +337,7 @@ window.SITE_DATA = {
       fiche: true,
       statut: "en_lice",
       sondage: { label: "~16%", niveau: "fort", tendance: "stable" },
-      sondageHistorique: [{ date: "2026-06-25", label: "25 juin", valeur: 14.5, source: "IFOP-Fiducial" }, { date: "2026-07-11", label: "11 juillet", valeur: 14.5, source: "Elabe" }, { date: "2026-08-18", label: "18 août", valeur: 14.8, source: "Agrégat 90 j" }, { date: "2026-08-31", label: "31 août", valeur: 15, source: "Agrégat 5 sondages" }, { date: "2026-09-29", label: "29 sept.", valeur: 15, source: "IFOP" }, { date: "2026-10-08", label: "8 oct.", valeur: 18, source: "Toluna Harris Interactive" }, { date: "2026-10-22", label: "22 oct.", valeur: 17, source: "Ipsos bva" }, { date: "2026-11-05", label: "5 nov.", valeur: 18, source: "Toluna Harris Interactive" }, { date: "2026-11-13", label: "13 nov.", valeur: 17.5, source: "Elabe" }, { date: "2026-11-17", label: "17 nov.", valeur: 19, source: "YouGov" }, { date: "2026-11-19", label: "19 nov.", valeur: 18, source: "Toluna Harris Interactive" }, { date: "2026-11-26", label: "26 nov.", valeur: 16, source: "OpinionWay" }],
+      sondageHistorique: [{ date: "2026-07-11", label: "11 juillet", valeur: 14.5, source: "Elabe" }, { date: "2026-09-29", label: "29 sept.", valeur: 15, source: "IFOP" }, { date: "2026-10-08", label: "8 oct.", valeur: 18, source: "Toluna Harris Interactive" }, { date: "2026-10-22", label: "22 oct.", valeur: 17, source: "Ipsos bva" }, { date: "2026-11-05", label: "5 nov.", valeur: 18, source: "Toluna Harris Interactive" }, { date: "2026-11-13", label: "13 nov.", valeur: 17.5, source: "Elabe" }, { date: "2026-11-17", label: "17 nov.", valeur: 19, source: "YouGov" }, { date: "2026-11-19", label: "19 nov.", valeur: 18, source: "Toluna Harris Interactive" }, { date: "2026-11-26", label: "26 nov.", valeur: 16, source: "OpinionWay" }],
       parrainagesPromesses: [
         { date: "2026-09-02", label: "2 septembre 2026", valeur: 200, libelle: "un peu plus de 200", origine: "presse", source: "franceinfo, d'après des sources concordantes au sein de LFI", url: "https://www.franceinfo.fr/politique/melenchon/info-franceinfo-jean-luc-melenchon-n-a-recueilli-pour-l-instant-qu-un-peu-plus-de-200-promesses-de-parrainages-en-vue-de-la-presidentielle-loin-des-500-necessaires_8172731.html" }
       ],
@@ -498,7 +498,7 @@ window.SITE_DATA = {
       fiche: true,
       statut: "en_lice",
       sondage: { label: "~1%", niveau: "faible", tendance: "stable" },
-      sondageHistorique: [{ date: "2026-06-25", label: "25 juin", valeur: 2.5, source: "IFOP-Fiducial" }, { date: "2026-07-11", label: "11 juillet", valeur: 2.5, source: "Elabe" }, { date: "2026-08-18", label: "18 août", valeur: 4.1, source: "Agrégat 90 j" }, { date: "2026-08-31", label: "31 août", valeur: 3.5, source: "Agrégat 5 sondages" }, { date: "2026-09-29", label: "29 sept.", valeur: 3, source: "IFOP" }, { date: "2026-10-08", label: "8 oct.", valeur: 2, source: "Toluna Harris Interactive" }, { date: "2026-10-22", label: "22 oct.", valeur: 3.5, source: "Ipsos bva" }, { date: "2026-11-05", label: "5 nov.", valeur: 2, source: "Toluna Harris Interactive" }, { date: "2026-11-13", label: "13 nov.", valeur: 3.5, source: "Elabe" }, { date: "2026-11-17", label: "17 nov.", valeur: 4, source: "YouGov" }, { date: "2026-11-19", label: "19 nov.", valeur: 1, source: "Toluna Harris Interactive" }, { date: "2026-11-26", label: "26 nov.", valeur: 1, source: "OpinionWay" }],
+      sondageHistorique: [{ date: "2026-07-11", label: "11 juillet", valeur: 4, source: "Elabe" }, { date: "2026-09-29", label: "29 sept.", valeur: 3, source: "IFOP" }, { date: "2026-10-08", label: "8 oct.", valeur: 2, source: "Toluna Harris Interactive" }, { date: "2026-10-22", label: "22 oct.", valeur: 3.5, source: "Ipsos bva" }, { date: "2026-11-05", label: "5 nov.", valeur: 2, source: "Toluna Harris Interactive" }, { date: "2026-11-13", label: "13 nov.", valeur: 3.5, source: "Elabe" }, { date: "2026-11-17", label: "17 nov.", valeur: 4, source: "YouGov" }, { date: "2026-11-19", label: "19 nov.", valeur: 1, source: "Toluna Harris Interactive" }, { date: "2026-11-26", label: "26 nov.", valeur: 1, source: "OpinionWay" }],
       historique: [],
       idees: ["Transition écologique", "Justice sociale", "Candidature unitaire gauche"],
       age: "39 ans (née le 23 août 1986)",
@@ -608,8 +608,8 @@ window.SITE_DATA = {
       bloc: "gprimaire",
       fiche: true,
       statut: "retire", statutDetail: "21/11/2026, faute d'une primaire de toute la gauche, sans consigne de vote",
-      sondage: { label: "~1%", niveau: "faible", tendance: "baisse" },
-      sondageHistorique: [{ date: "2026-06-25", label: "25 juin", valeur: 2.5, source: "IFOP-Fiducial" }, { date: "2026-07-11", label: "11 juillet", valeur: 2.5, source: "Elabe" }, { date: "2026-08-18", label: "18 août", valeur: 2.5, source: "Agrégat 90 j" }, { date: "2026-09-29", label: "29 sept.", valeur: 1, source: "IFOP" }],
+      sondage: { label: "non testé", niveau: "faible", tendance: "stable" },
+      sondageHistorique: [],
       historique: [],
       idees: ["France populaire", "Réindustrialisation verte", "Lutte contre la pauvreté"],
       age: "50 ans (né le 18 octobre 1975 à Calais)",
@@ -705,7 +705,7 @@ window.SITE_DATA = {
       fiche: true,
       statut: "en_lice",
       sondage: { label: "non testé", niveau: "faible", tendance: "stable" },
-      sondageHistorique: [{ date: "2026-06-25", label: "25 juin", valeur: 0.8, source: "IFOP-Fiducial" }, { date: "2026-07-11", label: "11 juillet", valeur: 0.8, source: "Elabe" }, { date: "2026-08-18", label: "18 août", valeur: 0.8, source: "Agrégat 90 j" }],
+      sondageHistorique: [],
       historique: [],
       idees: ["Écologie de gouvernement", "Autonomie régionale"],
       age: "53 ans (née le 23 mars 1973 à Paris)",
@@ -783,7 +783,7 @@ window.SITE_DATA = {
     {
       slug: "fabien-roussel", nom: "Fabien Roussel", parti: "PCF", bloc: "ghors", fiche: false,
       sondage: { label: "~2%", niveau: "faible", tendance: "stable" },
-      sondageHistorique: [{ date: "2026-09-29", label: "29 sept.", valeur: 2.5, source: "IFOP" }, { date: "2026-10-08", label: "8 oct.", valeur: 2, source: "Toluna Harris Interactive" }, { date: "2026-10-22", label: "22 oct.", valeur: 2, source: "Ipsos bva" }, { date: "2026-11-05", label: "5 nov.", valeur: 2, source: "Toluna Harris Interactive" }, { date: "2026-11-13", label: "13 nov.", valeur: 2, source: "Elabe" }, { date: "2026-11-17", label: "17 nov.", valeur: 2, source: "YouGov" }, { date: "2026-11-19", label: "19 nov.", valeur: 1, source: "Toluna Harris Interactive" }, { date: "2026-11-26", label: "26 nov.", valeur: 2, source: "OpinionWay" }],
+      sondageHistorique: [{ date: "2026-07-11", label: "11 juillet", valeur: 2.5, source: "Elabe" }, { date: "2026-09-29", label: "29 sept.", valeur: 2.5, source: "IFOP" }, { date: "2026-10-08", label: "8 oct.", valeur: 2, source: "Toluna Harris Interactive" }, { date: "2026-10-22", label: "22 oct.", valeur: 2, source: "Ipsos bva" }, { date: "2026-11-05", label: "5 nov.", valeur: 2, source: "Toluna Harris Interactive" }, { date: "2026-11-13", label: "13 nov.", valeur: 2, source: "Elabe" }, { date: "2026-11-17", label: "17 nov.", valeur: 2, source: "YouGov" }, { date: "2026-11-19", label: "19 nov.", valeur: 1, source: "Toluna Harris Interactive" }, { date: "2026-11-26", label: "26 nov.", valeur: 2, source: "OpinionWay" }],
       historique: [], idees: []
     },
     {
@@ -803,9 +803,7 @@ window.SITE_DATA = {
       fiche: true,
       statut: "en_lice",
       sondage: { label: "~10%", niveau: "moyen", tendance: "stable" },
-      sondageHistorique: [
-        { date: "2026-08-18", label: "18 août", valeur: 10.2, source: "Agrégat 90 j" },
-        { date: "2026-08-31", label: "31 août", valeur: 9.9, source: "Agrégat 5 sondages" }, { date: "2026-09-29", label: "29 sept.", valeur: 11, source: "IFOP" }, { date: "2026-10-08", label: "8 oct.", valeur: 10, source: "Toluna Harris Interactive" }, { date: "2026-10-22", label: "22 oct.", valeur: 13, source: "Ipsos bva" }, { date: "2026-11-05", label: "5 nov.", valeur: 11, source: "Toluna Harris Interactive" }, { date: "2026-11-13", label: "13 nov.", valeur: 13, source: "Elabe" }, { date: "2026-11-17", label: "17 nov.", valeur: 9, source: "YouGov" }, { date: "2026-11-19", label: "19 nov.", valeur: 11, source: "Toluna Harris Interactive" }, { date: "2026-11-26", label: "26 nov.", valeur: 10, source: "OpinionWay" }],
+      sondageHistorique: [{ date: "2026-07-11", label: "11 juillet", valeur: 8.5, source: "Elabe" }, { date: "2026-09-29", label: "29 sept.", valeur: 11, source: "IFOP" }, { date: "2026-10-08", label: "8 oct.", valeur: 10, source: "Toluna Harris Interactive" }, { date: "2026-10-22", label: "22 oct.", valeur: 13, source: "Ipsos bva" }, { date: "2026-11-05", label: "5 nov.", valeur: 11, source: "Toluna Harris Interactive" }, { date: "2026-11-13", label: "13 nov.", valeur: 13, source: "Elabe" }, { date: "2026-11-17", label: "17 nov.", valeur: 9, source: "YouGov" }, { date: "2026-11-19", label: "19 nov.", valeur: 11, source: "Toluna Harris Interactive" }, { date: "2026-11-26", label: "26 nov.", valeur: 10, source: "OpinionWay" }],
       historique: [],
       idees: ["Europe fédérale", "Taxation des méga-héritages", "Souveraineté technologique", "Soutien à l'Ukraine"],
       age: "46 ans (né le 15 octobre 1979 à Boulogne-Billancourt)",
@@ -1000,7 +998,7 @@ window.SITE_DATA = {
       fiche: true,
       statut: "en_lice",
       sondage: { label: "~8%", niveau: "moyen", tendance: "stable" },
-      sondageHistorique: [{ date: "2026-06-25", label: "25 juin", valeur: 16.5, source: "IFOP-Fiducial" }, { date: "2026-07-11", label: "11 juillet", valeur: 17.75, source: "Elabe" }, { date: "2026-08-18", label: "18 août", valeur: 16.4, source: "Agrégat 90 j" }, { date: "2026-08-31", label: "31 août", valeur: 16.9, source: "Agrégat 5 sondages" }, { date: "2026-09-29", label: "29 sept.", valeur: 16, source: "IFOP" }, { date: "2026-10-08", label: "8 oct.", valeur: 13, source: "Toluna Harris Interactive" }, { date: "2026-10-22", label: "22 oct.", valeur: 13, source: "Ipsos bva" }, { date: "2026-11-05", label: "5 nov.", valeur: 11, source: "Toluna Harris Interactive" }, { date: "2026-11-13", label: "13 nov.", valeur: 12, source: "Elabe" }, { date: "2026-11-17", label: "17 nov.", valeur: 8, source: "YouGov" }, { date: "2026-11-19", label: "19 nov.", valeur: 9, source: "Toluna Harris Interactive" }, { date: "2026-11-26", label: "26 nov.", valeur: 8, source: "OpinionWay" }],
+      sondageHistorique: [{ date: "2026-07-11", label: "11 juillet", valeur: 14, source: "Elabe" }, { date: "2026-09-29", label: "29 sept.", valeur: 16, source: "IFOP" }, { date: "2026-10-08", label: "8 oct.", valeur: 13, source: "Toluna Harris Interactive" }, { date: "2026-10-22", label: "22 oct.", valeur: 13, source: "Ipsos bva" }, { date: "2026-11-05", label: "5 nov.", valeur: 11, source: "Toluna Harris Interactive" }, { date: "2026-11-13", label: "13 nov.", valeur: 12, source: "Elabe" }, { date: "2026-11-17", label: "17 nov.", valeur: 8, source: "YouGov" }, { date: "2026-11-19", label: "19 nov.", valeur: 9, source: "Toluna Harris Interactive" }, { date: "2026-11-26", label: "26 nov.", valeur: 8, source: "OpinionWay" }],
       historique: [],
       idees: ["Règle d'or budgétaire", "Refonte école « post-Ferry »", "3 référendums", "Retraite par capitalisation"],
       age: "55 ans (né en 1970 à Rouen)",
@@ -1201,7 +1199,7 @@ window.SITE_DATA = {
       fiche: true,
       statut: "en_lice",
       sondage: { label: "~4%", niveau: "moyen", tendance: "stable" },
-      sondageHistorique: [{ date: "2026-06-25", label: "25 juin", valeur: 8, source: "IFOP-Fiducial" }, { date: "2026-07-11", label: "11 juillet", valeur: 8, source: "Elabe" }, { date: "2026-08-18", label: "18 août", valeur: 11.3, source: "Agrégat 90 j" }, { date: "2026-08-31", label: "31 août", valeur: 7.7, source: "Agrégat 5 sondages" }, { date: "2026-09-29", label: "29 sept.", valeur: 8, source: "IFOP" }, { date: "2026-10-08", label: "8 oct.", valeur: 5, source: "Toluna Harris Interactive" }, { date: "2026-10-22", label: "22 oct.", valeur: 4, source: "Ipsos bva" }, { date: "2026-11-05", label: "5 nov.", valeur: 6, source: "Toluna Harris Interactive" }, { date: "2026-11-13", label: "13 nov.", valeur: 5.5, source: "Elabe" }, { date: "2026-11-17", label: "17 nov.", valeur: 5, source: "YouGov" }, { date: "2026-11-19", label: "19 nov.", valeur: 4, source: "Toluna Harris Interactive" }, { date: "2026-11-26", label: "26 nov.", valeur: 4, source: "OpinionWay" }],
+      sondageHistorique: [{ date: "2026-07-11", label: "11 juillet", valeur: 7.5, source: "Elabe" }, { date: "2026-09-29", label: "29 sept.", valeur: 8, source: "IFOP" }, { date: "2026-10-08", label: "8 oct.", valeur: 5, source: "Toluna Harris Interactive" }, { date: "2026-10-22", label: "22 oct.", valeur: 4, source: "Ipsos bva" }, { date: "2026-11-05", label: "5 nov.", valeur: 6, source: "Toluna Harris Interactive" }, { date: "2026-11-13", label: "13 nov.", valeur: 5.5, source: "Elabe" }, { date: "2026-11-17", label: "17 nov.", valeur: 5, source: "YouGov" }, { date: "2026-11-19", label: "19 nov.", valeur: 4, source: "Toluna Harris Interactive" }, { date: "2026-11-26", label: "26 nov.", valeur: 4, source: "OpinionWay" }],
       historique: [],
       idees: ["« Droit au brut » / salaires", "Brevet obligatoire", "Quotas immigration", "Plan IA 20M salariés"],
       age: "37 ans (né le 16 mars 1989 à Clamart)",
@@ -1370,7 +1368,7 @@ window.SITE_DATA = {
       fiche: true,
       statut: "en_lice",
       sondage: { label: "~4%", niveau: "moyen", tendance: "stable" },
-      sondageHistorique: [{ date: "2026-06-25", label: "25 juin", valeur: 8, source: "IFOP-Fiducial" }, { date: "2026-07-11", label: "11 juillet", valeur: 8, source: "Elabe" }, { date: "2026-08-18", label: "18 août", valeur: 8.2, source: "Agrégat 90 j" }, { date: "2026-08-31", label: "31 août", valeur: 7.6, source: "Agrégat 5 sondages" }, { date: "2026-09-29", label: "29 sept.", valeur: 7, source: "IFOP" }, { date: "2026-10-08", label: "8 oct.", valeur: 7, source: "Toluna Harris Interactive" }, { date: "2026-10-22", label: "22 oct.", valeur: 7.5, source: "Ipsos bva" }, { date: "2026-11-05", label: "5 nov.", valeur: 7, source: "Toluna Harris Interactive" }, { date: "2026-11-13", label: "13 nov.", valeur: 6, source: "Elabe" }, { date: "2026-11-17", label: "17 nov.", valeur: 6, source: "YouGov" }, { date: "2026-11-19", label: "19 nov.", valeur: 4, source: "Toluna Harris Interactive" }, { date: "2026-11-26", label: "26 nov.", valeur: 4, source: "OpinionWay" }],
+      sondageHistorique: [{ date: "2026-07-11", label: "11 juillet", valeur: 8.5, source: "Elabe" }, { date: "2026-09-29", label: "29 sept.", valeur: 7, source: "IFOP" }, { date: "2026-10-08", label: "8 oct.", valeur: 7, source: "Toluna Harris Interactive" }, { date: "2026-10-22", label: "22 oct.", valeur: 7.5, source: "Ipsos bva" }, { date: "2026-11-05", label: "5 nov.", valeur: 7, source: "Toluna Harris Interactive" }, { date: "2026-11-13", label: "13 nov.", valeur: 6, source: "Elabe" }, { date: "2026-11-17", label: "17 nov.", valeur: 6, source: "YouGov" }, { date: "2026-11-19", label: "19 nov.", valeur: 4, source: "Toluna Harris Interactive" }, { date: "2026-11-26", label: "26 nov.", valeur: 4, source: "OpinionWay" }],
       historique: [],
       idees: ["Fermeté sécuritaire", "1M logements en 5 ans", "Suppression ZAN", "Immigration restrictive"],
       age: "65 ans (né le 20 novembre 1960 à Cholet)",
@@ -1665,7 +1663,7 @@ window.SITE_DATA = {
       note: "⚖️",
       noteDetail: "Condamnée en appel le 07/07/2026. Pourvoi en cassation annoncé (suspensif) ; décision attendue au plus tard début avril 2027, après la date limite de dépôt des candidatures. Campagne en « binôme » avec J. Bardella.",
       sondage: { label: "~33%", niveau: "fort", tendance: "stable" },
-      sondageHistorique: [{ date: "2026-06-25", label: "25 juin", valeur: 34.5, source: "IFOP-Fiducial" }, { date: "2026-07-11", label: "11 juillet", valeur: 34.75, source: "Elabe" }, { date: "2026-08-18", label: "18 août", valeur: 35.8, source: "Agrégat 90 j" }, { date: "2026-08-31", label: "31 août", valeur: 35.6, source: "Agrégat 5 sondages" }, { date: "2026-09-29", label: "29 sept.", valeur: 32, source: "IFOP" }, { date: "2026-10-08", label: "8 oct.", valeur: 35, source: "Toluna Harris Interactive" }, { date: "2026-10-22", label: "22 oct.", valeur: 33.5, source: "Ipsos bva" }, { date: "2026-11-05", label: "5 nov.", valeur: 36, source: "Toluna Harris Interactive" }, { date: "2026-11-13", label: "13 nov.", valeur: 33, source: "Elabe" }, { date: "2026-11-17", label: "17 nov.", valeur: 32, source: "YouGov" }, { date: "2026-11-19", label: "19 nov.", valeur: 31, source: "Toluna Harris Interactive" }, { date: "2026-11-26", label: "26 nov.", valeur: 33, source: "OpinionWay" }],
+      sondageHistorique: [{ date: "2026-07-11", label: "11 juillet", valeur: 35, source: "Elabe" }, { date: "2026-09-29", label: "29 sept.", valeur: 32, source: "IFOP" }, { date: "2026-10-08", label: "8 oct.", valeur: 35, source: "Toluna Harris Interactive" }, { date: "2026-10-22", label: "22 oct.", valeur: 33.5, source: "Ipsos bva" }, { date: "2026-11-05", label: "5 nov.", valeur: 36, source: "Toluna Harris Interactive" }, { date: "2026-11-13", label: "13 nov.", valeur: 33, source: "Elabe" }, { date: "2026-11-17", label: "17 nov.", valeur: 32, source: "YouGov" }, { date: "2026-11-19", label: "19 nov.", valeur: 31, source: "Toluna Harris Interactive" }, { date: "2026-11-26", label: "26 nov.", valeur: 33, source: "OpinionWay" }],
       parrainagesPromesses: [
         { date: "2026-09-02", label: "2 septembre 2026", valeur: 400, libelle: "plus de 400", origine: "declaration", source: "Louis Aliot (RN), sur BFMTV", url: "https://www.shango.media/bfm-tv-presidentielle-2027-louis-aliot-affirme-que-le-rn-a-deja-plus-de-400-parrainages-delus-mais-deplore-un-systeme-tres-imparfait-11798914" }
       ],
@@ -1799,7 +1797,7 @@ window.SITE_DATA = {
       fiche: true,
       statut: "en_lice",
       sondage: { label: "~2%", niveau: "faible", tendance: "stable" },
-      sondageHistorique: [{ date: "2026-06-25", label: "25 juin", valeur: 2, source: "IFOP-Fiducial" }, { date: "2026-07-11", label: "11 juillet", valeur: 2, source: "Elabe" }, { date: "2026-08-18", label: "18 août", valeur: 2, source: "Agrégat 90 j" }, { date: "2026-09-29", label: "29 sept.", valeur: 1, source: "IFOP" }, { date: "2026-10-08", label: "8 oct.", valeur: 2, source: "Toluna Harris Interactive" }, { date: "2026-10-22", label: "22 oct.", valeur: 1.5, source: "Ipsos bva" }, { date: "2026-11-05", label: "5 nov.", valeur: 2, source: "Toluna Harris Interactive" }, { date: "2026-11-13", label: "13 nov.", valeur: 3, source: "Elabe" }, { date: "2026-11-17", label: "17 nov.", valeur: 2, source: "YouGov" }, { date: "2026-11-19", label: "19 nov.", valeur: 1, source: "Toluna Harris Interactive" }, { date: "2026-11-26", label: "26 nov.", valeur: 2, source: "OpinionWay" }],
+      sondageHistorique: [{ date: "2026-07-11", label: "11 juillet", valeur: 1.5, source: "Elabe" }, { date: "2026-09-29", label: "29 sept.", valeur: 1, source: "IFOP" }, { date: "2026-10-08", label: "8 oct.", valeur: 2, source: "Toluna Harris Interactive" }, { date: "2026-10-22", label: "22 oct.", valeur: 1.5, source: "Ipsos bva" }, { date: "2026-11-05", label: "5 nov.", valeur: 2, source: "Toluna Harris Interactive" }, { date: "2026-11-13", label: "13 nov.", valeur: 3, source: "Elabe" }, { date: "2026-11-17", label: "17 nov.", valeur: 2, source: "YouGov" }, { date: "2026-11-19", label: "19 nov.", valeur: 1, source: "Toluna Harris Interactive" }, { date: "2026-11-26", label: "26 nov.", valeur: 2, source: "OpinionWay" }],
       historique: [
         { annee: 2012, resultat: "1.8%" },
         { annee: 2017, resultat: "4.7%" },
@@ -1891,7 +1889,7 @@ window.SITE_DATA = {
       note: "ℹ️",
       noteDetail: "A déclaré le 17 septembre 2026 sur BFMTV « je suis candidat à la présidence de la République ». Son entourage annonce une déclaration formelle de candidature à l'automne.",
       sondage: { label: "~3%", niveau: "faible", tendance: "stable" },
-      sondageHistorique: [{ date: "2026-09-29", label: "29 sept.", valeur: 4, source: "IFOP" }, { date: "2026-10-08", label: "8 oct.", valeur: 5, source: "Toluna Harris Interactive" }, { date: "2026-10-22", label: "22 oct.", valeur: 4.5, source: "Ipsos bva" }, { date: "2026-11-05", label: "5 nov.", valeur: 4, source: "Toluna Harris Interactive" }, { date: "2026-11-13", label: "13 nov.", valeur: 4, source: "Elabe" }, { date: "2026-11-17", label: "17 nov.", valeur: 3, source: "YouGov" }, { date: "2026-11-19", label: "19 nov.", valeur: 3, source: "Toluna Harris Interactive" }, { date: "2026-11-26", label: "26 nov.", valeur: 3, source: "OpinionWay" }],
+      sondageHistorique: [{ date: "2026-07-11", label: "11 juillet", valeur: 3, source: "Elabe" }, { date: "2026-09-29", label: "29 sept.", valeur: 4, source: "IFOP" }, { date: "2026-10-08", label: "8 oct.", valeur: 5, source: "Toluna Harris Interactive" }, { date: "2026-10-22", label: "22 oct.", valeur: 4.5, source: "Ipsos bva" }, { date: "2026-11-05", label: "5 nov.", valeur: 4, source: "Toluna Harris Interactive" }, { date: "2026-11-13", label: "13 nov.", valeur: 4, source: "Elabe" }, { date: "2026-11-17", label: "17 nov.", valeur: 3, source: "YouGov" }, { date: "2026-11-19", label: "19 nov.", valeur: 3, source: "Toluna Harris Interactive" }, { date: "2026-11-26", label: "26 nov.", valeur: 3, source: "OpinionWay" }],
       historique: [{ annee: 2022, resultat: "7.07%" }], idees: [],
     },
     {
