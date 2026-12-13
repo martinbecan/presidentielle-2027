@@ -125,3 +125,8 @@ Moyenne mobile sur les 3 à 5 dernières étapes **avec estimation active**, en 
 ### Post-V5 — Mise à jour actualités du 29/11/2026
 - Non horodaté (pas de bracketing `date` en début de session, et la session a été interrompue par un résumé de contexte) : aucune durée consignée, pour ne pas fausser la moyenne mobile.
 - Profil toujours conforme : la recherche et la vérification à la source (douze jours d'actualité, deux sondages hors série, communiqué de la Cour de cassation) dominent ; l'édition reste un script borné par candidat. Un correctif de code minimal en plus (le quiz n'excluait pas les candidatures retirées).
+
+### Post-V5 — Mise à jour actualités du 13/12/2026
+- **Horodaté** : début 20 h 59, données prêtes vers 21 h 25, publication après 21 h 40 (attente d'un arbitrage de Martin). **Durée réelle (recherche et édition) : environ 27 min**, conforme à l'estimation de 20 à 25 min quand des sondages entrent dans la série.
+- Trois rapports primaires lus (Elabe et Odoxa en PDF via `pdftotext`, Ipsos via les données de son tableau Flourish, Toluna en PDF), quatre articles de presse vérifiés. L'édition est restée un script borné par candidat.
+- Imprévu non imputable à l'estimation : une autre session modifiait en parallèle le CSS, le graphique des sondages et la version de cache des 21 pages. Publication faite depuis un worktree isolé pour ne pas embarquer ce travail non validé.
