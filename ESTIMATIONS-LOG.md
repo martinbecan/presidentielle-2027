@@ -130,3 +130,8 @@ Moyenne mobile sur les 3 à 5 dernières étapes **avec estimation active**, en 
 - **Horodaté** : début 20 h 59, données prêtes vers 21 h 25, publication après 21 h 40 (attente d'un arbitrage de Martin). **Durée réelle (recherche et édition) : environ 27 min**, conforme à l'estimation de 20 à 25 min quand des sondages entrent dans la série.
 - Trois rapports primaires lus (Elabe et Odoxa en PDF via `pdftotext`, Ipsos via les données de son tableau Flourish, Toluna en PDF), quatre articles de presse vérifiés. L'édition est restée un script borné par candidat.
 - Imprévu non imputable à l'estimation : une autre session modifiait en parallèle le CSS, le graphique des sondages et la version de cache des 21 pages. Publication faite depuis un worktree isolé pour ne pas embarquer ce travail non validé.
+
+### Mise à jour complète du 22/12/2026
+- **Horodaté** : début 20 h 59. Aucune estimation n'avait été donnée avant de commencer. Fin consignée dans l'heure du commit.
+- L'essentiel du temps est allé à la recherche et à la lecture des sources primaires (quatre rapports de sondage, une quinzaine d'articles, sites officiels des candidats).
+- Enseignement : la recherche par événement avait laissé passer deux candidatures (Bouamrane retiré, Becht jamais ajouté). Vérifier le statut de chaque candidat un par un, pas seulement l'actualité.

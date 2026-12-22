@@ -2,6 +2,19 @@
 
 Historique des mises à jour du site. Tenu à jour manuellement à chaque session de travail.
 
+## 2026-12-22
+Mise à jour complète, onglet par onglet, à la demande de Martin.
+- **Accueil** : la section sur les primaires datait d'octobre (elle présentait encore Tondelier, Ruffin et Bouamrane comme candidats). Réécrite, avec un volet sur la primaire de la droite et du centre, abandonnée. Affaire Le Pen mise à jour (audience du 4 mars 2027). Mention ajoutée : les dates du 18 avril et du 2 mai ne sont pas fixées par décret, une avancée aux 11 et 25 avril est à l'étude
+- **Candidats** : Karim Bouamrane retiré (3 décembre), oubli de la mise à jour du 13 décembre. Olivier Becht ajouté (candidat depuis le 24 septembre), autre oubli. Éric Zemmour officiellement candidat depuis le 10 novembre. Notices de Villepin, Riner et Le Pen réécrites. Pressentis : Pigasse, Cazeneuve et Darmanin sortent. Toujours 25 candidatures en lice
+- **Fiches** : soutiens de Glucksmann et de Mélenchon complétés, fonctions de Glucksmann et Tondelier corrigées, position de Philippe sur le logement sourcée depuis son programme
+- **Engagements** : quatre ajouts (Lisnard deux fois, Le Pen, Mélenchon)
+- **Frise** : dix-sept événements ajoutés, l'audience du 16 décembre réécrite avec son résultat, deux nouvelles échéances sourcées (31 janvier et 4 mars 2027)
+- **Sondages** : quatre relevés lus dans les rapports des instituts (Ifop 27 au 30 novembre, Ifop 7 au 9 décembre, OpinionWay 14 et 15 décembre, Toluna Harris Interactive 15 au 17 décembre). Le sondage Ifop écarté le 13 décembre est repris : l'écart entre les reprises venait d'hypothèses différentes
+- **Sondages, graphique (validé par Martin)** : une case par candidat au lieu d'un graphique unique
+- **Sondages, calcul (validé par Martin)** : chaque institut est comparé à ses propres relevés, au lieu du premier au dernier relevé tous instituts confondus. Une évolution est établie si un institut au moins dépasse le seuil et si aucun autre ne mesure un mouvement inverse. S'applique aussi aux fiches et au comparateur
+- **Sondages, bug corrigé** : le tableau masquait le second de deux sondages publiés avec la même date de terrain
+- **Vrai/Faux** : première vérification concernant David Lisnard (France 24)
+
 ## 2026-12-13
 - **Marine Tondelier retire sa candidature** le 13 décembre, au profit de Jean-Luc Mélenchon, après l'approbation à 67 % des suffrages exprimés, par les adhérents des Écologistes, de l'accord de coalition avec La France insoumise (participation de 75 % selon le parti). Sa fiche reste en ligne avec la mention « candidature retirée ». L'accord, annoncé le 30 novembre, est ajouté à la frise
 - **Correction : le vote des Écologistes ne portait pas sur trois options.** Le site annonçait un choix entre maintien de la candidature, soutien à Mélenchon ou soutien à Glucksmann. La seule question posée était oui, non ou abstention sur le projet d'accord avec LFI (Public Sénat). L'échéance est basculée en « advenue » avec ce qui s'est réellement passé

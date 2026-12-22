@@ -59,11 +59,44 @@
     return h.filter(function (p) { return p.date >= r.date; });
   }
 
-  // Le premier et le dernier relevé viennent-ils du même institut ? Sinon l'écart
-  // peut tenir aux méthodes des instituts (effet de maison) et non à l'opinion :
-  // on ne déclare alors aucune évolution, quel que soit son ampleur.
-  function comparable(h) {
-    return !!(h && h.length >= 2 && h[0].source === h[h.length - 1].source);
+  // Évolutions de la série, chaque institut étant comparé à ses propres relevés : son
+  // premier et son dernier. Relier deux instituts mesurerait l'écart entre leurs méthodes.
+  function evolutions(h) {
+    var par = {}, ordre = [];
+    (h || []).forEach(function (p) {
+      if (!par[p.source]) { par[p.source] = []; ordre.push(p.source); }
+      par[p.source].push(p);
+    });
+    return ordre.filter(function (s) { return par[s].length >= 2; }).map(function (s) {
+      var a = par[s][0], b = par[s][par[s].length - 1];
+      var seuil = seuilDistinguable(a.valeur, b.valeur), ecart = b.valeur - a.valeur;
+      return { source: s, de: a, a: b, ecart: ecart, seuil: seuil, etablie: ecart !== 0 && Math.abs(ecart) >= seuil };
+    });
+  }
+
+  // Sens établi de l'évolution : 1 (hausse), -1 (baisse) ou 0. Il faut qu'au moins un
+  // institut dépasse le seuil, et qu'aucun autre ne mesure un mouvement en sens inverse.
+  function sensEtabli(h) {
+    var e = evolutions(h);
+    if (!e.some(function (x) { return x.etablie; })) return 0;
+    var hausse = e.every(function (x) { return x.ecart >= 0; }), baisse = e.every(function (x) { return x.ecart <= 0; });
+    return hausse ? 1 : baisse ? -1 : 0;
+  }
+
+  // « Institut +6,0 (12 → 18) »
+  function texteEvolution(x) {
+    return x.source + ' ' + (x.ecart > 0 ? '+' : '') + nb(x.ecart.toFixed(1)) + ' (' + nb(x.de.valeur) + ' à ' + nb(x.a.valeur) + ' %)';
+  }
+
+  // Dates à écrire sous un axe : quand les relevés se resserrent, on garde le dernier et
+  // ceux qui en sont assez éloignés pour rester lisibles.
+  function datesLisibles(points, pos) {
+    var garde = [];
+    for (var i = points.length - 1; i >= 0; i--) {
+      var x = pos(points[i].date);
+      if (!garde.length || garde[0].x - x >= 17) garde.unshift({ x: x, label: points[i].label });
+    }
+    return garde;
   }
 
   // Une couleur par candidat, et non par camp : avec des couleurs de camp, Philippe et
@@ -89,7 +122,10 @@
     couleurCandidat: couleurCandidat,
     gris: GRIS,
     rupture: rupture,
-    comparable: comparable,
+    evolutions: evolutions,
+    sensEtabli: sensEtabli,
+    texteEvolution: texteEvolution,
+    datesLisibles: datesLisibles,
     serieCourante: serieCourante,
     margeErreur: margeErreur,
     seuilDistinguable: seuilDistinguable,

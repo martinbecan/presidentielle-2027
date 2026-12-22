@@ -141,21 +141,19 @@
 
     var yAxis = '<div class="courbe-yaxis">' +
       [hi, (lo + hi) / 2, lo].map(function (v) { return '<span>' + v.toFixed(0) + '</span>'; }).join('') + '</div>';
-    var xAxis = '<div class="courbe-xaxis courbe-xaxis-date">' + h.map(function (p, i) {
-      return '<span style="left:' + x(i) + '%;">' + p.label + '</span>';
+    var xAxis = '<div class="courbe-xaxis courbe-xaxis-date">' + window.SONDAGES.datesLisibles(h, posX).map(function (p) {
+      return '<span style="left:' + p.x.toFixed(2) + '%;">' + p.label + '</span>';
     }).join('') + '</div>';
 
-    // Verdict statistique : l'écart entre le premier et le dernier relevé dépasse-t-il
-    // le seuil au-delà duquel deux mesures sont distinguables (marge × √2) ?
-    var d = vals[vals.length - 1] - vals[0];
-    var seuil = window.SONDAGES.seuilDistinguable(vals[0], vals[vals.length - 1]);
-    var ecart = (d > 0 ? '+' : '') + d.toFixed(1).replace('.', ',');
-    var s = seuil.toFixed(1).replace('.', ',');
-    var lecture = !window.SONDAGES.comparable(h)
-      ? '<strong class="courbe-verdict-non">' + ecart + ' pts</strong> entre le premier et le dernier relevé, qui viennent de deux instituts différents : l\'écart peut tenir à leurs méthodes plutôt qu\'à l\'opinion, rien ne permet de conclure.'
-      : Math.abs(d) >= seuil
-      ? '<strong class="courbe-verdict-oui">' + ecart + ' pts</strong> sur la période, au-delà du seuil de ' + s + ' : évolution réelle.'
-      : '<strong class="courbe-verdict-non">' + ecart + ' pts</strong> sur la période, sous le seuil de ' + s + ' : rien ne permet de conclure.';
+    // Verdict statistique : chaque institut est comparé à ses propres relevés, et l'écart
+    // au seuil au-delà duquel deux mesures sont distinguables (marge × √2).
+    var S = window.SONDAGES, evos = S.evolutions(h), sens = S.sensEtabli(h);
+    var detail = evos.map(S.texteEvolution).join(', ');
+    var lecture = !evos.length
+      ? 'Aucun institut ne l\'a encore testé deux fois : rien ne permet de conclure à une évolution.'
+      : sens
+      ? '<strong class="courbe-verdict-oui">' + (sens > 0 ? 'Hausse' : 'Baisse') + ' établie</strong>, chaque institut étant comparé à lui-même : ' + detail + '.'
+      : '<strong class="courbe-verdict-non">Pas d\'évolution établie</strong>, chaque institut étant comparé à lui-même : ' + detail + '.';
 
     return '<div class="sondage-courbe-wrap">' +
       '<div class="courbe-grid">' + yAxis + '<div class="courbe-plot">' + svg + points + '</div><div></div>' + xAxis + '</div>' +

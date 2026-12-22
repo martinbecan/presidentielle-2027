@@ -150,16 +150,16 @@
       [hi, (lo + hi) / 2, lo].map(function (v) { return '<span>' + v.toFixed(0) + '</span>'; }).join('') + '</div>';
     // Libellés positionnés à leur date, comme les points, un espacement régulier
     // laisserait croire que les relevés sont équidistants dans le temps.
-    var xAxis = '<div class="courbe-xaxis courbe-xaxis-date">' + releves.map(function (p) {
-      return '<span style="left:' + posX(p.date).toFixed(2) + '%;">' + p.label + '</span>';
+    var xAxis = '<div class="courbe-xaxis courbe-xaxis-date">' + S.datesLisibles(releves, posX).map(function (p) {
+      return '<span style="left:' + p.x.toFixed(2) + '%;">' + p.label + '</span>';
     }).join('') + '</div>';
 
     var legende = '<div class="courbe-legende">' + avecHisto.map(function (c) {
       var v = c.sondageHistorique.map(function (p) { return p.valeur; });
-      var evo = S.comparable(c.sondageHistorique) && S.evolutionSignificative(v);
+      var evo = S.sensEtabli(c.sondageHistorique);
       return '<span class="courbe-legende-item"><span class="courbe-legende-puce" style="background:' + blocInfo(c.bloc).couleur +
         ';"></span>' + c.nom + ' <span class="courbe-legende-val">' + S.nb(v[v.length - 1]) + ' %' +
-        (evo ? ' · évolution réelle' : '') + '</span></span>';
+        (evo ? ' · ' + (evo > 0 ? 'hausse' : 'baisse') + ' établie' : '') + '</span></span>';
     }).join('') + '</div>';
 
     // Garde-fou d'échelle : sur un axe commun, un candidat bas se retrouve écrasé même
@@ -168,7 +168,7 @@
     var ecrases = avecHisto.filter(function (c) {
       var v = c.sondageHistorique.map(function (p) { return p.valeur; });
       var amplitude = Math.max.apply(null, v) - Math.min.apply(null, v);
-      return S.comparable(c.sondageHistorique) && S.evolutionSignificative(v) && amplitude / (hi - lo) < 0.12;
+      return S.sensEtabli(c.sondageHistorique) && amplitude / (hi - lo) < 0.12;
     }).map(function (c) { return c.nom; });
 
     var note = '<p class="sondage-courbe-note"><strong>Axe commun</strong> : les niveaux sont comparables tels quels, ' +
