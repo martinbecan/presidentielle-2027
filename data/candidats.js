@@ -1883,7 +1883,7 @@ window.SITE_DATA = {
       quizCompatScores: {
         europe_3: 2,
         retraites_3: 2,
-        retraites_1: 1, retraites_2: -1, immigration_1: 2, immigration_2: -2, securite_1: 1, securite_2: -1,
+        retraites_1: -1, retraites_2: 1, immigration_1: 2, immigration_2: -2, securite_1: 1, securite_2: -1,
         ecologie_1: 2, ecologie_2: -1, ecologie_3: -1, laicite_1: 1, agriculture_1: 0, numerique_1: 2, logement_1: -1, pouvoir_achat_1: 0, pouvoir_achat_2: 0, dette_1: -1,
         europe_1: 2, europe_2: -2, institutions_1: 2, institutions_2: 1, education_1: -1, education_2: 2, sante_1: 1
       }
