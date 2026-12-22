@@ -316,7 +316,7 @@ window.SITE_DATA = {
       fact_checks: [],
       fact_checks_note: "Aucun fact-check récent (2025-2026) d'AFP Factuel, Les Décodeurs ou CheckNews trouvé sur Nathalie Arthaud malgré plusieurs recherches, son profil est peu ciblé par le fact-checking national.",
       positions_10_sujets: {
-        pouvoir_achat: { synthese: "SMIC porté à 2 000 € net, indexation automatique des salaires et pensions sur les prix.", direction: "hausse forte des salaires" },
+        pouvoir_achat: { synthese: "SMIC porté à 2 200 € nets, hausse de 400 € de tous les salaires et indexation sur les prix.", direction: "hausse forte des salaires", source: { nom: "Travailleur alpin, 11 décembre 2026", url: "https://travailleur-alpin.fr/2026/12/11/presidentielle-nathalie-arthaud-lo-encore-candidate-pour-le-camp-des-travailleurs/" } },
         retraites: { synthese: "Retour à 60 ans, 37,5 annuités, +300 € sur salaires et pensions.", direction: "abaissement de l'âge légal" },
         securite: { synthese: "Peu de proposition sécuritaire spécifique ; sujet subordonné au discours de classe (refus de la stigmatisation).", direction: "non prioritaire" },
         immigration: { synthese: "Refuse toute division entre travailleurs français et immigrés (avec ou sans papiers), solidarité de classe contre les employeurs.", direction: "ouverture / solidarité de classe" },
@@ -335,7 +335,12 @@ window.SITE_DATA = {
       soutiens: [
         { nom: "Lutte Ouvrière (parti)", fonction: "Organisation désignant sa candidate via vote de congrès (décembre 2025)", type: "officiel" }
       ],
-      engagements_note: "Aucun engagement daté et sourcé relevé à ce stade de la campagne.",
+      engagements: [
+        { date: "2026-12-08", label: "8 décembre 2026", theme: "pouvoir_achat", resume: "Défend une hausse de 400 € de tous les salaires, indexés ensuite sur les prix.", contexte: "Déplacement à Grenoble. Elle précise ne pas présenter de programme : pour elle, ces objectifs s'obtiendront par les luttes et non par l'élection", source: { nom: "Travailleur alpin", url: "https://travailleur-alpin.fr/2026/12/11/presidentielle-nathalie-arthaud-lo-encore-candidate-pour-le-camp-des-travailleurs/" }, statut: "pris" },
+        { date: "2026-12-08", label: "8 décembre 2026", theme: "defense", resume: "Refuse « un euro de plus pour la guerre » et tout envoi de jeunes dans les conflits.", contexte: "Déplacement à Grenoble", source: { nom: "Travailleur alpin", url: "https://travailleur-alpin.fr/2026/12/11/presidentielle-nathalie-arthaud-lo-encore-candidate-pour-le-camp-des-travailleurs/" }, statut: "pris" },
+        { date: "2026-09-26", label: "26 septembre 2026", theme: "pouvoir_achat", resume: "Défend un SMIC à 2 200 € nets.", contexte: "Meeting à Paris", source: { nom: "Lutte ouvrière, texte du discours", url: "https://www.lutte-ouvriere.org/portail/brochures/meeting-26-septembre-2026-discours-nathalie-arthaud-197446.html" }, statut: "pris" },
+        { date: "2026-09-26", label: "26 septembre 2026", theme: "autre", resume: "Répartit le travail entre tous sans baisse de salaire : si l'activité diminue, les horaires baissent pour chacun et personne n'est licencié. Lève le secret sur les comptes des entreprises.", contexte: "Meeting à Paris", source: { nom: "Lutte ouvrière, texte du discours", url: "https://www.lutte-ouvriere.org/portail/brochures/meeting-26-septembre-2026-discours-nathalie-arthaud-197446.html" }, statut: "pris" }
+      ],
       quizCompatScores: {
         europe_3: -2,
         retraites_3: 2,
@@ -443,7 +448,12 @@ window.SITE_DATA = {
         { nom: "Matthieu Pigasse", fonction: "Banquier d'affaires et patron de presse, appelle à une coalition menée par lui", type: "officiel" }
       ],
       engagements: [
-        { date: "2026-12-22", label: "22 décembre 2026", theme: "securite", resume: "Estime que la police « doit être profondément rééduquée et réorganisée de la cave au grenier », et dénonce les contrôles au faciès et la loi créant une présomption de légitime défense pour les forces de l'ordre.", contexte: "Entretien au Grand Continent", source: { nom: "LCP", url: "https://lcp.fr/actualites/etat-de-droit-jean-luc-melenchon-estime-que-la-police-doit-etre-profondement-reeduquee" }, statut: "pris" },
+        { date: "2026-11-06", label: "6 novembre 2026", theme: "sante", resume: "Instaure le « 100 % Sécu » : rembourse à 100 % les soins prescrits, intègre les complémentaires dans la Sécurité sociale et supprime les franchises médicales.", contexte: "Programme « L'Avenir en commun », publié le 6 novembre 2026", source: { nom: "L'Avenir en commun, À chacun selon ses besoins", url: "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1" }, statut: "pris" },
+        { date: "2026-11-06", label: "6 novembre 2026", theme: "securite", resume: "Rétablit la police de proximité, démantèle les brigades anticriminalité (BAC) et les BRAV-M, et met en place un récépissé de contrôle d'identité.", contexte: "Programme « L'Avenir en commun », publié le 6 novembre 2026", source: { nom: "L'Avenir en commun, Libertés publiques et sûreté", url: "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre2" }, statut: "pris" },
+        { date: "2026-11-06", label: "6 novembre 2026", theme: "education", resume: "Rend l'école publique réellement gratuite, cantine, transport et fournitures compris, et réduit les effectifs par classe sous la moyenne européenne de 19 élèves, en commençant par les maternelles et l'éducation prioritaire.", contexte: "Programme « L'Avenir en commun », publié le 6 novembre 2026", source: { nom: "L'Avenir en commun, Élever le niveau d'éducation", url: "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2" }, statut: "pris" },
+        { date: "2026-11-06", label: "6 novembre 2026", theme: "logement", resume: "Produit 200 000 logements publics par an pendant cinq ans, gèle les loyers puis les encadre partout, à la baisse dans les grandes villes, et porte à 30 % le seuil de logements sociaux.", contexte: "Programme « L'Avenir en commun », publié le 6 novembre 2026", source: { nom: "L'Avenir en commun, Une France sans déserts de droits", url: "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre3" }, statut: "pris" },
+        { date: "2026-11-06", label: "6 novembre 2026", theme: "immigration", resume: "Régularise les travailleurs, les étudiants et les parents d'enfants scolarisés sans papiers, et garantit le droit d'asile.", contexte: "Programme « L'Avenir en commun », publié le 6 novembre 2026", source: { nom: "L'Avenir en commun, Les nouvelles coopérations", url: "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre3" }, statut: "pris" },
+        { date: "2026-11-06", label: "6 novembre 2026", theme: "defense", resume: "Se retire immédiatement du commandement intégré de l'OTAN, puis, par étapes, de l'organisation elle-même.", contexte: "Programme « L'Avenir en commun », publié le 6 novembre 2026", source: { nom: "L'Avenir en commun, Une France indépendante", url: "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre2" }, statut: "pris" },
         {
           date: "2026-11-06", label: "6 novembre 2026", theme: "pouvoir_achat",
           resume: "Porte le SMIC à 1 700 € net, contre 1 477,93 € aujourd'hui, réindexe les salaires sur l'inflation, bloque les prix des produits de première nécessité et plafonne à 1 pour 20 l'écart de salaires dans une entreprise.",
@@ -474,33 +484,12 @@ window.SITE_DATA = {
           statut: "pris"
         },
         {
-          date: "2026-10-19", label: "19 octobre 2026", theme: "securite",
-          resume: "Tient le gouvernement pour responsable de l'aggravation de la crise et critique sa stratégie de maintien de l'ordre. Avait auparavant appelé les lycéens et étudiants à s'en tenir à des « stratégies non-violentes » : « Mettre le feu à des poubelles ne fait pas avancer la cause d'un mètre, par contre ça donne des images qui nous desservent. »",
-          contexte: "Après la mobilisation du 17 octobre contre la vie chère et l'allocution d'Emmanuel Macron",
-          source: { nom: "Euronews", url: "https://fr.euronews.com/2026/10/19/manifestations-du-17-octobre-les-candidats-a-la-presidentielle-critiquent-la-gestion-de-le" },
-          statut: "pris"
-        },
-        {
-          date: "2026-10-19", label: "19 octobre 2026", theme: "pouvoir_achat",
-          resume: "Demande à Emmanuel Macron de répondre à la colère sociale, et réclame notamment le blocage des prix des carburants.",
-          contexte: "Après la mobilisation du 17 octobre contre la vie chère",
-          source: { nom: "Euronews", url: "https://fr.euronews.com/2026/10/19/manifestations-du-17-octobre-les-candidats-a-la-presidentielle-critiquent-la-gestion-de-le" },
-          statut: "pris"
-        },
-        {
           date: "2026-08-27", label: "27 août 2026", theme: "retraites",
           resume: "Défend un retour à 62 ans, puis à 60 ans « le plus vite possible », une mise en œuvre en deux temps là où son programme affiche les 60 ans comme objectif direct.",
           contexte: "Premier débat de la campagne, organisé par le Medef et diffusé sur LCI",
           source: { nom: "franceinfo", url: "https://www.franceinfo.fr/elections/presidentielle/dette-publique-retraites-reindustrialisation-ce-qu-il-faut-retenir-du-premier-debat-des-principaux-candidats-a-la-presidentielle_8165342.html" },
           statut: "pris"
         },
-        {
-          date: "2026-09-28", label: "28 septembre 2026", theme: "securite",
-          resume: "Accuse le gouvernement d'ordonner une répression du mouvement lycéen et lui prête un « arrière-goût raciste ». Appelle les élus et militants de LFI à s'impliquer dans la mobilisation. Sébastien Lecornu qualifie l'accusation d'insulte et dénonce une surenchère irresponsable des élus insoumis.",
-          contexte: "Publication sur X, après plusieurs jours de blocages en Île-de-France",
-          source: { nom: "Le JDD", url: "https://www.lejdd.fr/politique/blocage-des-lycees-melenchon-accuse-le-gouvernement-de-repression-a-larriere-gout-raciste-184647" },
-          statut: "pris"
-        }
       ],
       quizCompatScores: {
         europe_3: -2,
@@ -603,13 +592,6 @@ window.SITE_DATA = {
           resume: "Porte le Smic à 2 000 € brut dès 2027. Ramène la durée légale du travail à 32 heures sans perte de salaire dans les métiers pénibles et de nuit, en y conditionnant les aides aux entreprises, et expérimente la semaine de 4 jours en 32 heures pendant trois ans dans 200 entreprises volontaires.",
           contexte: "Livret thématique « Travailler mieux » de la campagne",
           source: { nom: "Les Écologistes, livret Travailler mieux", url: "https://lesecologistes.fr/document/17eu3XNpFUHgWjSZ82G4Dp/livret-travail.pdf" },
-          statut: "pris"
-        },
-        {
-          date: "2026-10-19", label: "19 octobre 2026", theme: "securite",
-          resume: "Se dit « sidérée par l'incapacité de ce gouvernement à répondre à la crise sociale » et soutient que l'apaisement de la rue passe par des réponses sociales concrètes, non par la seule fermeté : « Si vous voulez de l'apaisement social, il faut des réponses sociales. » Avait défilé à Paris le 17 octobre.",
-          contexte: "Entretien sur BFMTV, après la mobilisation contre la vie chère et l'allocution d'Emmanuel Macron",
-          source: { nom: "Euronews", url: "https://fr.euronews.com/2026/10/19/manifestations-du-17-octobre-les-candidats-a-la-presidentielle-critiquent-la-gestion-de-le" },
           statut: "pris"
         },
         {
@@ -798,7 +780,13 @@ window.SITE_DATA = {
         defense: { synthese: "Aucune position spécifique identifiée sur la défense ou les questions militaires à ce stade.", direction: "non documenté" }
       },
       soutiens: [],
-      engagements_note: "Aucun engagement daté et sourcé relevé à ce stade de la campagne.",
+      engagements: [
+        { date: "2026-11-02", label: "2 novembre 2026", theme: "institutions", resume: "Soumet au Parlement une loi de séparation des lobbies et de l'État, et met fin à la concentration des pouvoirs autour du président.", contexte: "Priorités publiées sur son site de campagne", source: { nom: "Site de campagne de Delphine Batho, la République terrestre", url: "https://www.delphinebatho.fr/priorites/la-republique-terrestre/" }, statut: "pris" },
+        { date: "2026-10-08", label: "8 octobre 2026", theme: "agriculture", resume: "Retire immédiatement les autorisations des pesticides cancérigènes et perturbateurs endocriniens, et conditionne à la fin du quinquennat les aides agricoles à l'agriculture biologique et à l'agroécologie.", contexte: "Priorités publiées sur son site de campagne", source: { nom: "Site de campagne de Delphine Batho, la pleine santé", url: "https://www.delphinebatho.fr/priorites/la-pleine-sante/" }, statut: "pris" },
+        { date: "2026-10-08", label: "8 octobre 2026", theme: "sante", resume: "Fait adopter une loi contre les déserts médicaux, qui régule l'installation des médecins et crée des centres de santé.", contexte: "Priorités publiées sur son site de campagne", source: { nom: "Site de campagne de Delphine Batho, la pleine santé", url: "https://www.delphinebatho.fr/priorites/la-pleine-sante/" }, statut: "pris" },
+        { date: "2026-10-08", label: "8 octobre 2026", theme: "ecologie", resume: "Investit dans la sortie des énergies fossiles et la rénovation des logements, et crée une « sécurité sociale climatique » face aux dégâts des catastrophes.", contexte: "Priorités publiées sur son site de campagne", source: { nom: "Site de campagne de Delphine Batho, la sécurité climatique et la paix", url: "https://www.delphinebatho.fr/priorites/la-securite-climatique-et-la-paix/" }, statut: "pris" },
+        { date: "2026-10-08", label: "8 octobre 2026", theme: "securite", resume: "Crée un ministère dédié à la sécurité civile et donne aux pompiers une loi de programmation budgétaire.", contexte: "Priorités publiées sur son site de campagne", source: { nom: "Site de campagne de Delphine Batho, la sécurité climatique et la paix", url: "https://www.delphinebatho.fr/priorites/la-securite-climatique-et-la-paix/" }, statut: "pris" }
+      ],
       quizCompatScores: {
         europe_3: -2,
         retraites_1: 1, retraites_2: -1, immigration_1: -2, immigration_2: 1, securite_1: -1, securite_2: 1,
@@ -919,6 +907,9 @@ window.SITE_DATA = {
       ],
       soutiens_note: "Plusieurs ralliements ont suivi sa victoire à la primaire. François Hollande, lui, n'a pas annoncé de soutien.",
       engagements: [
+        { date: "2026-08-23", label: "23 août 2026", theme: "education", resume: "Lance un plan de sauvetage de l'école publique sur cinq ans : hausse de la rémunération des enseignants, moins d'élèves par classe en primaire et rénovation des bâtiments.", contexte: "Annonce de sa candidature au journal de TF1", source: { nom: "Public Sénat", url: "https://www.publicsenat.fr/actualites/politique/fiscalite-ecole-immigration-ce-que-propose-raphael-glucksmann" }, statut: "pris" },
+        { date: "2026-08-24", label: "24 août 2026", theme: "immigration", resume: "Organise une convention citoyenne sur l'immigration, avec des citoyens tirés au sort, dont les propositions seront soumises au débat et au vote du Parlement.", contexte: "Proposition de son livre, reprise au moment de sa candidature", source: { nom: "Public Sénat", url: "https://www.publicsenat.fr/actualites/politique/fiscalite-ecole-immigration-ce-que-propose-raphael-glucksmann" }, statut: "pris" },
+        { date: "2026-08-24", label: "24 août 2026", theme: "retraites", resume: "Fait partir plus tôt ceux qui ont les carrières les plus hachées et les métiers les plus difficiles, et plus tard ceux qui ont une plus longue espérance de vie en bonne santé, sans préciser d'âge.", contexte: "Proposition de son livre, reprise au moment de sa candidature", source: { nom: "Public Sénat", url: "https://www.publicsenat.fr/actualites/politique/fiscalite-ecole-immigration-ce-que-propose-raphael-glucksmann" }, statut: "pris" },
         {
           date: "2026-11-09", label: "9 novembre 2026", theme: "ecologie",
           resume: "Engage 200 milliards d'euros d'investissements publics sur le quinquennat, financés notamment par une contribution exceptionnelle de 5 % sur les patrimoines de plus de 100 millions d'euros. Inscrit la « République écologique » dans la Constitution, veut plus que doubler la production d'énergie renouvelable d'ici 2035 tout en pérennisant le nucléaire, et propose un leasing social pour un million de voitures électriques compactes à 100 € par mois sans apport.",
@@ -932,13 +923,6 @@ window.SITE_DATA = {
           resume: "Garantit une rémunération minimale de 1 000 € par mois pour tout stage de plus de deux mois.",
           contexte: "Vidéo publiée en réponse aux critiques sur son parcours, après la primaire de la gauche",
           source: { nom: "franceinfo", url: "https://www.franceinfo.fr/elections/presidentielle/presidentielle-2027-glucksmann-boude-par-la-gauche-le-duel-le-pen-bardella-sous-tension-et-l-entree-en-piste-de-david-lisnard_8239339.html" },
-          statut: "pris"
-        },
-        {
-          date: "2026-10-19", label: "19 octobre 2026", theme: "securite",
-          resume: "Appelle à une réponse « extrêmement ferme » des autorités face aux violences commises en marge de la mobilisation du 17 octobre.",
-          contexte: "Déclaration du lundi suivant la mobilisation contre la vie chère",
-          source: { nom: "Euronews", url: "https://fr.euronews.com/2026/10/19/manifestations-du-17-octobre-les-candidats-a-la-presidentielle-critiquent-la-gestion-de-le" },
           statut: "pris"
         },
         {
@@ -1170,13 +1154,6 @@ window.SITE_DATA = {
           statut: "pris"
         },
         {
-          date: "2026-10-19", label: "19 octobre 2026", theme: "securite",
-          resume: "Réclame une réponse ferme de l'État face aux casseurs, critique la gestion de la crise par l'exécutif et estime que la responsabilité politique de La France insoumise dans les violences doit être examinée.",
-          contexte: "Après la mobilisation du 17 octobre contre la vie chère et l'allocution d'Emmanuel Macron",
-          source: { nom: "Euronews", url: "https://fr.euronews.com/2026/10/19/manifestations-du-17-octobre-les-candidats-a-la-presidentielle-critiquent-la-gestion-de-le" },
-          statut: "pris"
-        },
-        {
           date: "2026-09-29", label: "29 septembre 2026", theme: "retraites",
           resume: "Porte l'âge légal à 65 ans et la durée de cotisation à 45 annuités, par étapes étalées sur moins de dix ans. Environ un actif sur trois pourrait continuer à partir entre 60 et 64 ans selon l'âge de début de carrière, la pénibilité ou l'état de santé. Y ajoute une dose de capitalisation obligatoire, via un fonds collectif alimenté par les excédents de l'Agirc-Arrco.",
           chiffrage: "30 Md€ par an selon son équipe, dont 10 pour le système de retraite et 20 pour les finances publiques",
@@ -1310,6 +1287,9 @@ window.SITE_DATA = {
       ],
       soutiens_note: "Gérald Darmanin, un temps cité comme indécis entre Gabriel Attal et Édouard Philippe, a officialisé son soutien à ce dernier le 17 août 2026, il ne figure donc pas parmi les soutiens d'Attal.",
       engagements: [
+        { date: "2026-12-02", label: "2 décembre 2026", theme: "logement", resume: "Étend à tous les locataires la garantie de l'État : en cas d'impayé, l'État paie le propriétaire, puis se charge de recouvrer la dette.", contexte: "Mesure publiée sur son site de campagne", source: { nom: "Site de campagne de Gabriel Attal, garantie universelle des loyers", url: "https://attalpresident.fr/programme/mesures/garantie-universelle-des-loyers" }, statut: "pris" },
+        { date: "2026-12-02", label: "2 décembre 2026", theme: "defense", resume: "Porte le budget de la défense à 3 % du PIB d'ici 2032, puis à 3,5 % en 2035.", contexte: "Mesure publiée sur son site de campagne", source: { nom: "Site de campagne de Gabriel Attal, effort de défense", url: "https://attalpresident.fr/programme/mesures/effort-de-defense-3-pour-cent-2032-3-5-pour-cent-2035" }, statut: "pris" },
+        { date: "2026-08-02", label: "2 août 2026", theme: "securite", resume: "Supprime les remises de peine, ainsi que les aménagements de peine pour les multirécidivistes.", contexte: "Mesure publiée sur son site de campagne", source: { nom: "Site de campagne de Gabriel Attal, remises de peine", url: "https://attalpresident.fr/programme/mesures/supprimer-juge-application-peines" }, statut: "pris" },
         {
           date: "2026-09-24", label: "24 septembre 2026", theme: "sante",
           resume: "Propose un assistant médical d'intelligence artificielle pour chaque Français, en appui des médecins et sans les remplacer, pour obtenir un premier conseil et être mieux orienté dans le parcours de soins.",
@@ -1373,13 +1353,6 @@ window.SITE_DATA = {
           source: { nom: "franceinfo", url: "https://www.franceinfo.fr/elections/presidentielle/dette-publique-retraites-reindustrialisation-ce-qu-il-faut-retenir-du-premier-debat-des-principaux-candidats-a-la-presidentielle_8165342.html" },
           statut: "pris"
         },
-        {
-          date: "2026-10-01", label: "1er octobre 2026", theme: "education",
-          resume: "Dit comprendre les revendications et la mobilisation des lycéens, mais accuse LFI de mettre en danger les personnels de l'Éducation nationale, les équipements publics et les jeunes eux-mêmes. Demande à Jean-Luc Mélenchon et aux députés insoumis de cesser d'utiliser les jeunes.",
-          contexte: "Entretien sur franceinfo",
-          source: { nom: "franceinfo", url: "https://www.franceinfo.fr/societe/education/blocage-des-lycees/bruno-retailleau-marine-le-pen-gabriel-attal-plusieurs-candidats-a-la-presidentielle-attaquent-la-france-insoumise-sur-sa-responsabilite-dans-le-blocage-des-lycees_8218180.html" },
-          statut: "pris"
-        }
       ],
       quizCompatScores: {
         europe_3: -2,
@@ -1479,6 +1452,13 @@ window.SITE_DATA = {
       ],
       soutiens_note: "Contrairement à une idée reçue, Laurent Wauquiez n'est PAS un soutien : il s'est opposé à la tenue du vote interne LR, a publiquement invité Retailleau à « savoir se retirer » si sa candidature ne décolle pas, et penche plutôt vers Édouard Philippe. Xavier Bertrand et Michel Barnier ne sont pas non plus des soutiens confirmés.",
       engagements: [
+        { date: "2026-09-22", label: "22 septembre 2026", theme: "retraites", resume: "Fixe l'âge minimal de départ à 63 ans, avec une décote de 7 % par an, et le taux plein automatique à 65 ans, un âge lié ensuite à l'espérance de vie. Introduit une part de capitalisation pour les jeunes.", contexte: "Présentation de sa réforme sur LCI", source: { nom: "LCP", url: "https://lcp.fr/actualites/retraites-bruno-retailleau-veut-un-age-minimal-de-depart-a-63-ans-et-un-taux-plein-a-65" }, statut: "pris" },
+        { date: "2026-09-11", label: "11 septembre 2026", theme: "institutions", resume: "Ouvre le référendum à tous les sujets relevant de la loi, sans exception. Une loi adoptée ainsi ne pourra plus être remise en cause par un juge.", contexte: "Mesure publiée sur son site de campagne", source: { nom: "Projet de Bruno Retailleau, référendum", url: "https://www.avecretailleau.fr/projet/mesure/elargir-le-referendum-a-toute-la-matiere-legislative-et" }, statut: "pris" },
+        { date: "2026-09-11", label: "11 septembre 2026", theme: "securite", resume: "Inscrit dans la Constitution le droit à la sécurité, à égalité avec les libertés fondamentales.", contexte: "Mesure publiée sur son site de campagne", source: { nom: "Projet de Bruno Retailleau, droit à la sécurité", url: "https://www.avecretailleau.fr/projet/mesure/inscrire-le-droit-a-la-securite-dans-la-constitution" }, statut: "pris" },
+        { date: "2026-09-10", label: "10 septembre 2026", theme: "education", resume: "Crée 1 000 établissements publics autonomes d'ici 2032, libres de recruter leurs professeurs, de choisir leurs méthodes et de déroger aux programmes. Ils perdront ce statut s'ils échouent aux évaluations.", contexte: "Mesure publiée sur son site de campagne", source: { nom: "Projet de Bruno Retailleau, mille écoles autonomes", url: "https://www.avecretailleau.fr/projet/mesure/reconstruire-la-formation-et-le-recrutement-des-maitres" }, statut: "pris" },
+        { date: "2026-09-01", label: "1er septembre 2026", theme: "ecologie", resume: "Prolonge les centrales nucléaires jusqu'à 80 ans, sous le contrôle de l'autorité de sûreté tous les dix ans.", contexte: "Mesure publiée sur son site de campagne", source: { nom: "Projet de Bruno Retailleau, centrales nucléaires", url: "https://www.avecretailleau.fr/projet/mesure/prolonger-les-centrales-nucleaires-jusqu-a-80-ans" }, statut: "pris" },
+        { date: "2026-09-01", label: "1er septembre 2026", theme: "logement", resume: "Supprime l'encadrement des loyers : le loyer est fixé librement entre le bailleur et le locataire à la signature du bail.", contexte: "Mesure publiée sur son site de campagne", source: { nom: "Projet de Bruno Retailleau, encadrement des loyers", url: "https://www.avecretailleau.fr/projet/mesure/supprimer-l-encadrement-des-loyers" }, statut: "pris" },
+        { date: "2026-09-01", label: "1er septembre 2026", theme: "agriculture", resume: "Reconnaît le stockage d'eau agricole comme un intérêt général majeur, avec des délais d'instruction stricts : le silence de l'administration vaudra acceptation.", contexte: "Mesure publiée sur son site de campagne", source: { nom: "Projet de Bruno Retailleau, stockage de l'eau", url: "https://www.avecretailleau.fr/projet/mesure/permettre-aux-agriculteurs-de-stocker-l-eau" }, statut: "pris" },
         {
           date: "2026-11-12", label: "12 novembre 2026", theme: "immigration",
           resume: "Supprime l'aide médicale d'État, en gardant les urgences vitales, la prévention des épidémies et les soins aux enfants. Impose un délai de cinq ans de séjour régulier et de travail pour les allocations familiales, les aides au logement et le RSA, avec des critères identiques quelle que soit la nationalité, et ferme les droits sociaux en cas de départ durable de France.",
@@ -1500,13 +1480,6 @@ window.SITE_DATA = {
           source: { nom: "Projet de Bruno Retailleau, mesure « Rendre 500 euros par an à tous les salariés »", url: "https://www.avecretailleau.fr/projet/mesure/rendre-30-milliards-d-euros-aux-salaries-et-aux-entreprises" },
           statut: "pris"
         },
-        {
-          date: "2026-10-01", label: "1er octobre 2026", theme: "institutions",
-          resume: "Demande que soit étudiée l'interdiction de La France insoumise, qu'il accuse de chercher à organiser l'insurrection, tout en reconnaissant que la mesure serait très difficile en droit. Ne se prononce pas sur les revendications des lycéens. Éric Coquerel (LFI) lui répond qu'une telle interdiction relèverait de la dictature.",
-          contexte: "Entretien sur BFMTV-RMC",
-          source: { nom: "franceinfo", url: "https://www.franceinfo.fr/societe/education/blocage-des-lycees/bruno-retailleau-marine-le-pen-gabriel-attal-plusieurs-candidats-a-la-presidentielle-attaquent-la-france-insoumise-sur-sa-responsabilite-dans-le-blocage-des-lycees_8218180.html" },
-          statut: "pris"
-        }
       ],
       quizCompatScores: {
         europe_3: -2,
@@ -1625,6 +1598,9 @@ window.SITE_DATA = {
       fact_checks_note: "Une seule vérification est reprise à ce stade. D'autres rédactions en ont publié, qui n'ont pas pu être consultées à la source.",
       soutiens_note: "Il revendique le soutien de plus de 6 000 élus (LCP, 13 décembre 2026), un chiffre qu'aucune source indépendante ne confirme. Aucune liste nominative n'est reprise ici : être présent à un meeting ne vaut pas soutien.",
       engagements: [
+        { date: "2026-12-10", label: "10 décembre 2026", theme: "retraites", resume: "Associe répartition et capitalisation, avec des droits proportionnels aux cotisations versées. Envisage de désindexer en partie, et provisoirement, les pensions supérieures à 2 200 €.", contexte: "Émission « L'Heure de vérité » sur France 2", source: { nom: "Nouvelle Énergie, compte rendu de l'émission", url: "https://www.unenouvelleenergie.fr/lheure-de-verite-sortir-des-impasses-retrouver-la-maitrise-de-notre-destin/" }, statut: "pris" },
+        { date: "2026-12-10", label: "10 décembre 2026", theme: "education", resume: "Supprime la carte scolaire en milieu urbain et maintient des écoles publiques de qualité dans les anciens chefs-lieux de canton.", contexte: "Émission « L'Heure de vérité » sur France 2", source: { nom: "Nouvelle Énergie, compte rendu de l'émission", url: "https://www.unenouvelleenergie.fr/lheure-de-verite-sortir-des-impasses-retrouver-la-maitrise-de-notre-destin/" }, statut: "pris" },
+        { date: "2026-12-10", label: "10 décembre 2026", theme: "sante", resume: "Organise des communautés de soins autour des médecins, pharmaciens et kinésithérapeutes encore présents dans les anciens chefs-lieux de canton.", contexte: "Émission « L'Heure de vérité » sur France 2", source: { nom: "Nouvelle Énergie, compte rendu de l'émission", url: "https://www.unenouvelleenergie.fr/lheure-de-verite-sortir-des-impasses-retrouver-la-maitrise-de-notre-destin/" }, statut: "pris" },
         { date: "2026-12-13", label: "13 décembre 2026", theme: "pouvoir_achat", resume: "Diminue la CSG payée par les actifs, sort « du carcan rigide des 35 heures », instaure un contrat de travail unique et supprime pendant douze mois les cotisations sociales des jeunes entrepreneurs.", contexte: "Premier grand meeting de campagne, à Eurexpo près de Lyon", source: { nom: "LCP", url: "https://lcp.fr/actualites/a-lyon-david-lisnard-fait-le-plein-et-veut-faire-voler-en-eclats-le-scenario-d-un-duel" }, statut: "pris" },
         { date: "2026-12-13", label: "13 décembre 2026", theme: "institutions", resume: "Inscrit dans la Constitution le principe de subsidiarité : ce que les familles, les entreprises, les associations et les collectivités locales savent faire ne relève plus de l'État.", contexte: "Premier grand meeting de campagne, à Eurexpo près de Lyon", source: { nom: "franceinfo", url: "https://www.franceinfo.fr/politique/david-lisnard/david-lisnard-se-presente-en-candidat-du-bon-sens-et-se-voit-deja-au-second-tour-de-la-presidentielle-devant-jean-luc-melenchon-lors-de-son-premier-meeting-de-campagne-a-lyon_8327898.html" }, statut: "pris" },
         {
@@ -1781,26 +1757,17 @@ window.SITE_DATA = {
       ],
       soutiens_note: "La divergence Bardella/Le Pen sur les retraites (mai-juillet 2026) est le principal point de tension interne identifié.",
       engagements: [
+        { date: "2026-10-06", label: "6 octobre 2026", theme: "pouvoir_achat", resume: "Baisse la TVA sur les énergies, carburants compris, ramène la taxe sur les carburants à son niveau de 2017 et supprime la TVA sur 100 produits de première nécessité.", contexte: "Contre-budget 2027 du groupe Rassemblement national", source: { nom: "Groupe RN, dossier du contre-budget 2027", url: "https://back.deputes-rn.fr/wp-content/uploads/2026/10/GRN-CONTRE-BUDGET-2027-DOSSIER.pdf" }, statut: "pris" },
+        { date: "2026-10-06", label: "6 octobre 2026", theme: "immigration", resume: "Réserve les prestations de solidarité aux étrangers ayant travaillé au moins cinq ans en France et les allocations familiales aux foyers dont un parent est français. Remplace l'aide médicale d'État par une aide limitée à l'urgence.", contexte: "Contre-budget 2027 du groupe Rassemblement national", source: { nom: "Groupe RN, dossier du contre-budget 2027", url: "https://back.deputes-rn.fr/wp-content/uploads/2026/10/GRN-CONTRE-BUDGET-2027-DOSSIER.pdf" }, statut: "pris" },
+        { date: "2026-10-06", label: "6 octobre 2026", theme: "dette", resume: "Supprime trois impôts sur les entreprises (CFE, CVAE et C3S), remplace l'impôt sur la fortune immobilière par un impôt sur la fortune financière et taxe les rachats d'actions.", contexte: "Contre-budget 2027 du groupe Rassemblement national", source: { nom: "Groupe RN, dossier du contre-budget 2027", url: "https://back.deputes-rn.fr/wp-content/uploads/2026/10/GRN-CONTRE-BUDGET-2027-DOSSIER.pdf" }, statut: "pris" },
+        { date: "2026-10-06", label: "6 octobre 2026", theme: "securite", resume: "Finance la construction de 30 000 places de prison.", contexte: "Contre-budget 2027 du groupe Rassemblement national", source: { nom: "Groupe RN, dossier du contre-budget 2027", url: "https://back.deputes-rn.fr/wp-content/uploads/2026/10/GRN-CONTRE-BUDGET-2027-DOSSIER.pdf" }, statut: "pris" },
+        { date: "2026-10-06", label: "6 octobre 2026", theme: "europe", resume: "Réduit la contribution de la France au budget de l'Union européenne, de 8,9 Md€ selon son propre chiffrage.", contexte: "Contre-budget 2027 du groupe Rassemblement national", source: { nom: "Groupe RN, dossier du contre-budget 2027", url: "https://back.deputes-rn.fr/wp-content/uploads/2026/10/GRN-CONTRE-BUDGET-2027-DOSSIER.pdf" }, statut: "pris" },
         { date: "2026-11-27", label: "27 novembre 2026", theme: "autre", resume: "Outre-mer : fait voter dès les premiers mois une loi de programmation sur douze ans, relève de 10 % l'effort de l'État, soit près de 3 Md€ sur le quinquennat, réforme l'octroi de mer, garantit à chaque résident un aller-retour annuel vers l'Hexagone à prix encadré et crée un ministère d'État dédié.", contexte: "Conférence de presse avec Jordan Bardella", source: { nom: "LCP", url: "https://lcp.fr/actualites/pouvoir-d-achat-securite-aller-retour-dans-l-hexagone-ce-que-promet-marine-le-pen-aux" }, statut: "pris" },
         {
           date: "2026-11-17", label: "17 novembre 2026", theme: "retraites",
           resume: "Abroge la réforme de 2023 au 1er janvier 2028. Ramène l'âge légal à 62 ans avec 42 annuités, et à 60 ans avec 40 annuités pour ceux qui ont commencé à travailler avant 20 ans, avec des paliers intermédiaires selon l'âge du premier emploi stable. Crée un pilier de capitalisation obligatoire, d'abord financé par le Fonds de réserve pour les retraites, et durcit la validation des trimestres ainsi que la décote pour carrière incomplète.",
           contexte: "Conférence de presse de présentation de la réforme, avec Jordan Bardella et Jean-Philippe Tanguy",
           source: { nom: "France 24", url: "https://www.france24.com/fr/france/20261117-france-presidentielle-2027-reforme-des-retraites-marine-le-pen-depart-a-60-ou-62-ans-capitalisation-conditions-durcies" },
-          statut: "pris"
-        },
-        {
-          date: "2026-10-14", label: "14 octobre 2026", theme: "institutions",
-          resume: "Réclame la démission de Richard Ferrand de la présidence du Conseil constitutionnel, après que celui-ci a estimé que la Constitution ne peut être révisée par référendum au titre de l'article 11. Maintient son projet de référendum sur l'immigration par cette voie.",
-          contexte: "Le RN et l'UDR saisissent par ailleurs le Conseil pour demander cette démission. Le Conseil n'a rendu aucune décision sur le fond",
-          source: { nom: "L'Express, via Orange Actualités", url: "https://actu.orange.fr/france/richard-ferrand-rejette-une-proposition-de-marine-le-pen-elle-appelle-a-sa-demission-de-la-presidence-du-conseil-constitutionnel-l-express-via-6medias-CNT000002sQZcM.html" },
-          statut: "pris"
-        },
-        {
-          date: "2026-10-19", label: "19 octobre 2026", theme: "autre",
-          resume: "Fustige après l'allocution présidentielle un pouvoir « à bout de souffle, épuisé, désorienté ». Ne formule pas de mesure de maintien de l'ordre à cette occasion.",
-          contexte: "Après la mobilisation du 17 octobre contre la vie chère et l'allocution d'Emmanuel Macron",
-          source: { nom: "Euronews", url: "https://fr.euronews.com/2026/10/19/manifestations-du-17-octobre-les-candidats-a-la-presidentielle-critiquent-la-gestion-de-le" },
           statut: "pris"
         },
         {
@@ -1811,13 +1778,6 @@ window.SITE_DATA = {
           source: { nom: "franceinfo", url: "https://www.franceinfo.fr/elections/presidentielle/dette-publique-retraites-reindustrialisation-ce-qu-il-faut-retenir-du-premier-debat-des-principaux-candidats-a-la-presidentielle_8165342.html" },
           statut: "pris"
         },
-        {
-          date: "2026-10-01", label: "1er octobre 2026", theme: "securite",
-          resume: "Juge que l'ordre doit être rétabli et tient Jean-Luc Mélenchon pour largement responsable de la situation. Décrit des émeutes organisées par des professionnels et encadrées par des députés LFI.",
-          contexte: "Messages publiés sur X",
-          source: { nom: "franceinfo", url: "https://www.franceinfo.fr/societe/education/blocage-des-lycees/bruno-retailleau-marine-le-pen-gabriel-attal-plusieurs-candidats-a-la-presidentielle-attaquent-la-france-insoumise-sur-sa-responsabilite-dans-le-blocage-des-lycees_8218180.html" },
-          statut: "pris"
-        }
       ],
       quizCompatScores: {
         europe_3: -2,
@@ -1861,14 +1821,14 @@ window.SITE_DATA = {
       },
       programme: {
         economie: ["Sortie de l'euro et retour au franc avec dévaluation contrôlée", "Taxes douanières de 10 à 15% sur les produits importés", "75% des marchés publics réservés aux produits fabriqués en France"],
-        social: ["Retour de la retraite à 62 ans, abrogation de la réforme de 2023", "Pension minimale garantie de 1 200 €/mois"],
+        social: ["Âge de départ à 62 ans et neuf mois, avec un minimum de retraite par capitalisation", "Pension minimale garantie de 1 200 €/mois"],
         ecologie: ["Écologie « raisonnée » centrée sur le nucléaire plutôt que sur les renouvelables intermittents", "10 nouveaux EPR d'ici 2040, maintien du nucléaire à au moins 70% de la production électrique"],
         securite: ["Rétablissement des frontières nationales", "Primauté du droit national sur le droit européen en matière d'immigration"],
         institutions: ["Référendum d'initiative citoyenne (RIC)"],
         europe: ["Sortie de l'Union européenne (Frexit)", "Renégociation ou sortie de la CEDH et de la Charte des droits fondamentaux de l'UE sur les questions migratoires"]
       },
       positions: {
-        retraites:   { stance: "pour",   detail: "Abrogation de la réforme des retraites, retour à 62 ans, pension minimale de 1 200 €/mois." },
+        retraites:   { stance: "pour",   detail: "Âge de départ à 62 ans et neuf mois et minimum de retraite par capitalisation, annoncés le 19 septembre 2026. Il défendait auparavant un retour à 62 ans." },
         immigration: { stance: "contre", detail: "Rétablissement des frontières nationales et primauté du droit français sur le droit européen en matière d'expulsions." },
         europe:      { stance: "contre", detail: "Défend une sortie de l'UE (Frexit), position durcie ces derniers mois par rapport à son ancienne ligne d'une « Europe des nations »." },
         nucleaire:   { stance: "pour",   detail: "Relance massive : 10 nouveaux EPR d'ici 2040, nucléaire maintenu à au moins 70% de la production électrique." },
@@ -1891,7 +1851,7 @@ window.SITE_DATA = {
       fact_checks_note: "Aucun fact-check d'AFP Factuel, Les Décodeurs ou CheckNews trouvé sur Nicolas Dupont-Aignan pour 2025-2026 ; l'item ci-dessus provient d'une vérification journalistique équivalente.",
       positions_10_sujets: {
         pouvoir_achat: { synthese: "Attribue la hausse des prix à l'appartenance à l'UE ; propose un protectionnisme « intelligent » (droits de douane ciblés, 50 à 75% de la commande publique réservée à la production française).", direction: "protectionnisme et sortie UE" },
-        retraites: { synthese: "Abrogation de la réforme des retraites, retour à 62 ans, pension minimale de 1 200 €/mois.", direction: "abrogation, retour à 62 ans" },
+        retraites: { synthese: "Âge de départ à 62 ans et neuf mois, sans désindexation des pensions, avec un minimum de retraite par capitalisation et un fonds souverain. Il défendait auparavant un retour à 62 ans.", direction: "62 ans et neuf mois, part de capitalisation", source: { nom: "Europe 1, 19 septembre 2026", url: "https://www.europe1.fr/politique/presidentielle-2027-nicolas-dupont-aignan-promet-de-decoloniser-la-france-en-sortant-de-lue-1089125" } },
         securite: { synthese: "Appelle l'État à « reprendre en main » l'autorité, notamment la protection des enfants ; ligne de fermeté et de restauration de l'autorité publique.", direction: "durcissement / fermeté" },
         immigration: { synthese: "Rétablissement des frontières nationales et primauté du droit français sur le droit européen en matière d'expulsions.", direction: "rétablissement des frontières nationales" },
         sante: { synthese: "10 Md€/an pour l'hôpital public, titularisation des contractuels, suppression des ARS, un établissement de santé par département, doublement des effectifs de médecine scolaire.", direction: "renforcement du service public hospitalier" },
@@ -1913,7 +1873,13 @@ window.SITE_DATA = {
         { nom: "François Guillaume", fonction: "Membre d'honneur de Debout la France, ancien ministre", type: "officiel" }
       ],
       soutiens_note: "A publiquement appelé Florian Philippot et François Asselineau à le rejoindre pour unifier le camp souverainiste, mais aucun ralliement officiel n'est confirmé à ce jour.",
-      engagements_note: "Aucun engagement daté et sourcé relevé à ce stade de la campagne.",
+      engagements: [
+        { date: "2026-09-19", label: "19 septembre 2026", theme: "europe", resume: "Fait sortir la France de l'Union européenne, une étape qu'il présente comme la condition de tout son programme.", contexte: "Discours de rentrée à Yerres", source: { nom: "Europe 1", url: "https://www.europe1.fr/politique/presidentielle-2027-nicolas-dupont-aignan-promet-de-decoloniser-la-france-en-sortant-de-lue-1089125" }, statut: "pris" },
+        { date: "2026-09-19", label: "19 septembre 2026", theme: "retraites", resume: "Porte l'âge de départ à 62 ans et neuf mois, sans désindexer les pensions. Crée un minimum de retraite par capitalisation et un fonds souverain investi dans des entreprises françaises.", contexte: "Discours de rentrée à Yerres", source: { nom: "Europe 1", url: "https://www.europe1.fr/politique/presidentielle-2027-nicolas-dupont-aignan-promet-de-decoloniser-la-france-en-sortant-de-lue-1089125" }, statut: "pris" },
+        { date: "2026-09-19", label: "19 septembre 2026", theme: "pouvoir_achat", resume: "Défiscalise les heures supplémentaires, supprime les frais de succession sur la résidence principale et plafonne le cumul des aides sociales sous le SMIC.", contexte: "Discours de rentrée à Yerres", source: { nom: "Europe 1", url: "https://www.europe1.fr/politique/presidentielle-2027-nicolas-dupont-aignan-promet-de-decoloniser-la-france-en-sortant-de-lue-1089125" }, statut: "pris" },
+        { date: "2026-09-19", label: "19 septembre 2026", theme: "institutions", resume: "Instaure le référendum d'initiative citoyenne.", contexte: "Discours de rentrée à Yerres", source: { nom: "Europe 1", url: "https://www.europe1.fr/politique/presidentielle-2027-nicolas-dupont-aignan-promet-de-decoloniser-la-france-en-sortant-de-lue-1089125" }, statut: "pris" },
+        { date: "2026-09-19", label: "19 septembre 2026", theme: "autre", resume: "Mène une politique protectionniste et cesse de subventionner les entreprises qui délocalisent, avec l'objectif de relocaliser deux millions d'emplois.", contexte: "Discours de rentrée à Yerres", source: { nom: "Europe 1", url: "https://www.europe1.fr/politique/presidentielle-2027-nicolas-dupont-aignan-promet-de-decoloniser-la-france-en-sortant-de-lue-1089125" }, statut: "pris" }
+      ],
       quizCompatScores: {
         europe_3: 2,
         retraites_3: 2,

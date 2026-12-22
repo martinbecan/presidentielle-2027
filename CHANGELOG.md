@@ -14,6 +14,8 @@ Mise à jour complète, onglet par onglet, à la demande de Martin.
 - **Sondages, calcul (validé par Martin)** : chaque institut est comparé à ses propres relevés, au lieu du premier au dernier relevé tous instituts confondus. Une évolution est établie si un institut au moins dépasse le seuil et si aucun autre ne mesure un mouvement inverse. S'applique aussi aux fiches et au comparateur
 - **Sondages, bug corrigé** : le tableau masquait le second de deux sondages publiés avec la même date de terrain
 - **Vrai/Faux** : première vérification concernant David Lisnard (France 24)
+- **Engagements rééquilibrés (validé par Martin)** : la page passe de 60 à 89 entrées. Douze réactions à l'actualité, qui ne promettaient rien, sont retirées (Mélenchon, Tondelier, Glucksmann, Philippe, Attal, Retailleau, Le Pen). Quarante et une mesures datées et sourcées sont ajoutées, environ une par grand thème, d'abord chez les candidats les moins couverts : Retailleau passe de 4 à 10, Le Pen compte 8 mesures, et Arthaud, Batho et Dupont-Aignan ne sont plus à zéro. Le bloc « Les plus récents » montre désormais un seul engagement par candidat. Aucune nouvelle page ni rubrique
+- **Deux positions périmées corrigées** : Dupont-Aignan défend désormais un départ à 62 ans et neuf mois (et non plus 62 ans), Arthaud un SMIC à 2 200 € nets (et non plus 2 000 €)
 
 ## 2026-12-13
 - **Marine Tondelier retire sa candidature** le 13 décembre, au profit de Jean-Luc Mélenchon, après l'approbation à 67 % des suffrages exprimés, par les adhérents des Écologistes, de l'accord de coalition avec La France insoumise (participation de 75 % selon le parti). Sa fiche reste en ligne avec la mention « candidature retirée ». L'accord, annoncé le 30 novembre, est ajouté à la frise

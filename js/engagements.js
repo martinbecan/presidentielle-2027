@@ -130,9 +130,11 @@
   // Le classement par thème masque l'actualité : sans filtre, on montre d'abord
   // les cinq déclarations les plus récentes, tous thèmes confondus.
   function renderRecents() {
-    var recents = tous.slice().sort(function (a, b) { return a.e.date < b.e.date ? 1 : a.e.date > b.e.date ? -1 : 0; }).slice(0, 5);
+    var vus = {};  // un seul engagement par candidat : un même discours remplirait sinon l'encart
+    var recents = tous.slice().sort(function (a, b) { return a.e.date < b.e.date ? 1 : a.e.date > b.e.date ? -1 : 0; })
+      .filter(function (x) { if (vus[x.c.slug]) return false; return (vus[x.c.slug] = true); }).slice(0, 5);
     var html = '<section class="engagements-recents"><h2>Les plus récents</h2>';
-    html += '<p class="engagements-compte">Les cinq dernières déclarations relevées, tous thèmes confondus, classées par date de déclaration.</p><ul>';
+    html += '<p class="engagements-compte">Le dernier engagement relevé des cinq candidats qui se sont exprimés le plus récemment, tous thèmes confondus.</p><ul>';
     recents.forEach(function (x) {
       var b = blocInfo(x.c.bloc);
       html += '<li style="border-left-color:' + b.couleur + ';"><div class="recent-entete">' +
