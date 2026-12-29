@@ -356,6 +356,20 @@ window.SITE_DATA = {
       }
     },
     {
+      slug: "anasse-kazib", nom: "Anasse Kazib", parti: "Révolution permanente", bloc: "exgauche", fiche: false,
+      note: "ℹ️",
+      noteDetail: "Syndicaliste cheminot. N'avait pas réuni les 500 parrainages en 2022. Source : franceinfo, liste des candidats déclarés, décembre 2026.",
+      sondage: { label: "non testé", niveau: "faible", tendance: "stable" },
+      historique: [], idees: ["Candidature « ouvrière, communiste et révolutionnaire »"]
+    },
+    {
+      slug: "selma-labib", nom: "Selma Labib", parti: "NPA-Révolutionnaires", bloc: "exgauche", fiche: false,
+      note: "ℹ️",
+      noteDetail: "Conductrice de bus et porte-parole de son parti, dont elle conduisait la liste aux européennes de 2024 (0,15 %). Source : franceinfo, liste des candidats déclarés, décembre 2026.",
+      sondage: { label: "non testé", niveau: "faible", tendance: "stable" },
+      historique: [], idees: ["Interdiction des licenciements et des suppressions d'emplois"]
+    },
+    {
       slug: "juan-branco", nom: "Juan Branco", parti: "Sans étiquette", bloc: "exgauche", fiche: false,
       sondage: { label: "non testé", niveau: "faible", tendance: "stable" }, historique: [], idees: []
     },
@@ -1914,6 +1928,13 @@ window.SITE_DATA = {
     },
 
     {
+      slug: "philippe-petit", nom: "Philippe Petit", parti: "Udem (Martinique)", bloc: "centre", fiche: false,
+      note: "ℹ️",
+      noteDetail: "Pharmacien à la retraite, président de l'Union des démocrates et écologistes de Martinique et de la fédération martiniquaise de l'UDI. Cherche ses parrainages depuis 2023. Source : franceinfo, liste des candidats déclarés, décembre 2026.",
+      sondage: { label: "non testé", niveau: "faible", tendance: "stable" },
+      historique: [], idees: ["Égalité entre l'outre-mer et l'Hexagone","Pouvoirs accrus pour les régions","Revenu minimum universel de 650 euros"]
+    },
+    {
       slug: "olivier-becht", nom: "Olivier Becht", parti: "Sans étiquette", bloc: "centre", fiche: false,
       note: "ℹ️",
       noteDetail: "Député du Haut-Rhin, ancien ministre délégué chargé du Commerce extérieur (2022-2024). A annoncé sa candidature le 24 septembre 2026 dans Paris Match, sans étiquette, bien qu'il siège dans le groupe de Gabriel Attal. Porte un « Projet France ». Aucune position détaillée n'est reprise ici à ce stade.",
@@ -1977,6 +1998,76 @@ window.SITE_DATA = {
       note: "⚖️",
       noteDetail: "Déclaré inéligible par le Conseil d'État jusqu'en octobre 2026 pour défaut de dépôt de son compte de campagne des européennes 2024, inéligibilité expirant avant la présidentielle 2027. Campagne soutenue par Dieudonné, déjà candidat à ses côtés aux européennes 2024 (liste à 0,04%).",
       sondage: { label: "non testé", niveau: "faible", tendance: "stable" }, historique: [], idees: []
+    },
+    {
+      slug: "jean-lassalle", nom: "Jean Lassalle", parti: "Résistons", bloc: "inclassable", fiche: false,
+      note: "ℹ️",
+      noteDetail: "Ancien député des Pyrénées-Atlantiques (2002-2022) et ancien maire de Lourdios-Ichère. Déjà candidat en 2017 et en 2022. Source : franceinfo, liste des candidats déclarés, décembre 2026.",
+      sondage: { label: "non testé", niveau: "faible", tendance: "stable" },
+      historique: [{ annee: 2017, resultat: "1.21%" }, { annee: 2022, resultat: "3.13%" }], idees: ["Soutien financier aux conjoints d'agriculteurs"]
+    },
+    {
+      slug: "augustin-billetdoux", nom: "Augustin Billetdoux", parti: "Sans étiquette", bloc: "inclassable", fiche: false,
+      note: "ℹ️",
+      noteDetail: "Romancier et cadre dans une ONG. S'est déclaré en septembre 2025, pour une candidature « résolument à gauche », sans parti. Source : franceinfo, liste des candidats déclarés, décembre 2026.",
+      sondage: { label: "non testé", niveau: "faible", tendance: "stable" },
+      historique: [], idees: ["« Capitalisme de service public »"]
+    },
+    {
+      slug: "joel-cheve", nom: "Joël Chevé", parti: "La France adulte", bloc: "inclassable", fiche: false,
+      note: "ℹ️",
+      noteDetail: "Masseur-kinésithérapeute dans la Manche, fondateur de l'association La France adulte. Candidature qui se veut apolitique. Source : franceinfo, liste des candidats déclarés, décembre 2026.",
+      sondage: { label: "non testé", niveau: "faible", tendance: "stable" },
+      historique: [], idees: ["Mécanisme de « remontées citoyennes »"]
+    },
+    {
+      slug: "christian-collovati", nom: "Christian Collovati", parti: "Sans étiquette", bloc: "inclassable", fiche: false,
+      note: "ℹ️",
+      noteDetail: "Ancien officier de marine, salarié du secteur privé à Brest. Source : franceinfo, liste des candidats déclarés, décembre 2026.",
+      sondage: { label: "non testé", niveau: "faible", tendance: "stable" },
+      historique: [], idees: ["État d'urgence de six mois et couvre-feu","Réduction du nombre de parlementaires","Expulsion des étrangers en situation irrégulière"]
+    },
+    {
+      slug: "sylvain-pierre-durif", nom: "Sylvain Pierre Durif", parti: "Sans étiquette", bloc: "inclassable", fiche: false,
+      note: "ℹ️",
+      noteDetail: "A annoncé sa candidature fin août 2026 et noué un partenariat avec Francis Lalanne et Dieudonné. N'avait pas pu se présenter en 2017. Source : franceinfo, liste des candidats déclarés, décembre 2026.",
+      sondage: { label: "non testé", niveau: "faible", tendance: "stable" },
+      historique: [], idees: ["Monarchie absolue de droit divin"]
+    },
+    {
+      slug: "jean-francois-legendre", nom: "Jean-François Legendre", parti: "À nous maintenant", bloc: "inclassable", fiche: false,
+      note: "ℹ️",
+      noteDetail: "Ancien chef d'entreprise des Alpes-de-Haute-Provence, se présente comme « une alternative citoyenne ». Source : franceinfo, liste des candidats déclarés, décembre 2026.",
+      sondage: { label: "non testé", niveau: "faible", tendance: "stable" },
+      historique: [], idees: ["Démocratie participative","Pouvoirs accrus pour les maires","Réduction de la dette"]
+    },
+    {
+      slug: "benoit-mathieu", nom: "Benoît Mathieu", parti: "Sans étiquette", bloc: "inclassable", fiche: false,
+      note: "ℹ️",
+      noteDetail: "Ingénieur de formation. Parcourt la France à vélo depuis mars 2026 pour réunir les 500 parrainages. Source : franceinfo, liste des candidats déclarés, décembre 2026.",
+      sondage: { label: "non testé", niveau: "faible", tendance: "stable" },
+      historique: [], idees: ["Démocratie plus directe, citoyens davantage consultés"]
+    },
+    {
+      slug: "manolo-mlekuz", nom: "Manolo Mlekuz", parti: "Trajectoire", bloc: "inclassable", fiche: false,
+      note: "ℹ️",
+      noteDetail: "Âgé de 20 ans, parcourt la France en van à la recherche des 500 parrainages. Source : franceinfo, liste des candidats déclarés, décembre 2026.",
+      sondage: { label: "non testé", niveau: "faible", tendance: "stable" },
+      historique: [], idees: ["Assemblée constituante pour écrire une nouvelle Constitution"]
+    },
+    {
+      slug: "erwan-rohou", nom: "Erwan Rohou", parti: "Mouvement écologiste indépendant", bloc: "inclassable", fiche: false,
+      note: "ℹ️",
+      noteDetail: "Ingénieur, dirige la maintenance du tramway de Luxembourg. Son mouvement a été fondé en 1994 par Antoine Waechter. Source : franceinfo, liste des candidats déclarés, décembre 2026.",
+      sondage: { label: "non testé", niveau: "faible", tendance: "stable" },
+      historique: [], idees: ["Écologie « ni de droite ni de gauche »"]
+    },
+    {
+      slug: "serge-tinland", nom: "Serge Tinland", parti: "Sans étiquette", bloc: "inclassable", fiche: false,
+      note: "ℹ️",
+      noteDetail: "Cadre de l'aéronautique, dans le Var. N'avait pas réuni les 500 parrainages en 2017 et en 2022. Source : franceinfo, liste des candidats déclarés, décembre 2026.",
+      sondage: { label: "non testé", niveau: "faible", tendance: "stable" },
+      historique: [], idees: ["Sortie du nucléaire","Abrogation du 49.3","Revenu universel"]
     }
   ]
 };
