@@ -276,7 +276,7 @@
     html += '<div class="voter-banner-icon">📋</div>';
     html += '<div class="voter-banner-content">';
     html += '<strong>Êtes-vous inscrit·e sur les listes électorales ?</strong>';
-    html += '<p>Pour voter à la présidentielle 2027, il faut être inscrit·e avant le <strong>vendredi 12 mars 2027</strong>. Vous avez déménagé récemment ? Vérifiez que votre inscription a bien été mise à jour.</p>';
+    html += '<p>Pour voter à la présidentielle 2027, il faut être inscrit·e au plus tard le <strong>vendredi 5 mars 2027</strong>. Vous avez déménagé récemment ? Vérifiez que votre inscription a bien été mise à jour.</p>';
     html += '<a href="https://www.service-public.gouv.fr/particuliers/vosdroits/F34240" target="_blank" rel="noopener noreferrer" class="voter-banner-cta">Vérifier ou m\'inscrire sur service-public.fr →</a>';
     html += '</div></div>';
 
@@ -339,9 +339,9 @@
 
     html += '<h3 class="memo-section-title">Dates clés</h3>';
     html += '<ul class="memo-dates">';
-    html += '<li><strong>Vendredi 12 mars 2027</strong>, date limite d\'inscription sur les listes électorales</li>';
-    html += '<li><strong>Dimanche 18 avril 2027</strong>, 1er tour</li>';
-    html += '<li><strong>Dimanche 2 mai 2027</strong>, 2nd tour</li>';
+    html += '<li><strong>Vendredi 5 mars 2027</strong>, date limite d\'inscription sur les listes électorales</li>';
+    html += '<li><strong>Dimanche 11 avril 2027</strong>, 1er tour</li>';
+    html += '<li><strong>Dimanche 25 avril 2027</strong>, 2nd tour</li>';
     html += '</ul>';
 
     html += '<p class="memo-disclaimer">Ce mémo est une aide personnelle basée sur vos réponses à 18 questions. Pensez à explorer les programmes complets avant de vous décider.</p>';

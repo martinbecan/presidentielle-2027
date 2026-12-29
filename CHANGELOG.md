@@ -2,6 +2,12 @@
 
 Historique des mises à jour du site. Tenu à jour manuellement à chaque session de travail.
 
+## 2026-12-29
+- **L'élection est avancée aux 11 et 25 avril 2027** (annonce de l'Élysée du 23 décembre). Toutes les dates du site sont revues : compte à rebours, clôture des inscriptions et des parrainages (5 mars au lieu du 12), campagne officielle (29 mars), procurations (9 et 23 avril), masquage des sondages la veille et le jour du vote, mémo du quiz, accueil et frise
+- **Parrainages** : promesses revendiquées par Glucksmann et Retailleau (environ 1 000 chacun) sur leurs fiches, Polony et Riner dans leurs notices. Aucun décompte officiel n'existe avant fin janvier
+- **Frise** : cinq événements ajoutés, échéances réécrites avec le nouveau calendrier
+- **Sondages** : relevé Ifop du 14 au 16 décembre ajouté, oublié le 22 décembre
+
 ## 2026-12-22
 Mise à jour complète, onglet par onglet, à la demande de Martin.
 - **Accueil** : la section sur les primaires datait d'octobre (elle présentait encore Tondelier, Ruffin et Bouamrane comme candidats). Réécrite, avec un volet sur la primaire de la droite et du centre, abandonnée. Affaire Le Pen mise à jour (audience du 4 mars 2027). Mention ajoutée : les dates du 18 avril et du 2 mai ne sont pas fixées par décret, une avancée aux 11 et 25 avril est à l'étude

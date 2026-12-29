@@ -6,8 +6,8 @@
   today.setHours(0, 0, 0, 0);
   var msPerDay = 24 * 60 * 60 * 1000;
 
-  var TOUR1 = new Date(2027, 3, 18); // 18 avril 2027 (mois 0-indexé : 3 = avril)
-  var TOUR2 = new Date(2027, 4, 2);  // 2 mai 2027
+  var TOUR1 = new Date(2027, 3, 11); // 11 avril 2027 (mois 0-indexé : 3 = avril)
+  var TOUR2 = new Date(2027, 3, 25); // 25 avril 2027
 
   function daysUntil(target) {
     return Math.round((target.getTime() - today.getTime()) / msPerDay);

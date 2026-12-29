@@ -4,8 +4,8 @@
   // fermeture des bureaux de vote le dimanche à 20h. Ne concerne QUE l'affichage des
   // sondages, le reste du site (fiches, timeline, quiz) reste accessible normalement.
   var SILENCE_WINDOWS = [
-    { start: new Date(2027, 3, 17, 0, 0, 0), end: new Date(2027, 3, 18, 20, 0, 0) },  // 1er tour : 17-18 avril 2027
-    { start: new Date(2027, 4, 1, 0, 0, 0), end: new Date(2027, 4, 2, 20, 0, 0) }      // 2nd tour : 1-2 mai 2027
+    { start: new Date(2027, 3, 10, 0, 0, 0), end: new Date(2027, 3, 11, 20, 0, 0) },  // 1er tour : 10-11 avril 2027
+    { start: new Date(2027, 3, 24, 0, 0, 0), end: new Date(2027, 3, 25, 20, 0, 0) }   // 2nd tour : 24-25 avril 2027
   ];
 
   function isSilenceElectoral(now) {

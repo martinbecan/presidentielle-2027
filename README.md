@@ -167,7 +167,7 @@ tableau par un nombre simple : la structure existe pour que la progression devie
 lisible sans réécriture.
 
 **Ces chiffres ne sont pas des parrainages officiels.** Le décompte du Conseil
-constitutionnel n'ouvre qu'en janvier 2027 (dépôt jusqu'au 12 mars). Lui seul est
+constitutionnel n'ouvre que fin janvier 2027 (dépôt jusqu'au 5 mars). Lui seul est
 comparable d'un candidat à l'autre ; c'est à ce moment qu'un tableau comparatif aura
 un sens.
 

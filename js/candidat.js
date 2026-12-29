@@ -76,7 +76,7 @@
       ? 'Chiffre rapporté par la presse'
       : 'Chiffre annoncé par le candidat ou son parti';
     html += '<p class="parrainages-avertissement"><strong>Une promesse n\'est pas un parrainage.</strong> ' +
-      'La collecte officielle du Conseil constitutionnel n\'ouvre qu\'en janvier 2027 et se clôt le 12 mars ; ' +
+      'La collecte officielle du Conseil constitutionnel n\'ouvre qu\'au lendemain du décret de convocation des électeurs, attendu fin janvier 2027, et se clôt le 5 mars ; ' +
       'd\'ici là une promesse peut être retirée. Les chiffres des différents candidats ne sont pas comptés ' +
       'de la même façon et ne sont donc pas comparables entre eux.</p>';
     html += '<p class="parrainages-source">' + origine + ', ' + dernier.source + ', le ' + dernier.label + '. ' +
