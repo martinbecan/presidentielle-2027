@@ -135,3 +135,8 @@ Moyenne mobile sur les 3 à 5 dernières étapes **avec estimation active**, en 
 - **Horodaté** : début 20 h 59. Aucune estimation n'avait été donnée avant de commencer. Fin consignée dans l'heure du commit.
 - L'essentiel du temps est allé à la recherche et à la lecture des sources primaires (quatre rapports de sondage, une quinzaine d'articles, sites officiels des candidats).
 - Enseignement : la recherche par événement avait laissé passer deux candidatures (Bouamrane retiré, Becht jamais ajouté). Vérifier le statut de chaque candidat un par un, pas seulement l'actualité.
+
+### Passage automatique du 31/12/2026
+- **Horodaté** : début 10 h 32, publication vers 11 h 10, soit environ 40 min. Aucune estimation donnée avant de commencer.
+- L'essentiel du temps est allé à la recherche et à la lecture des sources (cinq notices de sondage, une quinzaine d'articles), l'édition restant un script borné par candidat.
+- Enseignement : relire la liste complète des notices de la Commission des sondages, pas seulement les derniers sondages connus. Trois relevés de novembre et décembre avaient échappé aux passages précédents. Vérifier aussi les âges affichés, qui se périment seuls.

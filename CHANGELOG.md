@@ -2,6 +2,17 @@
 
 Historique des mises à jour du site. Tenu à jour manuellement à chaque session de travail.
 
+## 2026-12-31
+Passage automatique. Tous les candidats et tous les onglets relus.
+- **Frise** : sept événements ajoutés, dont une échéance. Retailleau n'exclut pas de se retirer (17 décembre), Philippe jugera fin février ou début mars (24 décembre), Hollande dit devoir « prendre part à ce match » sans être candidat (27 décembre), Lisnard et le septennat (28 décembre), décisions du Conseil constitutionnel sur les budgets (30 décembre), sondage YouGov (15 décembre), meeting de Philippe à Arras (24 janvier). Le meeting de Riner est complété avec ses premières mesures
+- **Engagements** : deux ajouts, Lisnard (institutions) et Mélenchon (congé d'accueil de l'enfant de 20 semaines, daté du plan enfance du 19 novembre et non de sa reprise dans la presse le 29 décembre)
+- **Sondages** : deux relevés oubliés ajoutés à la série, lus dans les notices officielles et contrôlés à 100 % : Cluster17 pour Politico (24 au 26 novembre) et OpinionWay pour Les Echos (8 et 9 décembre). Aucune tendance ne change. Asselineau passe de 1 à 1,5 % (Cluster17)
+- **YouGov (9 au 15 décembre) dans la frise mais hors série** : ses scores arrondis font 101 %. L'y ajouter ferait afficher une « baisse établie » de Retailleau (6 à 4) qui dépend de la taille d'échantillon supposée de 1 000 personnes, alors que 712 réponses pondérées sont exploitées. Arbitrage de Martin attendu
+- **Correction : sept âges périmés**, des anniversaires ayant eu lieu depuis la rédaction des fiches (Mélenchon, Tondelier, Ruffin, Glucksmann, Philippe, Retailleau, Le Pen)
+- **Accueil** : les échéances que se sont fixées Retailleau et Philippe sont ajoutées à la section sur la droite et le centre
+- **Notices** : promesses de parrainages de Becht, Zemmour et Mélenchon mises à jour (LCP, 30 décembre)
+- **Échéances relues** : les huit entrées à venir restent valables et sourcées, aucune n'est advenue
+
 ## 2026-12-29
 - **L'élection est avancée aux 11 et 25 avril 2027** (annonce de l'Élysée du 23 décembre). Toutes les dates du site sont revues : compte à rebours, clôture des inscriptions et des parrainages (5 mars au lieu du 12), campagne officielle (29 mars), procurations (9 et 23 avril), masquage des sondages la veille et le jour du vote, mémo du quiz, accueil et frise
 - **Parrainages** : promesses revendiquées par Glucksmann et Retailleau (environ 1 000 chacun) sur leurs fiches, Polony et Riner dans leurs notices. Aucun décompte officiel n'existe avant fin janvier
