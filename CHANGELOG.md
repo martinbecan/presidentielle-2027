@@ -2,6 +2,9 @@
 
 Historique des mises à jour du site. Tenu à jour manuellement à chaque session de travail.
 
+## 2027-01-01
+- **Sondages : relevé Ifop du 13 au 16 novembre ajouté à la série (décision de Martin)**, dans la liste sans François Ruffin, qui s'est retiré le 21 novembre. Lu dans la notice officielle, scores contrôlés à 100 %. Limite : Teddy Riner et Dominique de Villepin ne figurent pas dans cette liste, alors qu'ils sont testés dans les vagues Ifop suivantes ; la source en bas de page le signale. Ce relevé devient le point de départ de l'Ifop (Lisnard +8, Philippe -5). Aucune tendance générale ne change
+
 ## 2026-12-31
 Passage automatique. Tous les candidats et tous les onglets relus.
 - **Frise** : sept événements ajoutés, dont une échéance. Retailleau n'exclut pas de se retirer (17 décembre), Philippe jugera fin février ou début mars (24 décembre), Hollande dit devoir « prendre part à ce match » sans être candidat (27 décembre), Lisnard et le septennat (28 décembre), décisions du Conseil constitutionnel sur les budgets (30 décembre), sondage YouGov (15 décembre), meeting de Philippe à Arras (24 janvier). Le meeting de Riner est complété avec ses premières mesures
